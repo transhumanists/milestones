@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-11-28T15:38:39.036289Z",
+  "last_update": "2026-11-29T15:38:21.590728Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -2473,6 +2473,44 @@
         "supply_chain"
       ],
       "milestones": [
+        {
+          "id": "ms-5e3f5fc5fa44",
+          "title": "Switzerland Confirms First AI-Assisted Cyberattacks on Critical Infrastructure",
+          "summary": "Swiss cybersecurity agency confirms first AI-assisted cyberattacks breaching critical infrastructure operators, with two successful intrusions reported.",
+          "category": "Cybersecurity",
+          "subcategory": "exploits",
+          "value": null,
+          "unit": null,
+          "source": "Swiss National Cyber Security Centre (NCSC)",
+          "date": "2026-11-27",
+          "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-857b883f37c3",
+          "title": "Cacti Zero-Day Allows Unauthenticated RCE in Four HTTP Requests",
+          "summary": "A newly disclosed zero-day vulnerability in Cacti network monitoring software enables unauthenticated remote code execution via a four-request exploit chain.",
+          "category": "Cybersecurity",
+          "subcategory": "zero_day",
+          "value": null,
+          "unit": null,
+          "source": "Independent security researcher",
+          "date": "2026-11-27",
+          "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": true,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
         {
           "id": "ms-1d287a465cf5",
           "title": "Google reveals threat actors using autonomous AI agents for exploit development",
