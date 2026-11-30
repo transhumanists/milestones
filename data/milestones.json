@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-11-29T15:38:21.590728Z",
+  "last_update": "2026-11-30T19:09:19.330491Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -2474,6 +2474,44 @@
       ],
       "milestones": [
         {
+          "id": "ms-e09d3978653c",
+          "title": "Critical Erlang/OTP TLS Flaw Allows Server Impersonation (CVE-2026-124286)",
+          "summary": "A CVSS 9.1 vulnerability in Erlang/OTP's TLS client lets attackers impersonate servers and intercept encrypted traffic despite full authentication.",
+          "category": "Cybersecurity",
+          "subcategory": "exploits",
+          "value": 9.1,
+          "unit": "CVSS",
+          "source": "Erlang/OTP Team",
+          "date": "2026-11-30",
+          "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-3e699a4f6dd4",
+          "title": "Critical RubyGems.org Vulnerability Allows Remote Code Execution via Regex Flaw",
+          "summary": "A critical flaw in RubyGems.org's gem metadata processing allowed any publisher with push access to achieve remote code execution by chaining a regex injection with a memory corruption bug in Ruby's r",
+          "category": "Cybersecurity",
+          "subcategory": "supply_chain",
+          "value": null,
+          "unit": null,
+          "source": "RubyGems.org maintainers",
+          "date": "2026-11-30",
+          "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
           "id": "ms-5e3f5fc5fa44",
           "title": "Switzerland Confirms First AI-Assisted Cyberattacks on Critical Infrastructure",
           "summary": "Swiss cybersecurity agency confirms first AI-assisted cyberattacks breaching critical infrastructure operators, with two successful intrusions reported.",
@@ -2505,7 +2543,7 @@
           "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
           "is_record": false,
           "is_breakthrough": true,
-          "is_new": true,
+          "is_new": false,
           "geolocation": {
             "lat": 0.0,
             "lon": 0.0
@@ -2835,25 +2873,6 @@
           }
         },
         {
-          "id": "ms-20a3326da088",
-          "title": "Anthropic launches free AI-powered vulnerability scanner for open-source projects",
-          "summary": "Anthropic unveils OSS Scanner, a free opt-in service using its strongest AI models to periodically scan open-source projects for vulnerabilities.",
-          "category": "Cybersecurity",
-          "subcategory": "mitigations",
-          "value": null,
-          "unit": null,
-          "source": "Anthropic",
-          "date": "2026-10-09",
-          "url": "https://thehackernews.com/2026/10/anthropic-launches-free-ai.html",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 37.7749,
-            "lon": -122.4194
-          }
-        },
-        {
           "id": "ms-ba0f78571314",
           "title": "P7 DarkSword iOS Exploit Kit Adds Crypto Wallet Theft and Two-Way C2",
           "summary": "Researchers disclose P7 DarkSword, a new iOS exploit kit variant with reduced footprint, crypto wallet theft, and two-way command-and-control communication.",
@@ -2870,6 +2889,25 @@
           "geolocation": {
             "lat": 0.0,
             "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-20a3326da088",
+          "title": "Anthropic launches free AI-powered vulnerability scanner for open-source projects",
+          "summary": "Anthropic unveils OSS Scanner, a free opt-in service using its strongest AI models to periodically scan open-source projects for vulnerabilities.",
+          "category": "Cybersecurity",
+          "subcategory": "mitigations",
+          "value": null,
+          "unit": null,
+          "source": "Anthropic",
+          "date": "2026-10-09",
+          "url": "https://thehackernews.com/2026/10/anthropic-launches-free-ai.html",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 37.7749,
+            "lon": -122.4194
           }
         },
         {

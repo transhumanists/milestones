@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-11-29T15:38:21.590728Z",
+  "last_update": "2026-11-30T19:09:19.330491Z",
   "version": "2.0.0",
   "events": [
     {
@@ -835,84 +835,6 @@
       }
     },
     {
-      "id": "ev-ms-1d287a465cf5",
-      "title": "Google reveals threat actors using autonomous AI agents for exploit development",
-      "category": "Cybersecurity",
-      "value": "Google reveals threat actors using autonomous AI agents for exploit development",
-      "source": "Google",
-      "url": "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html",
-      "date": "2026-11-16",
-      "geolocation": {
-        "lat": 37.4219,
-        "lon": -122.084
-      }
-    },
-    {
-      "id": "ev-ms-0bec3a1692d4",
-      "title": "Claude Code 'Don't Ask Again' Feature Exposes Secrets in 1,122 Public GitHub Repos",
-      "category": "Cybersecurity",
-      "value": "1122 public repositories",
-      "source": "Apiiro",
-      "url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
-      "date": "2026-11-07",
-      "geolocation": {
-        "lat": 32.0853,
-        "lon": 34.7818
-      }
-    },
-    {
-      "id": "ev-ms-5dbfeb047054",
-      "title": "Cloudflare mitigates 18.2M network-layer DDoS attacks in Q3 2026",
-      "category": "Cybersecurity",
-      "value": "18.2 million attacks",
-      "source": "Cloudflare",
-      "url": "https://thehackernews.com/2026/10/cloudflare-reports-182-million-network.html",
-      "date": "2026-10-01",
-      "geolocation": {
-        "lat": 37.7749,
-        "lon": -122.4194
-      }
-    },
-    {
-      "id": "ev-ms-20a3326da088",
-      "title": "Anthropic launches free AI-powered vulnerability scanner for open-source projects",
-      "category": "Cybersecurity",
-      "value": "Anthropic launches free AI-powered vulnerability scanner for open-source projects",
-      "source": "Anthropic",
-      "url": "https://thehackernews.com/2026/10/anthropic-launches-free-ai.html",
-      "date": "2026-10-09",
-      "geolocation": {
-        "lat": 37.7749,
-        "lon": -122.4194
-      }
-    },
-    {
-      "id": "ev-ms-bc5bcc2cfadf",
-      "title": "Attacker hijacks 4,837 GitHub accounts for CI secret stealing campaign",
-      "category": "Cybersecurity",
-      "value": "4837 accounts",
-      "source": "Aikido Security",
-      "url": "https://thehackernews.com/2026/11/4837-hijacked-github-accounts-ran-ci.html",
-      "date": "2026-11-12",
-      "geolocation": {
-        "lat": 50.8609,
-        "lon": 4.3676
-      }
-    },
-    {
-      "id": "ev-ms-24af55ce18c7",
-      "title": "GitHub launches npm Firewall to block malicious packages at install time",
-      "category": "Cybersecurity",
-      "value": "GitHub launches npm Firewall to block malicious packages at install time",
-      "source": "GitHub",
-      "url": "https://thehackernews.com/2026/10/github-launches-npm-firewall-to-block.html",
-      "date": "2026-10-29",
-      "geolocation": {
-        "lat": 37.7749,
-        "lon": -122.4194
-      }
-    },
-    {
       "id": "ev-ms-eaeb53610aa6",
       "title": "OpenAI Launches GPT-6 Cyber AI Model Discovering 81 Firefox and 948 Linux Vulnerabilities",
       "category": "Cybersecurity",
@@ -985,6 +907,84 @@
       "source": "Linux Kernel CVE Team",
       "url": "https://thehackernews.com/2026/10/linux-kernel-tcp-flaw-with-98-cvss.html",
       "date": "2024-10-27",
+      "geolocation": {
+        "lat": 37.7749,
+        "lon": -122.4194
+      }
+    },
+    {
+      "id": "ev-ms-1d287a465cf5",
+      "title": "Google reveals threat actors using autonomous AI agents for exploit development",
+      "category": "Cybersecurity",
+      "value": "Google reveals threat actors using autonomous AI agents for exploit development",
+      "source": "Google",
+      "url": "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html",
+      "date": "2026-11-16",
+      "geolocation": {
+        "lat": 37.4219,
+        "lon": -122.084
+      }
+    },
+    {
+      "id": "ev-ms-0bec3a1692d4",
+      "title": "Claude Code 'Don't Ask Again' Feature Exposes Secrets in 1,122 Public GitHub Repos",
+      "category": "Cybersecurity",
+      "value": "1122 public repositories",
+      "source": "Apiiro",
+      "url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
+      "date": "2026-11-07",
+      "geolocation": {
+        "lat": 32.0853,
+        "lon": 34.7818
+      }
+    },
+    {
+      "id": "ev-ms-5dbfeb047054",
+      "title": "Cloudflare mitigates 18.2M network-layer DDoS attacks in Q3 2026",
+      "category": "Cybersecurity",
+      "value": "18.2 million attacks",
+      "source": "Cloudflare",
+      "url": "https://thehackernews.com/2026/10/cloudflare-reports-182-million-network.html",
+      "date": "2026-10-01",
+      "geolocation": {
+        "lat": 37.7749,
+        "lon": -122.4194
+      }
+    },
+    {
+      "id": "ev-ms-20a3326da088",
+      "title": "Anthropic launches free AI-powered vulnerability scanner for open-source projects",
+      "category": "Cybersecurity",
+      "value": "Anthropic launches free AI-powered vulnerability scanner for open-source projects",
+      "source": "Anthropic",
+      "url": "https://thehackernews.com/2026/10/anthropic-launches-free-ai.html",
+      "date": "2026-10-09",
+      "geolocation": {
+        "lat": 37.7749,
+        "lon": -122.4194
+      }
+    },
+    {
+      "id": "ev-ms-bc5bcc2cfadf",
+      "title": "Attacker hijacks 4,837 GitHub accounts for CI secret stealing campaign",
+      "category": "Cybersecurity",
+      "value": "4837 accounts",
+      "source": "Aikido Security",
+      "url": "https://thehackernews.com/2026/11/4837-hijacked-github-accounts-ran-ci.html",
+      "date": "2026-11-12",
+      "geolocation": {
+        "lat": 50.8609,
+        "lon": 4.3676
+      }
+    },
+    {
+      "id": "ev-ms-24af55ce18c7",
+      "title": "GitHub launches npm Firewall to block malicious packages at install time",
+      "category": "Cybersecurity",
+      "value": "GitHub launches npm Firewall to block malicious packages at install time",
+      "source": "GitHub",
+      "url": "https://thehackernews.com/2026/10/github-launches-npm-firewall-to-block.html",
+      "date": "2026-10-29",
       "geolocation": {
         "lat": 37.7749,
         "lon": -122.4194
