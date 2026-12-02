@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-11-30T19:09:19.330491Z",
+  "last_update": "2026-12-02T02:04:48.905499Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -17,6 +17,7 @@
         "gene_therapy",
         "immunotherapy",
         "biosensors",
+        "molecular_diagnostics",
         "fdr_control",
         "immune_brain_profiling",
         "transcriptome_recording",
@@ -25,6 +26,82 @@
         "ml_perturbation"
       ],
       "milestones": [
+        {
+          "id": "ms-aada780693b8",
+          "title": "Ivonescimab beats Keytruda combo in first-line NSCLC with 30% reduction in progression or death",
+          "summary": "Summit's PD-1xVEGF bispecific antibody ivonescimab achieved the first global Phase 3 victory over Keytruda plus chemotherapy in first-line non-small cell lung cancer, showing a 30% lower risk of progr",
+          "category": "Biotechnology",
+          "subcategory": "immunotherapy",
+          "value": 30,
+          "unit": "% reduction in progression or death risk",
+          "source": "Summit Therapeutics",
+          "date": "2026-12-02",
+          "url": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
+          "is_record": true,
+          "is_breakthrough": true,
+          "is_new": true,
+          "geolocation": {
+            "lat": 42.3601,
+            "lon": -71.0942
+          }
+        },
+        {
+          "id": "ms-2d080c5fff63",
+          "title": "FDA approves Johnson & Johnson's VARIPULSE Pro Platform for atrial fibrillation treatment",
+          "summary": "Johnson & Johnson received FDA approval for its VARIPULSE Pro Platform, a new treatment system for atrial fibrillation.",
+          "category": "Biotechnology",
+          "subcategory": "medical_implants",
+          "value": null,
+          "unit": null,
+          "source": "Johnson & Johnson",
+          "date": "2026-12-02",
+          "url": "https://www.fiercebiotech.com/medtech/johnson-johnson-gets-fda-green-light-atrial-fibrillation-treatment-platform",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-2213fc66fa6d",
+          "title": "NeoGenomics secures Medicare coverage for RaDaR ST colorectal cancer MRD assay",
+          "summary": "NeoGenomics obtained CMS Medicare coverage for its RaDaR ST molecular residual disease assay for colorectal cancer, enabling broader patient access.",
+          "category": "Biotechnology",
+          "subcategory": "molecular_diagnostics",
+          "value": null,
+          "unit": null,
+          "source": "NeoGenomics",
+          "date": "2026-12-02",
+          "url": "https://www.fiercebiotech.com/medtech/neogenomics-secures-medicare-coverage-radar-st-colorectal-cancer",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": true,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-ed26a49df7a4",
+          "title": "Lundbeck's epilepsy drug reduces seizures in Phase 3 trial",
+          "summary": "Lundbeck's epilepsy medication, acquired via its $2.5B purchase of Longboard Pharmaceuticals, demonstrated seizure reduction in a Phase 3 study.",
+          "category": "Biotechnology",
+          "subcategory": "neuroscience",
+          "value": null,
+          "unit": null,
+          "source": "Lundbeck",
+          "date": "2026-12-02",
+          "url": "https://www.fiercebiotech.com/biotech/epilepsy-med-center-lundbecks-225b-buyout-londboard-reduces-seizures-phase-3",
+          "is_record": false,
+          "is_breakthrough": false,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
         {
           "id": "ms-3797820e6e1d",
           "title": "RhoAgent: AI-driven programmable functional RNA design",
