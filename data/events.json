@@ -1,7 +1,124 @@
 {
-  "last_update": "2026-12-02T02:04:48.905499Z",
+  "last_update": "2026-12-03T07:06:48.849554Z",
   "version": "2.0.0",
   "events": [
+    {
+      "id": "ev-ms-aada780693b8",
+      "title": "Ivonescimab beats Keytruda combo in first-line NSCLC with 30% reduction in progression or death",
+      "category": "Biotechnology",
+      "value": "30 % reduction in progression or death risk",
+      "source": "Summit Therapeutics",
+      "url": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
+      "date": "2026-12-02",
+      "geolocation": {
+        "lat": 42.3601,
+        "lon": -71.0942
+      }
+    },
+    {
+      "id": "ev-ms-9b3c098a1571",
+      "title": "mRNA vaccine protects dairy cows from H5N1 influenza",
+      "category": "Biotechnology",
+      "value": "mRNA vaccine protects dairy cows from H5N1 influenza",
+      "source": "Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03343-6",
+      "date": "2026-10-28",
+      "geolocation": {
+        "lat": 32.0603,
+        "lon": 118.7969
+      }
+    },
+    {
+      "id": "ev-ms-fc512f295a81",
+      "title": "In vivo engineering of CAR NK cells via ligand-directed lipid nanoparticles",
+      "category": "Biotechnology",
+      "value": "In vivo engineering of CAR NK cells via ligand-directed lipid nanoparticles",
+      "source": "Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03310-1",
+      "date": "2026-10-13",
+      "geolocation": {
+        "lat": 32.0603,
+        "lon": 118.7969
+      }
+    },
+    {
+      "id": "ev-ms-a5c98baae9a8",
+      "title": "Moderna mRNA flu vaccine receives FDA approval",
+      "category": "Biotechnology",
+      "value": "Moderna mRNA flu vaccine receives FDA approval",
+      "source": "FDA",
+      "url": "https://www.nature.com/articles/s41587-026-03313-y",
+      "date": "2026-09-10",
+      "geolocation": {
+        "lat": 39.0555,
+        "lon": -77.038
+      }
+    },
+    {
+      "id": "ev-bio-009",
+      "title": "CAR-T manufacturing speed (bedside)",
+      "category": "Biotechnology",
+      "value": "7 days",
+      "source": "驯玉兰生物",
+      "url": "https://www.cncell.com",
+      "date": "2026-08-01",
+      "geolocation": {
+        "lat": 31.2304,
+        "lon": 121.4737
+      }
+    },
+    {
+      "id": "ev-bio-002",
+      "title": "Neural implant electrode density",
+      "category": "Biotechnology",
+      "value": "16384 channels/cm²",
+      "source": "Neuralink",
+      "url": "https://neuralink.com",
+      "date": "2026-08-20",
+      "geolocation": {
+        "lat": 37.4861,
+        "lon": -122.1519
+      }
+    },
+    {
+      "id": "ev-ms-d7a87738cf3b",
+      "title": "Engrafting human cortical organoids",
+      "category": "Biotechnology",
+      "value": "Engrafting human cortical organoids",
+      "source": "Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03355-2",
+      "date": "2026-10-12",
+      "geolocation": {
+        "lat": 32.0603,
+        "lon": 118.7969
+      }
+    },
+    {
+      "id": "ev-ms-1d88f31518db",
+      "title": "Alkermes reports pioneering ADHD data for orexin agonist",
+      "category": "Biotechnology",
+      "value": "Alkermes reports pioneering ADHD data for orexin agonist",
+      "source": "Alkermes",
+      "url": "https://www.fiercebiotech.com/biotech/pioneering-adhd-data-alkermes-eyes-orexin-agonist-potential-company-changer",
+      "date": "2026-09-22",
+      "geolocation": {
+        "lat": 42.3765,
+        "lon": -71.2356
+      }
+    },
+    {
+      "id": "ev-bio-006",
+      "title": "Brain organoid complexity (neurons)",
+      "category": "Biotechnology",
+      "value": "100000000 neurons",
+      "source": "ETH Zürich",
+      "url": "https://biol.ethz.ch",
+      "date": "2026-05-20",
+      "geolocation": {
+        "lat": 47.3769,
+        "lon": 8.5417
+      }
+    },
     {
       "id": "ev-ms-3797820e6e1d",
       "title": "RhoAgent: AI-driven programmable functional RNA design",
@@ -147,9 +264,9 @@
     },
     {
       "id": "ev-ms-9cb8570cfb2b",
-      "title": "CD7-targeted AAV variant enables efficient in vivo T and NK cell engineering",
+      "title": "CD7-targeted AAV variant enables efficient T and NK cell engineering in vivo",
       "category": "Biotechnology",
-      "value": "CD7-targeted AAV variant enables efficient in vivo T and NK cell engineering",
+      "value": "CD7-targeted AAV variant enables efficient T and NK cell engineering in vivo",
       "source": "Nature Biotechnology",
       "url": "https://www.nature.com/articles/s41587-026-03344-5",
       "date": "2026-11-16",
@@ -341,110 +458,6 @@
       }
     },
     {
-      "id": "ev-ms-d7a87738cf3b",
-      "title": "Engrafting human cortical organoids",
-      "category": "Biotechnology",
-      "value": "Engrafting human cortical organoids",
-      "source": "Nature Biotechnology",
-      "url": "https://www.nature.com/articles/s41587-026-03355-2",
-      "date": "2026-10-12",
-      "geolocation": {
-        "lat": 32.0603,
-        "lon": 118.7969
-      }
-    },
-    {
-      "id": "ev-ms-1d88f31518db",
-      "title": "Alkermes reports pioneering ADHD data for orexin agonist",
-      "category": "Biotechnology",
-      "value": "Alkermes reports pioneering ADHD data for orexin agonist",
-      "source": "Alkermes",
-      "url": "https://www.fiercebiotech.com/biotech/pioneering-adhd-data-alkermes-eyes-orexin-agonist-potential-company-changer",
-      "date": "2026-09-22",
-      "geolocation": {
-        "lat": 42.3765,
-        "lon": -71.2356
-      }
-    },
-    {
-      "id": "ev-bio-006",
-      "title": "Brain organoid complexity (neurons)",
-      "category": "Biotechnology",
-      "value": "100000000 neurons",
-      "source": "ETH Zürich",
-      "url": "https://biol.ethz.ch",
-      "date": "2026-05-20",
-      "geolocation": {
-        "lat": 47.3769,
-        "lon": 8.5417
-      }
-    },
-    {
-      "id": "ev-ms-9b3c098a1571",
-      "title": "mRNA vaccine protects dairy cows from H5N1 influenza",
-      "category": "Biotechnology",
-      "value": "mRNA vaccine protects dairy cows from H5N1 influenza",
-      "source": "Nature Biotechnology",
-      "url": "https://www.nature.com/articles/s41587-026-03343-6",
-      "date": "2026-10-28",
-      "geolocation": {
-        "lat": 32.0603,
-        "lon": 118.7969
-      }
-    },
-    {
-      "id": "ev-ms-fc512f295a81",
-      "title": "In vivo engineering of CAR NK cells via ligand-directed lipid nanoparticles",
-      "category": "Biotechnology",
-      "value": "In vivo engineering of CAR NK cells via ligand-directed lipid nanoparticles",
-      "source": "Nature Biotechnology",
-      "url": "https://www.nature.com/articles/s41587-026-03310-1",
-      "date": "2026-10-13",
-      "geolocation": {
-        "lat": 32.0603,
-        "lon": 118.7969
-      }
-    },
-    {
-      "id": "ev-ms-a5c98baae9a8",
-      "title": "Moderna mRNA flu vaccine receives FDA approval",
-      "category": "Biotechnology",
-      "value": "Moderna mRNA flu vaccine receives FDA approval",
-      "source": "FDA",
-      "url": "https://www.nature.com/articles/s41587-026-03313-y",
-      "date": "2026-09-10",
-      "geolocation": {
-        "lat": 39.0555,
-        "lon": -77.038
-      }
-    },
-    {
-      "id": "ev-bio-009",
-      "title": "CAR-T manufacturing speed (bedside)",
-      "category": "Biotechnology",
-      "value": "7 days",
-      "source": "驯玉兰生物",
-      "url": "https://www.cncell.com",
-      "date": "2026-08-01",
-      "geolocation": {
-        "lat": 31.2304,
-        "lon": 121.4737
-      }
-    },
-    {
-      "id": "ev-ms-aada780693b8",
-      "title": "Ivonescimab beats Keytruda combo in first-line NSCLC with 30% reduction in progression or death",
-      "category": "Biotechnology",
-      "value": "30 % reduction in progression or death risk",
-      "source": "Summit Therapeutics",
-      "url": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
-      "date": "2026-12-02",
-      "geolocation": {
-        "lat": 42.3601,
-        "lon": -71.0942
-      }
-    },
-    {
       "id": "ev-ms-76a6862f54e8",
       "title": "Photolabile oligonucleotides enable spatially resolved single-cell transcriptomics and epigenomics",
       "category": "Biotechnology",
@@ -572,19 +585,6 @@
       "geolocation": {
         "lat": 32.0603,
         "lon": 118.7969
-      }
-    },
-    {
-      "id": "ev-bio-002",
-      "title": "Neural implant electrode density",
-      "category": "Biotechnology",
-      "value": "16384 channels/cm²",
-      "source": "Neuralink",
-      "url": "https://neuralink.com",
-      "date": "2026-08-20",
-      "geolocation": {
-        "lat": 37.4861,
-        "lon": -122.1519
       }
     },
     {

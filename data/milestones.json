@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-02T02:04:48.905499Z",
+  "last_update": "2026-12-03T07:06:48.849554Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -39,7 +39,7 @@
           "url": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
           "is_record": true,
           "is_breakthrough": true,
-          "is_new": true,
+          "is_new": false,
           "geolocation": {
             "lat": 42.3601,
             "lon": -71.0942
@@ -77,7 +77,7 @@
           "url": "https://www.fiercebiotech.com/medtech/neogenomics-secures-medicare-coverage-radar-st-colorectal-cancer",
           "is_record": false,
           "is_breakthrough": true,
-          "is_new": true,
+          "is_new": false,
           "geolocation": {
             "lat": 0.0,
             "lon": 0.0
@@ -123,8 +123,8 @@
         },
         {
           "id": "ms-9cb8570cfb2b",
-          "title": "CD7-targeted AAV variant enables efficient in vivo T and NK cell engineering",
-          "summary": "A novel CD7-targeted AAV variant allows efficient in vivo engineering of T and NK cells, advancing gene therapy for immunotherapies.",
+          "title": "CD7-targeted AAV variant enables efficient T and NK cell engineering in vivo",
+          "summary": "Researchers develop a CD7-targeted adeno-associated virus vector that allows in vivo engineering of T and NK cells, a significant advance for gene and cell therapies.",
           "category": "Biotechnology",
           "subcategory": "gene_therapy",
           "value": null,
@@ -255,25 +255,6 @@
           }
         },
         {
-          "id": "ms-e4b02d4f0790",
-          "title": "Engineered compact Cas12m variant enables multiplexed gene activation in vivo",
-          "summary": "Researchers developed a compact Cas12m variant (smCRISPRa) enabling high-efficiency multiplexed gene activation in mouse models.",
-          "category": "Biotechnology",
-          "subcategory": "gene_editing",
-          "value": null,
-          "unit": null,
-          "source": "Nature Biotechnology",
-          "date": "2026-10-28",
-          "url": "https://www.nature.com/articles/s41587-026-03352-5",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 32.0603,
-            "lon": 118.7969
-          }
-        },
-        {
           "id": "ms-9b3c098a1571",
           "title": "mRNA vaccine protects dairy cows from H5N1 influenza",
           "summary": "An mRNA-lipid nanoparticle vaccine successfully protects lactating dairy cows from H5N1 influenza infection, demonstrating a novel veterinary application of mRNA vaccine technology.",
@@ -284,6 +265,25 @@
           "source": "Nature Biotechnology",
           "date": "2026-10-28",
           "url": "https://www.nature.com/articles/s41587-026-03343-6",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 32.0603,
+            "lon": 118.7969
+          }
+        },
+        {
+          "id": "ms-e4b02d4f0790",
+          "title": "Engineered compact Cas12m variant enables multiplexed gene activation in vivo",
+          "summary": "Researchers developed a compact Cas12m variant (smCRISPRa) enabling high-efficiency multiplexed gene activation in mouse models.",
+          "category": "Biotechnology",
+          "subcategory": "gene_editing",
+          "value": null,
+          "unit": null,
+          "source": "Nature Biotechnology",
+          "date": "2026-10-28",
+          "url": "https://www.nature.com/articles/s41587-026-03352-5",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -540,25 +540,6 @@
           }
         },
         {
-          "id": "ms-d7a87738cf3b",
-          "title": "Engrafting human cortical organoids",
-          "summary": "Researchers achieve successful engraftment of human cortical organoids, enabling advanced brain modeling and potential neural repair applications.",
-          "category": "Biotechnology",
-          "subcategory": "neuroscience",
-          "value": null,
-          "unit": null,
-          "source": "Nature Biotechnology",
-          "date": "2026-10-12",
-          "url": "https://www.nature.com/articles/s41587-026-03355-2",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 32.0603,
-            "lon": 118.7969
-          }
-        },
-        {
           "id": "ms-f7e3ed1a332b",
           "title": "RevMed's pancreatic cancer drug first",
           "summary": "RevMed publishes first pancreatic cancer drug candidate in Nature Biotechnology.",
@@ -575,6 +556,25 @@
           "geolocation": {
             "lat": 0.0,
             "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-d7a87738cf3b",
+          "title": "Engrafting human cortical organoids",
+          "summary": "Researchers achieve successful engraftment of human cortical organoids, enabling advanced brain modeling and potential neural repair applications.",
+          "category": "Biotechnology",
+          "subcategory": "neuroscience",
+          "value": null,
+          "unit": null,
+          "source": "Nature Biotechnology",
+          "date": "2026-10-12",
+          "url": "https://www.nature.com/articles/s41587-026-03355-2",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 32.0603,
+            "lon": 118.7969
           }
         },
         {
@@ -863,25 +863,6 @@
           }
         },
         {
-          "id": "ms-0a279b32fda4",
-          "title": "Biomimetic cells enable new platform for T cell mechanotransduction studies",
-          "summary": "Researchers develop biomimetic cells as a novel synthetic biology tool to investigate mechanical force sensing in T cells, opening new avenues for immunotherapy research.",
-          "category": "Biotechnology",
-          "subcategory": "synthetic_biology",
-          "value": null,
-          "unit": null,
-          "source": "Nature Biotechnology",
-          "date": "2026-09-10",
-          "url": "https://www.nature.com/articles/s41587-026-03312-z",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 32.0603,
-            "lon": 118.7969
-          }
-        },
-        {
           "id": "ms-a5c98baae9a8",
           "title": "Moderna mRNA flu vaccine receives FDA approval",
           "summary": "Moderna's mRNA-based influenza vaccine gains FDA approval, marking the first regulatory clearance for an mRNA flu vaccine.",
@@ -898,6 +879,25 @@
           "geolocation": {
             "lat": 39.0555,
             "lon": -77.038
+          }
+        },
+        {
+          "id": "ms-0a279b32fda4",
+          "title": "Biomimetic cells enable new platform for T cell mechanotransduction studies",
+          "summary": "Researchers develop biomimetic cells as a novel synthetic biology tool to investigate mechanical force sensing in T cells, opening new avenues for immunotherapy research.",
+          "category": "Biotechnology",
+          "subcategory": "synthetic_biology",
+          "value": null,
+          "unit": null,
+          "source": "Nature Biotechnology",
+          "date": "2026-09-10",
+          "url": "https://www.nature.com/articles/s41587-026-03312-z",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 32.0603,
+            "lon": 118.7969
           }
         },
         {
@@ -1080,6 +1080,25 @@
         "test_time_adaptation"
       ],
       "milestones": [
+        {
+          "id": "ms-b9e30312e6ee",
+          "title": "Jacobian Steering Induces Sustained Reasoning in Qwen3 Models",
+          "summary": "A brief Jacobian steering intervention at one transformer layer enables non-thinking Qwen3 models to produce extended reasoning traces on OlympiadBench problems.",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-12-03",
+          "url": "https://arxiv.org/abs/2612.02867",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
         {
           "id": "ms-6a34de218b0f",
           "title": "Search-Native Pretraining teaches language models search capability during pretraining",
