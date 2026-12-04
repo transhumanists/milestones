@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-03T07:06:48.849554Z",
+  "last_update": "2026-12-04T14:56:43.949276Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -103,9 +103,28 @@
           }
         },
         {
+          "id": "ms-8942415bf1a5",
+          "title": "Modular mRNA-encoded helper proteins boost DNA delivery efficiency",
+          "summary": "Researchers demonstrate that co-delivering mRNA-encoded helper proteins modularly enhances DNA delivery, a significant advance for gene therapy vectors.",
+          "category": "Biotechnology",
+          "subcategory": "gene_therapy",
+          "value": null,
+          "unit": null,
+          "source": "Nature Biotechnology",
+          "date": "2026-11-24",
+          "url": "https://www.nature.com/articles/s41587-026-03351-6",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 32.0603,
+            "lon": 118.7969
+          }
+        },
+        {
           "id": "ms-3797820e6e1d",
-          "title": "RhoAgent: AI-driven programmable functional RNA design",
-          "summary": "RhoAgent, a virtual scientist AI, enables programmable design of functional RNA molecules by constraining secondary structure, base interactions, and functional motifs.",
+          "title": "AI-driven programmable functional RNA design via RhoAgent",
+          "summary": "RhoAgent enables computational design of functional RNA molecules by integrating secondary structure, base interactions, and functional motifs.",
           "category": "Biotechnology",
           "subcategory": "synthetic_biology",
           "value": null,
@@ -1080,6 +1099,63 @@
         "test_time_adaptation"
       ],
       "milestones": [
+        {
+          "id": "ms-1c7bd95df111",
+          "title": "Qure-VL achieves automated radiology reporting across 100+ finding concepts",
+          "summary": "Qure-VL introduces a compact vision-language model for chest radiograph reporting covering over 100 findings with explicit decision control, using a three-stage curriculum and fused 132-label decoder.",
+          "category": "Computing & AGI",
+          "subcategory": "multimodal",
+          "value": 100,
+          "unit": "finding concepts",
+          "source": "Qure.ai",
+          "date": "2026-12-04",
+          "url": "https://arxiv.org/abs/2612.04873",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": true,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-ec9bff34bf48",
+          "title": "EDGAR framework enables adaptive error recovery for LLM agents using experience and graph guidance",
+          "summary": "Researchers introduce EDGAR, a novel framework that uses verifiers trained on successful and failed episodes plus execution dependency graphs to diagnose and recover from errors in LLM agent trajector",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-12-04",
+          "url": "https://arxiv.org/abs/2612.05065",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-d273d31b7e10",
+          "title": "TraceWitness: Evidence-Grounded Evaluation of Chain-of-Thought Reconstructions",
+          "summary": "TraceWitness introduces a benchmark framework for evaluating chain-of-thought reconstructions in tool-using agents, exposing gaps between semantic resemblance and execution fidelity.",
+          "category": "Computing & AGI",
+          "subcategory": "benchmarks",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-12-04",
+          "url": "https://arxiv.org/abs/2612.05074",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
         {
           "id": "ms-b9e30312e6ee",
           "title": "Jacobian Steering Induces Sustained Reasoning in Qwen3 Models",
