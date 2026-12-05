@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-04T14:56:43.949276Z",
+  "last_update": "2026-12-05T15:43:03.750118Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -123,8 +123,8 @@
         },
         {
           "id": "ms-3797820e6e1d",
-          "title": "AI-driven programmable functional RNA design via RhoAgent",
-          "summary": "RhoAgent enables computational design of functional RNA molecules by integrating secondary structure, base interactions, and functional motifs.",
+          "title": "AI system RhoAgent enables programmable functional RNA design",
+          "summary": "RhoAgent, a virtual scientist AI, designs functional RNA molecules by constraining secondary structure, base interactions, and functional motifs.",
           "category": "Biotechnology",
           "subcategory": "synthetic_biology",
           "value": null,
@@ -331,25 +331,6 @@
           }
         },
         {
-          "id": "ms-86fcffddff3c",
-          "title": "Recordanelles enable multi-day recording of transient gene expression in single human cells",
-          "summary": "Synthetic organelles called recordanelles can capture transient RNA changes in single human cells over several days with single-cell sensitivity.",
-          "category": "Biotechnology",
-          "subcategory": "synthetic_biology",
-          "value": null,
-          "unit": null,
-          "source": "Research team (affiliation not specified)",
-          "date": "2026-10-22",
-          "url": "https://www.nature.com/articles/s41587-026-03350-7",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-b386b182f23d",
           "title": "Human AGO2-based programmable RNA editor ALTER avoids immune responses",
           "summary": "ALTER uses human Argonaute 2 for programmable RNA editing, eliminating bacterial protein immunogenicity risks and outperforming dCas13 editors.",
@@ -366,6 +347,25 @@
           "geolocation": {
             "lat": 32.0603,
             "lon": 118.7969
+          }
+        },
+        {
+          "id": "ms-86fcffddff3c",
+          "title": "Recordanelles enable multi-day recording of transient gene expression in single human cells",
+          "summary": "Synthetic organelles called recordanelles can capture transient RNA changes in single human cells over several days with single-cell sensitivity.",
+          "category": "Biotechnology",
+          "subcategory": "synthetic_biology",
+          "value": null,
+          "unit": null,
+          "source": "Research team (affiliation not specified)",
+          "date": "2026-10-22",
+          "url": "https://www.nature.com/articles/s41587-026-03350-7",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
           }
         },
         {
@@ -749,25 +749,6 @@
           }
         },
         {
-          "id": "ms-f725a993460b",
-          "title": "AI-accelerated discovery of thermostable mRNA–LNP vaccines",
-          "summary": "Data-efficient AI enables rapid identification of thermostable mRNA–lipid nanoparticle vaccine formulations, advancing vaccine stability and deployment.",
-          "category": "Biotechnology",
-          "subcategory": "synthetic_biology",
-          "value": null,
-          "unit": null,
-          "source": "Nature Biotechnology",
-          "date": "2026-09-28",
-          "url": "https://www.nature.com/articles/s41587-026-03331-w",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 32.0603,
-            "lon": 118.7969
-          }
-        },
-        {
           "id": "ms-8644b2a34d60",
           "title": "LC-1 lipid nanoparticle enables efficient delivery of large gene editors in mice",
           "summary": "New ionizable lipid LC-1 improves endosomal escape and enables efficient genome editing in liver, lung, and brain of mice for large mRNA cargo.",
@@ -778,6 +759,25 @@
           "source": "Nature Biotechnology",
           "date": "2026-09-28",
           "url": "https://www.nature.com/articles/s41587-026-03297-9",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 32.0603,
+            "lon": 118.7969
+          }
+        },
+        {
+          "id": "ms-f725a993460b",
+          "title": "AI-accelerated discovery of thermostable mRNA–LNP vaccines",
+          "summary": "Data-efficient AI enables rapid identification of thermostable mRNA–lipid nanoparticle vaccine formulations, advancing vaccine stability and deployment.",
+          "category": "Biotechnology",
+          "subcategory": "synthetic_biology",
+          "value": null,
+          "unit": null,
+          "source": "Nature Biotechnology",
+          "date": "2026-09-28",
+          "url": "https://www.nature.com/articles/s41587-026-03331-w",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1112,7 +1112,7 @@
           "url": "https://arxiv.org/abs/2612.04873",
           "is_record": false,
           "is_breakthrough": true,
-          "is_new": true,
+          "is_new": false,
           "geolocation": {
             "lat": 0.0,
             "lon": 0.0
@@ -1173,6 +1173,25 @@
           "geolocation": {
             "lat": 0.0,
             "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-b0d6355c794d",
+          "title": "Gemini API adds mid-conversation instruction and tool change preview",
+          "summary": "Google previews mid-conversation instruction and tool change capabilities in the Gemini API, enabling dynamic agentic workflows.",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "Google",
+          "date": "2026-12-03",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 37.4219,
+            "lon": -122.084
           }
         },
         {
@@ -1784,25 +1803,6 @@
           }
         },
         {
-          "id": "ms-54e3ea140a46",
-          "title": "CLEAT: Value-Guided Clarification for Interactive LLM Agents",
-          "summary": "New training method CLEAT teaches LLM agents to ask high-value clarifying questions that improve decision-making under ambiguous user intent.",
-          "category": "Computing & AGI",
-          "subcategory": "agentic_ai",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-10-13",
-          "url": "https://arxiv.org/abs/2610.12655",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-cccd1dd1feae",
           "title": "Few-shot multimodal representation alignment via distilled optimal transport",
           "summary": "New method aligns independently pretrained unimodal encoders using only 100-500 paired examples via optimal transport, drastically reducing paired data requirements.",
@@ -1813,6 +1813,25 @@
           "source": "arXiv",
           "date": "2026-10-13",
           "url": "https://arxiv.org/abs/2610.12781",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-54e3ea140a46",
+          "title": "CLEAT: Value-Guided Clarification for Interactive LLM Agents",
+          "summary": "New training method CLEAT teaches LLM agents to ask high-value clarifying questions that improve decision-making under ambiguous user intent.",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-10-13",
+          "url": "https://arxiv.org/abs/2610.12655",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -2320,25 +2339,6 @@
           }
         },
         {
-          "id": "ms-cede87aeb630",
-          "title": "Seed2.0: New Frontier Model Series with World-Leading Reasoning and Visual Understanding",
-          "summary": "ByteDance releases Seed2.0 model series claiming world-leading reasoning, visual understanding, and search capabilities for complex real-world tasks.",
-          "category": "Computing & AGI",
-          "subcategory": "frontier_models",
-          "value": null,
-          "unit": null,
-          "source": "ByteDance",
-          "date": "2026-06-30",
-          "url": "http://arxiv.org/abs/2607.00248v1",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 39.9042,
-            "lon": 116.4074
-          }
-        },
-        {
           "id": "ms-cbb211a1be76",
           "title": "New diagnostic framework reveals frontier LLMs struggle with counterfactual physics reasoning",
           "summary": "Researchers introduce a four-stage diagnostic to test LLM physics reasoning in counterfactual worlds, finding frontier models (Claude Opus 4.7, GPT-5.5, Gemini 3.1 Pro) achieve low pass rates (6/15, 6",
@@ -2374,6 +2374,25 @@
           "geolocation": {
             "lat": 0.0,
             "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-cede87aeb630",
+          "title": "Seed2.0: New Frontier Model Series with World-Leading Reasoning and Visual Understanding",
+          "summary": "ByteDance releases Seed2.0 model series claiming world-leading reasoning, visual understanding, and search capabilities for complex real-world tasks.",
+          "category": "Computing & AGI",
+          "subcategory": "frontier_models",
+          "value": null,
+          "unit": null,
+          "source": "ByteDance",
+          "date": "2026-06-30",
+          "url": "http://arxiv.org/abs/2607.00248v1",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 39.9042,
+            "lon": 116.4074
           }
         },
         {
@@ -2645,6 +2664,25 @@
         "supply_chain"
       ],
       "milestones": [
+        {
+          "id": "ms-8f1f26112e74",
+          "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+          "summary": "Analysis of GitHub commit history reveals a two-year Chinese cyber espionage campaign (Operation ShadowCloud) targeting governments in Asia and Africa, uncovering over 80,000 command-and-control instr",
+          "category": "Cybersecurity",
+          "subcategory": "threat_intelligence",
+          "value": 80409,
+          "unit": "commands",
+          "source": "Security researchers",
+          "date": "2026-12-04",
+          "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": true,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
         {
           "id": "ms-e09d3978653c",
           "title": "Critical Erlang/OTP TLS Flaw Allows Server Impersonation (CVE-2026-124286)",
@@ -3364,6 +3402,35 @@
           },
           "category": "Military & Defense",
           "is_new": false
+        }
+      ]
+    },
+    "Mathematics": {
+      "name": "Mathematics",
+      "icon": "📌",
+      "color": "#aaaaaa",
+      "subcategories": [
+        "fairness_theory"
+      ],
+      "milestones": [
+        {
+          "id": "ms-f591678ab6ea",
+          "title": "Mathematicians prove envy-free fairness benchmark unachievable via counterexample",
+          "summary": "A new counterexample demonstrates that a widely studied envy-free fairness criterion cannot always be satisfied, resolving a long-standing question in algorithmic game theory.",
+          "category": "Mathematics",
+          "subcategory": "fairness_theory",
+          "value": null,
+          "unit": null,
+          "source": "Quanta Magazine",
+          "date": "2026-12-02",
+          "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": true,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
         }
       ]
     }
