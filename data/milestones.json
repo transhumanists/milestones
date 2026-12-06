@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-05T15:43:03.750118Z",
+  "last_update": "2026-12-06T15:46:10.443491Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -2665,19 +2665,38 @@
       ],
       "milestones": [
         {
+          "id": "ms-2825637e4e31",
+          "title": "OpenAI and Anthropic Discover Cryptography Weaknesses During AI Model Testing",
+          "summary": "AI models from OpenAI and Anthropic uncovered previously unknown weaknesses in internet cryptography during testing, prompting a U.S. government warning.",
+          "category": "Cybersecurity",
+          "subcategory": "encryption",
+          "value": null,
+          "unit": null,
+          "source": "OpenAI and Anthropic",
+          "date": "2026-12-05",
+          "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 37.7749,
+            "lon": -122.4194
+          }
+        },
+        {
           "id": "ms-8f1f26112e74",
-          "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-          "summary": "Analysis of GitHub commit history reveals a two-year Chinese cyber espionage campaign (Operation ShadowCloud) targeting governments in Asia and Africa, uncovering over 80,000 command-and-control instr",
+          "title": "GitHub commit analysis exposes 80,409 espionage commands from Chinese-speaking hackers",
+          "summary": "Analysis of GitHub commit history reveals 80,409 command-and-control instructions used by Chinese-speaking hackers in the two-year Operation ShadowCloud espionage campaign targeting governments in Asi",
           "category": "Cybersecurity",
           "subcategory": "threat_intelligence",
           "value": 80409,
           "unit": "commands",
-          "source": "Security researchers",
+          "source": "security researchers",
           "date": "2026-12-04",
           "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
           "is_record": false,
-          "is_breakthrough": true,
-          "is_new": true,
+          "is_breakthrough": false,
+          "is_new": false,
           "geolocation": {
             "lat": 0.0,
             "lon": 0.0
@@ -3402,35 +3421,6 @@
           },
           "category": "Military & Defense",
           "is_new": false
-        }
-      ]
-    },
-    "Mathematics": {
-      "name": "Mathematics",
-      "icon": "📌",
-      "color": "#aaaaaa",
-      "subcategories": [
-        "fairness_theory"
-      ],
-      "milestones": [
-        {
-          "id": "ms-f591678ab6ea",
-          "title": "Mathematicians prove envy-free fairness benchmark unachievable via counterexample",
-          "summary": "A new counterexample demonstrates that a widely studied envy-free fairness criterion cannot always be satisfied, resolving a long-standing question in algorithmic game theory.",
-          "category": "Mathematics",
-          "subcategory": "fairness_theory",
-          "value": null,
-          "unit": null,
-          "source": "Quanta Magazine",
-          "date": "2026-12-02",
-          "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": true,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
         }
       ]
     }

@@ -2,7 +2,7 @@
 
 > **Live dashboard:** [transhumanists.github.io](https://transhumanists.github.io) · **API engine:** [transhumanists/apis](https://github.com/transhumanists/apis)
 
-*Auto-generated: 2026-12-05T15:43:03.755594Z · 179 active milestones across 8 categories*
+*Auto-generated: 2026-12-06T15:46:10.449300Z · 179 active milestones across 7 categories*
 
 ---
 
@@ -179,36 +179,37 @@
 
 | # | Subcategory | Milestone | Value | Source | Date |
 |:---|:------------|:-----------|:------|:-------|:-----|
-| 1 | `threat_intelligence` | GitHub Commit History Exposes 80,409 Espionage Com 🆕 | **80409** commands | Security researchers | 2026-12-04 |
-| 2 | `exploits` | Critical Erlang/OTP TLS Flaw Allows Server Imperso  | **9.1** CVSS | Erlang/OTP Team | 2026-11-30 |
-| 3 | `supply_chain` | Critical RubyGems.org Vulnerability Allows Remote   | — | RubyGems.org maintai | 2026-11-30 |
-| 4 | `exploits` | Switzerland Confirms First AI-Assisted Cyberattack  | — | Swiss National Cyber | 2026-11-27 |
-| 5 | `zero_day` | Cacti Zero-Day Allows Unauthenticated RCE in Four   | — | Independent security | 2026-11-27 |
-| 6 | `threat_intelligence` | Google reveals threat actors using autonomous AI a  | — | Google | 2026-11-16 |
-| 7 | `mitigations` | Operation Endgame seizes 6.4M stolen logins in tak  | **6.4** million logins | Germany's Federal Cr | 2026-11-13 |
-| 8 | `supply_chain` | Trezor Confirms Hardware Supply Chain Implants Ste  | **3** wallets | Trezor | 2026-11-13 |
-| 9 | `exploits` | Mior and Skyfall attacks break AMD SEV-SNP VM conf  | — | Security researchers | 2026-11-13 |
-| 10 | `supply_chain` | Attacker hijacks 4,837 GitHub accounts for CI secr  | **4837** accounts | Aikido Security | 2026-11-12 |
-| 11 | `exploits` | Critical Zoom Workplace Vulnerability Allows Unaut  | **9.6** CVSS | Zoom | 2026-11-11 |
-| 12 | `threat_intelligence` | Claude Code 'Don't Ask Again' Feature Exposes Secr  | **1122** public repositories | Apiiro | 2026-11-07 |
-| 13 | `exploits` | OpenAI Launches GPT-6 Cyber AI Model Discovering 8  | **948** Linux exploits | OpenAI | 2026-11-06 |
-| 14 | `exploits` | Malicious Browser Extensions Exploit Claude Dispat  | — | Forever Security | 2026-11-06 |
-| 15 | `mitigations` | OpenSSH 10.6p2 fixes critical Alpine Linux auth by  | — | OpenSSH | 2026-11-05 |
-| 16 | `exploits` | FBI attributes record $6.43B crypto heist to North  | **6.43** billion USD | FBI | 2026-11-01 |
-| 17 | `defense_scores` | Google Gemini 4 Carbon achieves 88.2% on SEC-bench  | **88.2** % | Google | 2026-10-29 |
-| 18 | `supply_chain` | GitHub launches npm Firewall to block malicious pa  | — | GitHub | 2026-10-29 |
-| 19 | `exploits` | Widespread PHP Vulnerability Affects 70% of Websit  | **70** percent | Security Researchers | 2026-10-21 |
-| 20 | `threat_intelligence` | ROMULUS ClickFix Platform Discovered Delivering Le  | — | Forescout Research - | 2026-10-20 |
-| 21 | `exploits` | Hirudo Android Trojan Uses Patched Banking Apps to  | — | ThreatFabric | 2026-10-14 |
-| 22 | `mitigations` | Microsoft Patches Over 1,400 Security Flaws in Rec  | **1400** vulnerabilities | Microsoft | 2026-10-13 |
-| 23 | `exploits` | P7 DarkSword iOS Exploit Kit Adds Crypto Wallet Th  | — | iVerify | 2026-10-09 |
-| 24 | `mitigations` | Anthropic launches free AI-powered vulnerability s  | — | Anthropic | 2026-10-09 |
-| 25 | `threat_intelligence` | Cloudflare mitigates 18.2M network-layer DDoS atta  | **18.2** million attacks | Cloudflare | 2026-10-01 |
-| 26 | `exploits` | Elementor WordPress Plugin CSRF Vulnerability Allo  | **8.8** CVSS | Security researchers | 2026-09-26 |
-| 27 | `exploits` | Highest active CVSS score (0day)  | **10.0** CRITICAL | NVD / CISA | 2026-08-24 |
-| 28 | `encryption` | Post-quantum TLS deployment (Top 100)  | **34** % | Google Transparency | 2026-08-15 |
-| 29 | `encryption` | NIST PQC standard (CRYSTALS-Kyber)  | **256** bit security | NIST | 2026-06-01 |
-| 30 | `exploits` | Linux Kernel TCP Vulnerability CVE-2026-98432 Scor  | **9.8** CVSS | Linux Kernel CVE Tea | 2024-10-27 |
+| 1 | `encryption` | OpenAI and Anthropic Discover Cryptography Weaknes  | — | OpenAI and Anthropic | 2026-12-05 |
+| 2 | `threat_intelligence` | GitHub commit analysis exposes 80,409 espionage co  | **80409** commands | security researchers | 2026-12-04 |
+| 3 | `exploits` | Critical Erlang/OTP TLS Flaw Allows Server Imperso  | **9.1** CVSS | Erlang/OTP Team | 2026-11-30 |
+| 4 | `supply_chain` | Critical RubyGems.org Vulnerability Allows Remote   | — | RubyGems.org maintai | 2026-11-30 |
+| 5 | `exploits` | Switzerland Confirms First AI-Assisted Cyberattack  | — | Swiss National Cyber | 2026-11-27 |
+| 6 | `zero_day` | Cacti Zero-Day Allows Unauthenticated RCE in Four   | — | Independent security | 2026-11-27 |
+| 7 | `threat_intelligence` | Google reveals threat actors using autonomous AI a  | — | Google | 2026-11-16 |
+| 8 | `mitigations` | Operation Endgame seizes 6.4M stolen logins in tak  | **6.4** million logins | Germany's Federal Cr | 2026-11-13 |
+| 9 | `supply_chain` | Trezor Confirms Hardware Supply Chain Implants Ste  | **3** wallets | Trezor | 2026-11-13 |
+| 10 | `exploits` | Mior and Skyfall attacks break AMD SEV-SNP VM conf  | — | Security researchers | 2026-11-13 |
+| 11 | `supply_chain` | Attacker hijacks 4,837 GitHub accounts for CI secr  | **4837** accounts | Aikido Security | 2026-11-12 |
+| 12 | `exploits` | Critical Zoom Workplace Vulnerability Allows Unaut  | **9.6** CVSS | Zoom | 2026-11-11 |
+| 13 | `threat_intelligence` | Claude Code 'Don't Ask Again' Feature Exposes Secr  | **1122** public repositories | Apiiro | 2026-11-07 |
+| 14 | `exploits` | OpenAI Launches GPT-6 Cyber AI Model Discovering 8  | **948** Linux exploits | OpenAI | 2026-11-06 |
+| 15 | `exploits` | Malicious Browser Extensions Exploit Claude Dispat  | — | Forever Security | 2026-11-06 |
+| 16 | `mitigations` | OpenSSH 10.6p2 fixes critical Alpine Linux auth by  | — | OpenSSH | 2026-11-05 |
+| 17 | `exploits` | FBI attributes record $6.43B crypto heist to North  | **6.43** billion USD | FBI | 2026-11-01 |
+| 18 | `defense_scores` | Google Gemini 4 Carbon achieves 88.2% on SEC-bench  | **88.2** % | Google | 2026-10-29 |
+| 19 | `supply_chain` | GitHub launches npm Firewall to block malicious pa  | — | GitHub | 2026-10-29 |
+| 20 | `exploits` | Widespread PHP Vulnerability Affects 70% of Websit  | **70** percent | Security Researchers | 2026-10-21 |
+| 21 | `threat_intelligence` | ROMULUS ClickFix Platform Discovered Delivering Le  | — | Forescout Research - | 2026-10-20 |
+| 22 | `exploits` | Hirudo Android Trojan Uses Patched Banking Apps to  | — | ThreatFabric | 2026-10-14 |
+| 23 | `mitigations` | Microsoft Patches Over 1,400 Security Flaws in Rec  | **1400** vulnerabilities | Microsoft | 2026-10-13 |
+| 24 | `exploits` | P7 DarkSword iOS Exploit Kit Adds Crypto Wallet Th  | — | iVerify | 2026-10-09 |
+| 25 | `mitigations` | Anthropic launches free AI-powered vulnerability s  | — | Anthropic | 2026-10-09 |
+| 26 | `threat_intelligence` | Cloudflare mitigates 18.2M network-layer DDoS atta  | **18.2** million attacks | Cloudflare | 2026-10-01 |
+| 27 | `exploits` | Elementor WordPress Plugin CSRF Vulnerability Allo  | **8.8** CVSS | Security researchers | 2026-09-26 |
+| 28 | `exploits` | Highest active CVSS score (0day)  | **10.0** CRITICAL | NVD / CISA | 2026-08-24 |
+| 29 | `encryption` | Post-quantum TLS deployment (Top 100)  | **34** % | Google Transparency | 2026-08-15 |
+| 30 | `encryption` | NIST PQC standard (CRYSTALS-Kyber)  | **256** bit security | NIST | 2026-06-01 |
+| 31 | `exploits` | Linux Kernel TCP Vulnerability CVE-2026-98432 Scor  | **9.8** CVSS | Linux Kernel CVE Tea | 2024-10-27 |
 
 ## 6. Spaceflight & Aeronautics 🚀
 
@@ -233,13 +234,5 @@
 | 4 | `naval` | Carrier air wing sorties/day (USS Gerald R. Ford)  | **270** sorties | US Navy | 2026-05-01 |
 | 5 | `air_defense` | Iron Dome intercept success (2026 Q1)  | **96.8** % | Rafael / IDF | 2026-04-01 |
 
-## 8. Mathematics 📌
-
-*Color: #aaaaaa · Subcategories: 1*
-
-| # | Subcategory | Milestone | Value | Source | Date |
-|:---|:------------|:-----------|:------|:-------|:-----|
-| 1 | `fairness_theory` | Mathematicians prove envy-free fairness benchmark  🆕 | — | Quanta Magazine | 2026-12-02 |
-
 ---
-*Last auto-generated: 2026-12-05T15:43:03.755594Z · Pipeline: `transhumanists/apis`*
+*Last auto-generated: 2026-12-06T15:46:10.449300Z · Pipeline: `transhumanists/apis`*
