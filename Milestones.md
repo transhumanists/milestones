@@ -2,7 +2,7 @@
 
 > **Live dashboard:** [transhumanists.github.io](https://transhumanists.github.io) · **API engine:** [transhumanists/apis](https://github.com/transhumanists/apis)
 
-*Auto-generated: 2026-12-06T15:46:10.449300Z · 179 active milestones across 7 categories*
+*Auto-generated: 2026-12-07T19:20:48.955303Z · 182 active milestones across 7 categories*
 
 ---
 
@@ -76,76 +76,79 @@
 
 | # | Subcategory | Milestone | Value | Source | Date |
 |:---|:------------|:-----------|:------|:-------|:-----|
-| 1 | `multimodal` | Qure-VL achieves automated radiology reporting acr  | **100** finding concepts | Qure.ai | 2026-12-04 |
-| 2 | `agentic_ai` | EDGAR framework enables adaptive error recovery fo  | — | arXiv | 2026-12-04 |
-| 3 | `benchmarks` | TraceWitness: Evidence-Grounded Evaluation of Chai  | — | arXiv | 2026-12-04 |
-| 4 | `agentic_ai` | Jacobian Steering Induces Sustained Reasoning in Q  | — | arXiv | 2026-12-03 |
-| 5 | `agentic_ai` | Gemini API adds mid-conversation instruction and t  | — | Google | 2026-12-03 |
-| 6 | `frontier_models` | Search-Native Pretraining teaches language models   | — | arXiv | 2026-11-26 |
-| 7 | `agentic_ai` | MedicalRSI: Recursive Self-Improving Medical Agent  | — | arXiv | 2026-11-23 |
-| 8 | `agentic_ai` | Correct Precedents Induce Policy Violations in On-  | — | arXiv | 2026-11-23 |
-| 9 | `benchmarks` | LLM native axes show cross-model and brain alignme  | — | arXiv | 2026-11-23 |
-| 10 | `inference_cost` | LongCat Recall Sparse Attention: Co-Designed Retri  | — | arXiv | 2026-11-23 |
-| 11 | `benchmarks` | MInfoVisQA multilingual benchmark for InfoVis QA w  | **8960** QA configurations | arXiv | 2026-11-19 |
-| 12 | `math_reasoning` | Limite 1B - Violetto achieves 94.01% on mathematic  | **94.01** % | Limite Research | 2026-11-19 |
-| 13 | `frontier_models` | Token Commitment as Control Surface for Steering M  | — | arXiv | 2026-11-19 |
-| 14 | `benchmarks` | RSI-PDEbench: 1,001-case benchmark for self-improv  | **1001** cases | arXiv | 2026-11-14 |
-| 15 | `math_reasoning` | Proof-step verification boosts math reasoning prec  | **46** percentage points | arXiv preprint | 2026-11-14 |
-| 16 | `multimodal` | Neuro-VL: Frontier Vision-Language Model for Human  | — | arXiv (preprint) | 2026-11-14 |
-| 17 | `inference_cost` | Training-free entropy-gated decoding cuts LLM toke  | **34.9** % token reduction | arXiv | 2026-11-10 |
-| 18 | `benchmarks` | Khmer PFGen-Bench: First judge-free benchmark for   | — | arXiv | 2026-11-10 |
-| 19 | `agentic_ai` | MARS: Retriever-Free Multilingual Search Agents  | — | arXiv | 2026-11-09 |
-| 20 | `benchmarks` | First judge-free benchmark for open-ended Khmer ge  | — | arXiv | 2026-11-09 |
-| 21 | `code_generation` | Behavior-Conditioned Symbolic Synthesis (BCSS) sca  | — | arXiv | 2026-11-07 |
-| 22 | `agentic_ai` | Generate-then-Rank: Symbolic Goal Interpretation f  | — | arXiv | 2026-11-06 |
-| 23 | `inference_cost` | FlashOffloading: Low-Latency KV Cache Offloading f  | — | arXiv preprint | 2026-11-06 |
-| 24 | `benchmarks` | PAYWORTHY benchmark evaluates LLM predictions of A  | **1494** jobs | arXiv | 2026-11-05 |
-| 25 | `multimodal` | Google releases Gemini Omni 1.2 Flash with faster,  | — | Google | 2026-11-05 |
-| 26 | `agentic_ai` | Novel Method Tests AI Introspection by Injecting T  | — | Quanta Magazine | 2026-11-04 |
-| 27 | `benchmarks` | CST-Bench: New benchmark for counterfactual spatia  | **7082** examples | arXiv | 2026-11-01 |
-| 28 | `benchmarks` | PreRun benchmark launched for pre-execution deep l  | **2685** records | arXiv | 2026-11-01 |
-| 29 | `benchmarks` | HireWatch benchmark evaluates LLM compliance with   | **200** questions | arXiv | 2026-11-01 |
-| 30 | `benchmarks` | Grammar-lens benchmark reveals incremental reasoni  | **52** percent | arXiv authors | 2026-11-01 |
-| 31 | `benchmarks` | First 1B-parameter monolingual Icelandic encoder t  | **1000000000** parameters | University of Icelan | 2026-10-28 |
-| 32 | `multimodal` | Omni-Woodpecker: Training-Free Hallucination Corre  | — | arXiv | 2026-10-21 |
-| 33 | `benchmarks` | ReuF2F: New Benchmark for Coding Agents on Formali  | — | arXiv | 2026-10-21 |
-| 34 | `math_reasoning` | AI proves Quasi-Riemann Hypothesis  | — | Quanta Magazine | 2026-10-19 |
-| 35 | `agentic_ai` | Self-Evolving Coding Agents via Harness-Policy Opt  | — | arXiv | 2026-10-19 |
-| 36 | `benchmarks` | RealCLI: Unified Benchmark for Human-Agent CLI Col  | — | arXiv | 2026-10-19 |
-| 37 | `benchmarks` | EmbodiedCLBench: First benchmark for continual lea  | — | arXiv | 2026-10-13 |
-| 38 | `multimodal` | Few-shot multimodal representation alignment via d  | — | arXiv | 2026-10-13 |
-| 39 | `agentic_ai` | CLEAT: Value-Guided Clarification for Interactive   | — | arXiv | 2026-10-13 |
-| 40 | `inference_cost` | Persistent KV cache enables 50M-token context wind  | **50000000** tokens | arXiv (galahad-kv au | 2026-10-09 |
-| 41 | `inference_cost` | Prefill-Only Decision Models Reduce Inference Cost  | **100** x | arXiv | 2026-10-07 |
-| 42 | `gpu_efficiency` | Format-aware fusion enables fast FP4 pretraining a  | **160** billion tokens | arXiv | 2026-10-03 |
-| 43 | `low_resource_speech` | TutlAit v1: first crowdsourced Moroccan Tamazight   | — | arXiv | 2026-10-02 |
-| 44 | `benchmarks` | BACKDROP benchmark evaluates agent robustness unde  | — | arXiv | 2026-10-02 |
-| 45 | `benchmarks` | Tampered ML benchmark introduced for evaluating LL  | **1858** item-pairs | arXiv | 2026-10-01 |
-| 46 | `benchmarks` | Forecast-Dojo: Replayable Benchmark for LLM Foreca  | **1568** events | arXiv preprint | 2026-09-25 |
-| 47 | `benchmarks` | New evaluation protocol detects sequential reappea  | — | arXiv (Cornell Unive | 2026-09-23 |
-| 48 | `agentic_ai` | STAM: State-Transition-Aware Memory for Clinical L  | — | arXiv | 2026-09-01 |
-| 49 | `frontier_models` | MMLU benchmark  | **94.7** % | OpenAI GPT-6 | 2026-08-19 |
-| 50 | `agentic_ai` | HumanEval pass@1  | **98.4** % | Anthropic Claude-4 | 2026-08-15 |
-| 51 | `frontier_models` | Training compute (FLOP)  | **2.4e+25** FLOP | Google Gemini-Ultra | 2026-08-01 |
-| 52 | `agentic_ai` | CrystalMem: Elastic Memory for Self-Evolving LLM A  | **50** % | CrystalMem Research  | 2026-07-31 |
-| 53 | `gpu_efficiency` | Training TFLOPS/W  | **2.1** TFLOPS/W | NVIDIA GB300 | 2026-07-28 |
-| 54 | `agentic_ai` | Autonomous task completion rate  | **87.3** % | AutoGPT v4 | 2026-07-20 |
-| 55 | `benchmarks` | EgoSafetyBench: 1,200-scenario egocentric video be  | **1200** scenarios | Research consortium | 2026-06-30 |
-| 56 | `benchmarks` | ALEE benchmark evaluates text embeddings across 27  | **275** languages | Andrian0s | 2026-06-30 |
-| 57 | `agentic_ai` | ASPIRE achieves up to 77% improvement on robotic m  | **77** percent improvement | ASPIRE Research Team | 2026-06-30 |
-| 58 | `inference_cost` | Neurosymbolic layer cuts LLM token usage 50% and b  | **50** percent token reduction | Research paper (auth | 2026-06-30 |
-| 59 | `benchmarks` | Evaluation-as-Search adaptive probing finds 2.5× m  | **2.5** x | Research Team | 2026-06-30 |
-| 60 | `benchmarks` | CNN beats prior best on RADAI radiological detecti  | **1** false alarms per hour | Academic research te | 2026-06-30 |
-| 61 | `agentic_ai` | Persistent memory architecture enables 86.7% coord  | **0.867** coordination_score | Research Team | 2026-06-30 |
-| 62 | `multimodal` | ORACLE-2 Omni achieves 0.73 macro F1 for real-time  | **0.73** macro F1 score | ZTF collaboration /  | 2026-06-30 |
-| 63 | `benchmarks` | SLIM-RL matches TraceRL MATH500 accuracy with 0.46  | **0.46** x | SLIM-RL authors | 2026-06-30 |
-| 64 | `multimodal` | Adaptive Perturbation Selection Boosts Audio-Langu  | **81.4** % accuracy | Research Institution | 2026-06-30 |
-| 65 | `agentic_ai` | Mnemosyne introduces Agentic Transaction Processin  | **5.9** % throughput overhead | Academic researchers | 2026-06-30 |
-| 66 | `benchmarks` | SEFORA Corpus and UniMatch Framework for LLM Writi  | **0.4** F1 score | Academic researchers | 2026-06-30 |
-| 67 | `benchmarks` | New diagnostic framework reveals frontier LLMs str  | — | Unknown | 2026-06-30 |
-| 68 | `benchmarks` | Theoretical sample complexity bounds for Gumbel-Ma  | — | arXiv preprint | 2026-06-30 |
-| 69 | `frontier_models` | Seed2.0: New Frontier Model Series with World-Lead  | — | ByteDance | 2026-06-30 |
-| 70 | `test_time_adaptation` | Multi-hypothesis TTA framework mitigates underspec  | — | Unknown | 2026-06-30 |
+| 1 | `benchmarks` | LSTM achieves 86.2% top-1 accuracy in one-step veh  | **86.2** percent | arXiv | 2026-12-07 |
+| 2 | `inference_cost` | ExpertScaler: Runtime Policy for MoE Load Balancin  | — | arXiv | 2026-12-07 |
+| 3 | `multimodal` | Unified Continuous Diffusion for Multimodal Modeli  | — | arXiv | 2026-12-06 |
+| 4 | `multimodal` | Qure-VL achieves automated radiology reporting acr  | **100** finding concepts | Qure.ai | 2026-12-04 |
+| 5 | `agentic_ai` | EDGAR framework enables adaptive error recovery fo  | — | arXiv | 2026-12-04 |
+| 6 | `benchmarks` | TraceWitness: Evidence-Grounded Evaluation of Chai  | — | arXiv | 2026-12-04 |
+| 7 | `agentic_ai` | Jacobian Steering Induces Sustained Reasoning in Q  | — | arXiv | 2026-12-03 |
+| 8 | `agentic_ai` | Gemini API adds mid-conversation instruction and t  | — | Google | 2026-12-03 |
+| 9 | `frontier_models` | Search-Native Pretraining teaches language models   | — | arXiv | 2026-11-26 |
+| 10 | `agentic_ai` | MedicalRSI: Recursive Self-Improving Medical Agent  | — | arXiv | 2026-11-23 |
+| 11 | `agentic_ai` | Correct Precedents Induce Policy Violations in On-  | — | arXiv | 2026-11-23 |
+| 12 | `benchmarks` | LLM native axes show cross-model and brain alignme  | — | arXiv | 2026-11-23 |
+| 13 | `inference_cost` | LongCat Recall Sparse Attention: Co-Designed Retri  | — | arXiv | 2026-11-23 |
+| 14 | `benchmarks` | MInfoVisQA multilingual benchmark for InfoVis QA w  | **8960** QA configurations | arXiv | 2026-11-19 |
+| 15 | `math_reasoning` | Limite 1B - Violetto achieves 94.01% on mathematic  | **94.01** % | Limite Research | 2026-11-19 |
+| 16 | `frontier_models` | Token Commitment as Control Surface for Steering M  | — | arXiv | 2026-11-19 |
+| 17 | `benchmarks` | RSI-PDEbench: 1,001-case benchmark for self-improv  | **1001** cases | arXiv | 2026-11-14 |
+| 18 | `math_reasoning` | Proof-step verification boosts math reasoning prec  | **46** percentage points | arXiv preprint | 2026-11-14 |
+| 19 | `multimodal` | Neuro-VL: Frontier Vision-Language Model for Human  | — | arXiv (preprint) | 2026-11-14 |
+| 20 | `inference_cost` | Training-free entropy-gated decoding cuts LLM toke  | **34.9** % token reduction | arXiv | 2026-11-10 |
+| 21 | `benchmarks` | Khmer PFGen-Bench: First judge-free benchmark for   | — | arXiv | 2026-11-10 |
+| 22 | `agentic_ai` | MARS: Retriever-Free Multilingual Search Agents  | — | arXiv | 2026-11-09 |
+| 23 | `benchmarks` | First judge-free benchmark for open-ended Khmer ge  | — | arXiv | 2026-11-09 |
+| 24 | `code_generation` | Behavior-Conditioned Symbolic Synthesis (BCSS) sca  | — | arXiv | 2026-11-07 |
+| 25 | `agentic_ai` | Generate-then-Rank: Symbolic Goal Interpretation f  | — | arXiv | 2026-11-06 |
+| 26 | `inference_cost` | FlashOffloading: Low-Latency KV Cache Offloading f  | — | arXiv preprint | 2026-11-06 |
+| 27 | `benchmarks` | PAYWORTHY benchmark evaluates LLM predictions of A  | **1494** jobs | arXiv | 2026-11-05 |
+| 28 | `multimodal` | Google releases Gemini Omni 1.2 Flash with faster,  | — | Google | 2026-11-05 |
+| 29 | `agentic_ai` | Novel Method Tests AI Introspection by Injecting T  | — | Quanta Magazine | 2026-11-04 |
+| 30 | `benchmarks` | CST-Bench: New benchmark for counterfactual spatia  | **7082** examples | arXiv | 2026-11-01 |
+| 31 | `benchmarks` | PreRun benchmark launched for pre-execution deep l  | **2685** records | arXiv | 2026-11-01 |
+| 32 | `benchmarks` | HireWatch benchmark evaluates LLM compliance with   | **200** questions | arXiv | 2026-11-01 |
+| 33 | `benchmarks` | Grammar-lens benchmark reveals incremental reasoni  | **52** percent | arXiv authors | 2026-11-01 |
+| 34 | `benchmarks` | First 1B-parameter monolingual Icelandic encoder t  | **1000000000** parameters | University of Icelan | 2026-10-28 |
+| 35 | `multimodal` | Omni-Woodpecker: Training-Free Hallucination Corre  | — | arXiv | 2026-10-21 |
+| 36 | `benchmarks` | ReuF2F: New Benchmark for Coding Agents on Formali  | — | arXiv | 2026-10-21 |
+| 37 | `math_reasoning` | AI proves Quasi-Riemann Hypothesis  | — | Quanta Magazine | 2026-10-19 |
+| 38 | `agentic_ai` | Self-Evolving Coding Agents via Harness-Policy Opt  | — | arXiv | 2026-10-19 |
+| 39 | `benchmarks` | RealCLI: Unified Benchmark for Human-Agent CLI Col  | — | arXiv | 2026-10-19 |
+| 40 | `benchmarks` | EmbodiedCLBench: First benchmark for continual lea  | — | arXiv | 2026-10-13 |
+| 41 | `multimodal` | Few-shot multimodal representation alignment via d  | — | arXiv | 2026-10-13 |
+| 42 | `agentic_ai` | CLEAT: Value-Guided Clarification for Interactive   | — | arXiv | 2026-10-13 |
+| 43 | `inference_cost` | Persistent KV cache enables 50M-token context wind  | **50000000** tokens | arXiv (galahad-kv au | 2026-10-09 |
+| 44 | `inference_cost` | Prefill-Only Decision Models Reduce Inference Cost  | **100** x | arXiv | 2026-10-07 |
+| 45 | `gpu_efficiency` | Format-aware fusion enables fast FP4 pretraining a  | **160** billion tokens | arXiv | 2026-10-03 |
+| 46 | `low_resource_speech` | TutlAit v1: first crowdsourced Moroccan Tamazight   | — | arXiv | 2026-10-02 |
+| 47 | `benchmarks` | BACKDROP benchmark evaluates agent robustness unde  | — | arXiv | 2026-10-02 |
+| 48 | `benchmarks` | Tampered ML benchmark introduced for evaluating LL  | **1858** item-pairs | arXiv | 2026-10-01 |
+| 49 | `benchmarks` | Forecast-Dojo: Replayable Benchmark for LLM Foreca  | **1568** events | arXiv preprint | 2026-09-25 |
+| 50 | `benchmarks` | New evaluation protocol detects sequential reappea  | — | arXiv (Cornell Unive | 2026-09-23 |
+| 51 | `agentic_ai` | STAM: State-Transition-Aware Memory for Clinical L  | — | arXiv | 2026-09-01 |
+| 52 | `frontier_models` | MMLU benchmark  | **94.7** % | OpenAI GPT-6 | 2026-08-19 |
+| 53 | `agentic_ai` | HumanEval pass@1  | **98.4** % | Anthropic Claude-4 | 2026-08-15 |
+| 54 | `frontier_models` | Training compute (FLOP)  | **2.4e+25** FLOP | Google Gemini-Ultra | 2026-08-01 |
+| 55 | `agentic_ai` | CrystalMem: Elastic Memory for Self-Evolving LLM A  | **50** % | CrystalMem Research  | 2026-07-31 |
+| 56 | `gpu_efficiency` | Training TFLOPS/W  | **2.1** TFLOPS/W | NVIDIA GB300 | 2026-07-28 |
+| 57 | `agentic_ai` | Autonomous task completion rate  | **87.3** % | AutoGPT v4 | 2026-07-20 |
+| 58 | `benchmarks` | EgoSafetyBench: 1,200-scenario egocentric video be  | **1200** scenarios | Research consortium | 2026-06-30 |
+| 59 | `benchmarks` | ALEE benchmark evaluates text embeddings across 27  | **275** languages | Andrian0s | 2026-06-30 |
+| 60 | `agentic_ai` | ASPIRE achieves up to 77% improvement on robotic m  | **77** percent improvement | ASPIRE Research Team | 2026-06-30 |
+| 61 | `inference_cost` | Neurosymbolic layer cuts LLM token usage 50% and b  | **50** percent token reduction | Research paper (auth | 2026-06-30 |
+| 62 | `benchmarks` | Evaluation-as-Search adaptive probing finds 2.5× m  | **2.5** x | Research Team | 2026-06-30 |
+| 63 | `benchmarks` | CNN beats prior best on RADAI radiological detecti  | **1** false alarms per hour | Academic research te | 2026-06-30 |
+| 64 | `agentic_ai` | Persistent memory architecture enables 86.7% coord  | **0.867** coordination_score | Research Team | 2026-06-30 |
+| 65 | `multimodal` | ORACLE-2 Omni achieves 0.73 macro F1 for real-time  | **0.73** macro F1 score | ZTF collaboration /  | 2026-06-30 |
+| 66 | `benchmarks` | SLIM-RL matches TraceRL MATH500 accuracy with 0.46  | **0.46** x | SLIM-RL authors | 2026-06-30 |
+| 67 | `multimodal` | Adaptive Perturbation Selection Boosts Audio-Langu  | **81.4** % accuracy | Research Institution | 2026-06-30 |
+| 68 | `agentic_ai` | Mnemosyne introduces Agentic Transaction Processin  | **5.9** % throughput overhead | Academic researchers | 2026-06-30 |
+| 69 | `benchmarks` | SEFORA Corpus and UniMatch Framework for LLM Writi  | **0.4** F1 score | Academic researchers | 2026-06-30 |
+| 70 | `benchmarks` | New diagnostic framework reveals frontier LLMs str  | — | Unknown | 2026-06-30 |
+| 71 | `benchmarks` | Theoretical sample complexity bounds for Gumbel-Ma  | — | arXiv preprint | 2026-06-30 |
+| 72 | `frontier_models` | Seed2.0: New Frontier Model Series with World-Lead  | — | ByteDance | 2026-06-30 |
+| 73 | `test_time_adaptation` | Multi-hypothesis TTA framework mitigates underspec  | — | Unknown | 2026-06-30 |
 
 ## 3. Quantum Physics ⚛️
 
@@ -235,4 +238,4 @@
 | 5 | `air_defense` | Iron Dome intercept success (2026 Q1)  | **96.8** % | Rafael / IDF | 2026-04-01 |
 
 ---
-*Last auto-generated: 2026-12-06T15:46:10.449300Z · Pipeline: `transhumanists/apis`*
+*Last auto-generated: 2026-12-07T19:20:48.955303Z · Pipeline: `transhumanists/apis`*

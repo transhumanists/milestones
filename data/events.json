@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-06T15:46:10.443491Z",
+  "last_update": "2026-12-07T19:20:48.949662Z",
   "version": "2.0.0",
   "events": [
     {
@@ -874,6 +874,45 @@
       }
     },
     {
+      "id": "ev-ms-2825637e4e31",
+      "title": "OpenAI and Anthropic Discover Cryptography Weaknesses During AI Model Testing",
+      "category": "Cybersecurity",
+      "value": "OpenAI and Anthropic Discover Cryptography Weaknesses During AI Model Testing",
+      "source": "OpenAI and Anthropic",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "date": "2026-12-05",
+      "geolocation": {
+        "lat": 37.7749,
+        "lon": -122.4194
+      }
+    },
+    {
+      "id": "ev-cyber-002",
+      "title": "Post-quantum TLS deployment (Top 100)",
+      "category": "Cybersecurity",
+      "value": "34 %",
+      "source": "Google Transparency",
+      "url": "https://transparencyreport.google.com",
+      "date": "2026-08-15",
+      "geolocation": {
+        "lat": 37.4219,
+        "lon": -122.084
+      }
+    },
+    {
+      "id": "ev-cyber-003",
+      "title": "NIST PQC standard (CRYSTALS-Kyber)",
+      "category": "Cybersecurity",
+      "value": "256 bit security",
+      "source": "NIST",
+      "url": "https://csrc.nist.gov",
+      "date": "2026-06-01",
+      "geolocation": {
+        "lat": 38.8951,
+        "lon": -77.0364
+      }
+    },
+    {
       "id": "ev-ms-1d287a465cf5",
       "title": "Google reveals threat actors using autonomous AI agents for exploit development",
       "category": "Cybersecurity",
@@ -1040,45 +1079,6 @@
       "geolocation": {
         "lat": 37.4219,
         "lon": -122.084
-      }
-    },
-    {
-      "id": "ev-cyber-002",
-      "title": "Post-quantum TLS deployment (Top 100)",
-      "category": "Cybersecurity",
-      "value": "34 %",
-      "source": "Google Transparency",
-      "url": "https://transparencyreport.google.com",
-      "date": "2026-08-15",
-      "geolocation": {
-        "lat": 37.4219,
-        "lon": -122.084
-      }
-    },
-    {
-      "id": "ev-cyber-003",
-      "title": "NIST PQC standard (CRYSTALS-Kyber)",
-      "category": "Cybersecurity",
-      "value": "256 bit security",
-      "source": "NIST",
-      "url": "https://csrc.nist.gov",
-      "date": "2026-06-01",
-      "geolocation": {
-        "lat": 38.8951,
-        "lon": -77.0364
-      }
-    },
-    {
-      "id": "ev-ms-2825637e4e31",
-      "title": "OpenAI and Anthropic Discover Cryptography Weaknesses During AI Model Testing",
-      "category": "Cybersecurity",
-      "value": "OpenAI and Anthropic Discover Cryptography Weaknesses During AI Model Testing",
-      "source": "OpenAI and Anthropic",
-      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "date": "2026-12-05",
-      "geolocation": {
-        "lat": 37.7749,
-        "lon": -122.4194
       }
     },
     {

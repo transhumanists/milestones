@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-06T15:46:10.443491Z",
+  "last_update": "2026-12-07T19:20:48.949662Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -1099,6 +1099,63 @@
         "test_time_adaptation"
       ],
       "milestones": [
+        {
+          "id": "ms-ac67e4fa4c02",
+          "title": "LSTM achieves 86.2% top-1 accuracy in one-step vehicular mmWave beam prediction",
+          "summary": "An LSTM model predicts next transmit beam for vehicular mmWave links from 10 seconds of mobility traces, reaching 86.2% top-1 accuracy and 105.4 Mbps modeled throughput at 1-second horizon.",
+          "category": "Computing & AGI",
+          "subcategory": "benchmarks",
+          "value": 86.2,
+          "unit": "percent",
+          "source": "arXiv",
+          "date": "2026-12-07",
+          "url": "https://arxiv.org/abs/2612.06838",
+          "is_record": false,
+          "is_breakthrough": false,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-efe17052580b",
+          "title": "ExpertScaler: Runtime Policy for MoE Load Balancing",
+          "summary": "ExpertScaler dynamically replicates hot experts in MoE models to reduce stragglers and interconnect traffic during inference.",
+          "category": "Computing & AGI",
+          "subcategory": "inference_cost",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-12-07",
+          "url": "https://arxiv.org/abs/2612.06435",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-06e2ed115cf4",
+          "title": "Unified Continuous Diffusion for Multimodal Modeling",
+          "summary": "A new unified multimodal model uses continuous diffusion for both text and image generation, replacing mixed autoregressive and diffusion objectives.",
+          "category": "Computing & AGI",
+          "subcategory": "multimodal",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-12-06",
+          "url": "https://arxiv.org/abs/2612.06732",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
         {
           "id": "ms-1c7bd95df111",
           "title": "Qure-VL achieves automated radiology reporting across 100+ finding concepts",
