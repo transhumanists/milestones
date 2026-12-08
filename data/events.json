@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-07T19:20:48.949662Z",
+  "last_update": "2026-12-08T18:22:23.934336Z",
   "version": "2.0.0",
   "events": [
     {
@@ -212,9 +212,9 @@
     },
     {
       "id": "ev-ms-3797820e6e1d",
-      "title": "AI system RhoAgent enables programmable functional RNA design",
+      "title": "RhoAgent: Virtual scientist for programmable functional RNA design",
       "category": "Biotechnology",
-      "value": "AI system RhoAgent enables programmable functional RNA design",
+      "value": "RhoAgent: Virtual scientist for programmable functional RNA design",
       "source": "Nature Biotechnology",
       "url": "https://www.nature.com/articles/s41587-026-03362-3",
       "date": "2026-11-19",
@@ -468,6 +468,19 @@
       "geolocation": {
         "lat": 42.3375,
         "lon": -71.1061
+      }
+    },
+    {
+      "id": "ev-ms-d0640c9d722b",
+      "title": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing",
+      "category": "Biotechnology",
+      "value": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing",
+      "source": "Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03367-y",
+      "date": "2026-12-08",
+      "geolocation": {
+        "lat": 32.0603,
+        "lon": 118.7969
       }
     },
     {

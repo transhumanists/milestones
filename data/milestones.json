@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-07T19:20:48.949662Z",
+  "last_update": "2026-12-08T18:22:23.934336Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -26,6 +26,25 @@
         "ml_perturbation"
       ],
       "milestones": [
+        {
+          "id": "ms-d0640c9d722b",
+          "title": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing",
+          "summary": "Engineered ADARs achieve precise dual adenine and cytosine DNA base editing via mismatch programming, advancing gene editing versatility.",
+          "category": "Biotechnology",
+          "subcategory": "gene_editing",
+          "value": null,
+          "unit": null,
+          "source": "Nature Biotechnology",
+          "date": "2026-12-08",
+          "url": "https://www.nature.com/articles/s41587-026-03367-y",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 32.0603,
+            "lon": 118.7969
+          }
+        },
         {
           "id": "ms-aada780693b8",
           "title": "Ivonescimab beats Keytruda combo in first-line NSCLC with 30% reduction in progression or death",
@@ -123,8 +142,8 @@
         },
         {
           "id": "ms-3797820e6e1d",
-          "title": "AI system RhoAgent enables programmable functional RNA design",
-          "summary": "RhoAgent, a virtual scientist AI, designs functional RNA molecules by constraining secondary structure, base interactions, and functional motifs.",
+          "title": "RhoAgent: Virtual scientist for programmable functional RNA design",
+          "summary": "RhoAgent, a virtual scientist AI, designs functional RNA molecules by constraining secondary structure, base interactions, and functional motifs, enabling programmable RNA design.",
           "category": "Biotechnology",
           "subcategory": "synthetic_biology",
           "value": null,
@@ -1100,6 +1119,25 @@
       ],
       "milestones": [
         {
+          "id": "ms-e7e6274359ef",
+          "title": "prompt2adapter: Automated LoRA Generation from Task Descriptions",
+          "summary": "A new system automatically converts task descriptions and few examples into LoRA adapters, enabling efficient 'System 1.5' inference on deployed LLMs without per-row labeling.",
+          "category": "Computing & AGI",
+          "subcategory": "inference_cost",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-12-08",
+          "url": "https://arxiv.org/abs/2612.08325",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
           "id": "ms-ac67e4fa4c02",
           "title": "LSTM achieves 86.2% top-1 accuracy in one-step vehicular mmWave beam prediction",
           "summary": "An LSTM model predicts next transmit beam for vehicular mmWave links from 10 seconds of mobility traces, reaching 86.2% top-1 accuracy and 105.4 Mbps modeled throughput at 1-second horizon.",
@@ -1176,25 +1214,6 @@
           }
         },
         {
-          "id": "ms-ec9bff34bf48",
-          "title": "EDGAR framework enables adaptive error recovery for LLM agents using experience and graph guidance",
-          "summary": "Researchers introduce EDGAR, a novel framework that uses verifiers trained on successful and failed episodes plus execution dependency graphs to diagnose and recover from errors in LLM agent trajector",
-          "category": "Computing & AGI",
-          "subcategory": "agentic_ai",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-12-04",
-          "url": "https://arxiv.org/abs/2612.05065",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-d273d31b7e10",
           "title": "TraceWitness: Evidence-Grounded Evaluation of Chain-of-Thought Reconstructions",
           "summary": "TraceWitness introduces a benchmark framework for evaluating chain-of-thought reconstructions in tool-using agents, exposing gaps between semantic resemblance and execution fidelity.",
@@ -1205,6 +1224,25 @@
           "source": "arXiv",
           "date": "2026-12-04",
           "url": "https://arxiv.org/abs/2612.05074",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-ec9bff34bf48",
+          "title": "EDGAR framework enables adaptive error recovery for LLM agents using experience and graph guidance",
+          "summary": "Researchers introduce EDGAR, a novel framework that uses verifiers trained on successful and failed episodes plus execution dependency graphs to diagnose and recover from errors in LLM agent trajector",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-12-04",
+          "url": "https://arxiv.org/abs/2612.05065",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1252,6 +1290,25 @@
           }
         },
         {
+          "id": "ms-ce8b812b67ad",
+          "title": "CreativeTrace benchmark launched for idea provenance tracking in multi-party LLM deliberations",
+          "summary": "Researchers introduce CreativeTrace, the first benchmark for evaluating LLMs' ability to trace idea origins and evolution in long multi-party deliberations.",
+          "category": "Computing & AGI",
+          "subcategory": "benchmarks",
+          "value": null,
+          "unit": null,
+          "source": "Unknown",
+          "date": "2026-12-01",
+          "url": "https://arxiv.org/abs/2612.08376",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
           "id": "ms-6a34de218b0f",
           "title": "Search-Native Pretraining teaches language models search capability during pretraining",
           "summary": "A new pretraining paradigm augments corpora with web-search queries and retrieved responses, enabling models to learn search capabilities natively during pretraining rather than post-training.",
@@ -1262,44 +1319,6 @@
           "source": "arXiv",
           "date": "2026-11-26",
           "url": "https://arxiv.org/abs/2611.26809",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
-          "id": "ms-5053303ad547",
-          "title": "MedicalRSI: Recursive Self-Improving Medical Agents via Model-Harness Co-Evolution",
-          "summary": "New recursive self-improvement framework enables medical AI agents to continuously improve from clinical experience without fixed strategies.",
-          "category": "Computing & AGI",
-          "subcategory": "agentic_ai",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-11-23",
-          "url": "https://arxiv.org/abs/2611.26806",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
-          "id": "ms-5c99668e6bc0",
-          "title": "Correct Precedents Induce Policy Violations in On-Device LLM Agents",
-          "summary": "Researchers discover that on-device LLM agents can be led into policy violations by their own correct decisions, a new failure mode in local-cloud agent systems.",
-          "category": "Computing & AGI",
-          "subcategory": "agentic_ai",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-11-23",
-          "url": "https://arxiv.org/abs/2611.27216",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1338,6 +1357,44 @@
           "source": "arXiv",
           "date": "2026-11-23",
           "url": "https://arxiv.org/abs/2611.27233",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-5053303ad547",
+          "title": "MedicalRSI: Recursive Self-Improving Medical Agents via Model-Harness Co-Evolution",
+          "summary": "New recursive self-improvement framework enables medical AI agents to continuously improve from clinical experience without fixed strategies.",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-11-23",
+          "url": "https://arxiv.org/abs/2611.26806",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-5c99668e6bc0",
+          "title": "Correct Precedents Induce Policy Violations in On-Device LLM Agents",
+          "summary": "Researchers discover that on-device LLM agents can be led into policy violations by their own correct decisions, a new failure mode in local-cloud agent systems.",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-11-23",
+          "url": "https://arxiv.org/abs/2611.27216",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1499,25 +1556,6 @@
           }
         },
         {
-          "id": "ms-96de7417cda1",
-          "title": "MARS: Retriever-Free Multilingual Search Agents",
-          "summary": "MARS introduces retriever-free multilingual search agents that directly interact with raw corpora via executable commands, eliminating reliance on learned retrievers.",
-          "category": "Computing & AGI",
-          "subcategory": "agentic_ai",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-11-09",
-          "url": "https://arxiv.org/abs/2611.09090",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-dd36a3fd7923",
           "title": "First judge-free benchmark for open-ended Khmer generation",
           "summary": "Researchers introduce Khmer PFGen-Bench, the first judge-free benchmark for multi-sentence open-ended generation in Khmer, adapting a keyword-rule scorer from Japanese to a low-resource language.",
@@ -1528,6 +1566,25 @@
           "source": "arXiv",
           "date": "2026-11-09",
           "url": "https://arxiv.org/abs/2611.09222",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-96de7417cda1",
+          "title": "MARS: Retriever-Free Multilingual Search Agents",
+          "summary": "MARS introduces retriever-free multilingual search agents that directly interact with raw corpora via executable commands, eliminating reliance on learned retrievers.",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-11-09",
+          "url": "https://arxiv.org/abs/2611.09090",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1556,25 +1613,6 @@
           }
         },
         {
-          "id": "ms-4930d4a77b4b",
-          "title": "Generate-then-Rank: Symbolic Goal Interpretation for Embodied Agents",
-          "summary": "New two-stage generate-then-rank method improves symbolic goal interpretation for embodied agents using LLMs.",
-          "category": "Computing & AGI",
-          "subcategory": "agentic_ai",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-11-06",
-          "url": "https://arxiv.org/abs/2611.07825",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-51bcfbaae246",
           "title": "FlashOffloading: Low-Latency KV Cache Offloading for Long-Context LLM Serving",
           "summary": "FlashOffloading introduces a host-DRAM KV cache offloading technique that reduces latency and improves concurrency for long-context LLM inference.",
@@ -1585,6 +1623,25 @@
           "source": "arXiv preprint",
           "date": "2026-11-06",
           "url": "https://arxiv.org/abs/2611.07542",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-4930d4a77b4b",
+          "title": "Generate-then-Rank: Symbolic Goal Interpretation for Embodied Agents",
+          "summary": "New two-stage generate-then-rank method improves symbolic goal interpretation for embodied agents using LLMs.",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-11-06",
+          "url": "https://arxiv.org/abs/2611.07825",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1803,25 +1860,6 @@
           }
         },
         {
-          "id": "ms-8e04e5377614",
-          "title": "Self-Evolving Coding Agents via Harness-Policy Optimization",
-          "summary": "New recursive self-improvement framework (Self-HPO) co-evolves LLM policy models and their execution harnesses to advance autonomous coding agents.",
-          "category": "Computing & AGI",
-          "subcategory": "agentic_ai",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-10-19",
-          "url": "https://arxiv.org/abs/2610.22791",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-8e8ae326b12d",
           "title": "RealCLI: Unified Benchmark for Human-Agent CLI Collaboration",
           "summary": "Introduces REALCLI, a paired benchmark unifying task execution and human-agent collaboration quality evaluation for CLI agents via a five-dimensional framework.",
@@ -1832,6 +1870,25 @@
           "source": "arXiv",
           "date": "2026-10-19",
           "url": "https://arxiv.org/abs/2610.22507",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-8e04e5377614",
+          "title": "Self-Evolving Coding Agents via Harness-Policy Optimization",
+          "summary": "New recursive self-improvement framework (Self-HPO) co-evolves LLM policy models and their execution harnesses to advance autonomous coding agents.",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-10-19",
+          "url": "https://arxiv.org/abs/2610.22791",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
