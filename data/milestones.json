@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-08T18:22:23.934336Z",
+  "last_update": "2026-12-09T20:40:56.658424Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -26,6 +26,63 @@
         "ml_perturbation"
       ],
       "milestones": [
+        {
+          "id": "ms-b8db4f68f43c",
+          "title": "First plasmid DNA immunotherapy receives FDA approval",
+          "summary": "FDA approves first plasmid DNA immunotherapy, marking a regulatory milestone for DNA-based medicines.",
+          "category": "Biotechnology",
+          "subcategory": "immunotherapy",
+          "value": null,
+          "unit": null,
+          "source": "FDA",
+          "date": "2026-12-09",
+          "url": "https://www.nature.com/articles/s41587-026-03412-w",
+          "is_record": true,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 39.0555,
+            "lon": -77.038
+          }
+        },
+        {
+          "id": "ms-13f2f301aee8",
+          "title": "Scalable single-cell quantification of CRISPR–Cas9 edits",
+          "summary": "Nature Biotechnology publishes a methodological advance enabling high-throughput, single-cell resolution quantification of CRISPR–Cas9 editing outcomes.",
+          "category": "Biotechnology",
+          "subcategory": "gene_editing",
+          "value": null,
+          "unit": null,
+          "source": "Nature Biotechnology",
+          "date": "2026-12-09",
+          "url": "https://www.nature.com/articles/s41587-026-03421-9",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 32.0603,
+            "lon": 118.7969
+          }
+        },
+        {
+          "id": "ms-b1fcc2a576a3",
+          "title": "Plant-root-inspired bioadhesive achieves strong, biocompatible vascular repair",
+          "summary": "Researchers develop a plant-root-mimetic bioadhesive that rapidly seals blood vessels with high strength and biocompatibility, offering a promising alternative to sutures.",
+          "category": "Biotechnology",
+          "subcategory": "medical_implants",
+          "value": null,
+          "unit": null,
+          "source": "Nature Biotechnology",
+          "date": "2026-12-09",
+          "url": "https://www.nature.com/articles/s41587-026-03419-3",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 32.0603,
+            "lon": 118.7969
+          }
+        },
         {
           "id": "ms-d0640c9d722b",
           "title": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing",
@@ -293,25 +350,6 @@
           }
         },
         {
-          "id": "ms-9b3c098a1571",
-          "title": "mRNA vaccine protects dairy cows from H5N1 influenza",
-          "summary": "An mRNA-lipid nanoparticle vaccine successfully protects lactating dairy cows from H5N1 influenza infection, demonstrating a novel veterinary application of mRNA vaccine technology.",
-          "category": "Biotechnology",
-          "subcategory": "immunotherapy",
-          "value": null,
-          "unit": null,
-          "source": "Nature Biotechnology",
-          "date": "2026-10-28",
-          "url": "https://www.nature.com/articles/s41587-026-03343-6",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 32.0603,
-            "lon": 118.7969
-          }
-        },
-        {
           "id": "ms-e4b02d4f0790",
           "title": "Engineered compact Cas12m variant enables multiplexed gene activation in vivo",
           "summary": "Researchers developed a compact Cas12m variant (smCRISPRa) enabling high-efficiency multiplexed gene activation in mouse models.",
@@ -322,6 +360,25 @@
           "source": "Nature Biotechnology",
           "date": "2026-10-28",
           "url": "https://www.nature.com/articles/s41587-026-03352-5",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 32.0603,
+            "lon": 118.7969
+          }
+        },
+        {
+          "id": "ms-9b3c098a1571",
+          "title": "mRNA vaccine protects dairy cows from H5N1 influenza",
+          "summary": "An mRNA-lipid nanoparticle vaccine successfully protects lactating dairy cows from H5N1 influenza infection, demonstrating a novel veterinary application of mRNA vaccine technology.",
+          "category": "Biotechnology",
+          "subcategory": "immunotherapy",
+          "value": null,
+          "unit": null,
+          "source": "Nature Biotechnology",
+          "date": "2026-10-28",
+          "url": "https://www.nature.com/articles/s41587-026-03343-6",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -347,6 +404,25 @@
           "geolocation": {
             "lat": 0.0,
             "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-fdff7b9161cc",
+          "title": "Human AGO2-based programmable RNA editor ALTER avoids immune responses",
+          "summary": "Researchers developed ALTER, a programmable RNA base editor using human Argonaute 2, reducing immune risks and outperforming dCas13 editors.",
+          "category": "Biotechnology",
+          "subcategory": "gene_editing",
+          "value": null,
+          "unit": null,
+          "source": "Nature Biotechnology",
+          "date": "2026-10-22",
+          "url": "https://www.nature.com/articles/s41587-026-03358-z",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 32.0603,
+            "lon": 118.7969
           }
         },
         {
@@ -385,25 +461,6 @@
           "geolocation": {
             "lat": 0.0,
             "lon": 0.0
-          }
-        },
-        {
-          "id": "ms-fdff7b9161cc",
-          "title": "Human AGO2-based programmable RNA editor ALTER avoids immune responses",
-          "summary": "Researchers developed ALTER, a programmable RNA base editor using human Argonaute 2, reducing immune risks and outperforming dCas13 editors.",
-          "category": "Biotechnology",
-          "subcategory": "gene_editing",
-          "value": null,
-          "unit": null,
-          "source": "Nature Biotechnology",
-          "date": "2026-10-22",
-          "url": "https://www.nature.com/articles/s41587-026-03358-z",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 32.0603,
-            "lon": 118.7969
           }
         },
         {
@@ -464,25 +521,6 @@
           }
         },
         {
-          "id": "ms-9d9bc5bed0e6",
-          "title": "Plant-directed control of bacterial activity via genetic code expansion",
-          "summary": "Researchers use noncanonical amino acid O-methyl-L-tyrosine to enable plants to control bacterial protein synthesis across diverse plant species.",
-          "category": "Biotechnology",
-          "subcategory": "synthetic_biology",
-          "value": null,
-          "unit": null,
-          "source": "Nature Biotechnology",
-          "date": "2026-10-20",
-          "url": "https://www.nature.com/articles/s41587-026-03360-5",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 32.0603,
-            "lon": 118.7969
-          }
-        },
-        {
           "id": "ms-1fae27bb196d",
           "title": "Engineered human Argonaute 2 enables targeted C-to-U RNA base editing",
           "summary": "Researchers engineered human Argonaute 2 to perform targeted C-to-U RNA base editing, creating a potential therapeutic RNA editing tool using endogenous human proteins.",
@@ -493,6 +531,25 @@
           "source": "Nature Biotechnology",
           "date": "2026-10-20",
           "url": "https://www.nature.com/articles/s41587-026-03359-y",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 32.0603,
+            "lon": 118.7969
+          }
+        },
+        {
+          "id": "ms-9d9bc5bed0e6",
+          "title": "Plant-directed control of bacterial activity via genetic code expansion",
+          "summary": "Researchers use noncanonical amino acid O-methyl-L-tyrosine to enable plants to control bacterial protein synthesis across diverse plant species.",
+          "category": "Biotechnology",
+          "subcategory": "synthetic_biology",
+          "value": null,
+          "unit": null,
+          "source": "Nature Biotechnology",
+          "date": "2026-10-20",
+          "url": "https://www.nature.com/articles/s41587-026-03360-5",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -654,11 +711,11 @@
           }
         },
         {
-          "id": "ms-fd76df20d111",
-          "title": "Engineered avian R2 retrotransposons enable targeted DNA integration in human cells",
-          "summary": "Researchers engineered avian R2 retrotransposons to achieve site-specific DNA integration in human cells, a breakthrough for gene therapy.",
+          "id": "ms-45ba0e7b2200",
+          "title": "Engineered avian R2 retrotransposons enable all-RNA targeted DNA integration in human cells",
+          "summary": "Researchers engineered avian R2 retrotransposons to achieve site-specific DNA integration in human cells using an all-RNA system.",
           "category": "Biotechnology",
-          "subcategory": "gene_therapy",
+          "subcategory": "gene_editing",
           "value": null,
           "unit": null,
           "source": "Nature Biotechnology",
@@ -673,11 +730,11 @@
           }
         },
         {
-          "id": "ms-45ba0e7b2200",
-          "title": "Engineered avian R2 retrotransposons enable all-RNA targeted DNA integration in human cells",
-          "summary": "Researchers engineered avian R2 retrotransposons to achieve site-specific DNA integration in human cells using an all-RNA system.",
+          "id": "ms-fd76df20d111",
+          "title": "Engineered avian R2 retrotransposons enable targeted DNA integration in human cells",
+          "summary": "Researchers engineered avian R2 retrotransposons to achieve site-specific DNA integration in human cells, a breakthrough for gene therapy.",
           "category": "Biotechnology",
-          "subcategory": "gene_editing",
+          "subcategory": "gene_therapy",
           "value": null,
           "unit": null,
           "source": "Nature Biotechnology",
@@ -768,6 +825,25 @@
           }
         },
         {
+          "id": "ms-e0d7fb1f057f",
+          "title": "Lipid nanoparticles optimized for large RNA cargo enhance in vivo genome editing",
+          "summary": "Researchers improved lipid nanoparticle design by incorporating RNA cargo size, enabling better tissue targeting and enhanced in vivo genome editing.",
+          "category": "Biotechnology",
+          "subcategory": "gene_editing",
+          "value": null,
+          "unit": null,
+          "source": "Nature Biotechnology",
+          "date": "2026-09-28",
+          "url": "https://www.nature.com/articles/s41587-026-03298-8",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 32.0603,
+            "lon": 118.7969
+          }
+        },
+        {
           "id": "ms-8644b2a34d60",
           "title": "LC-1 lipid nanoparticle enables efficient delivery of large gene editors in mice",
           "summary": "New ionizable lipid LC-1 improves endosomal escape and enables efficient genome editing in liver, lung, and brain of mice for large mRNA cargo.",
@@ -797,25 +873,6 @@
           "source": "Nature Biotechnology",
           "date": "2026-09-28",
           "url": "https://www.nature.com/articles/s41587-026-03331-w",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 32.0603,
-            "lon": 118.7969
-          }
-        },
-        {
-          "id": "ms-e0d7fb1f057f",
-          "title": "Lipid nanoparticles optimized for large RNA cargo enhance in vivo genome editing",
-          "summary": "Researchers improved lipid nanoparticle design by incorporating RNA cargo size, enabling better tissue targeting and enhanced in vivo genome editing.",
-          "category": "Biotechnology",
-          "subcategory": "gene_editing",
-          "value": null,
-          "unit": null,
-          "source": "Nature Biotechnology",
-          "date": "2026-09-28",
-          "url": "https://www.nature.com/articles/s41587-026-03298-8",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1119,6 +1176,25 @@
       ],
       "milestones": [
         {
+          "id": "ms-179211d27953",
+          "title": "Gym-Anything framework automates creation of agent environments for any software",
+          "summary": "Gym-Anything introduces a multi-agent framework that automatically converts any software into an interactive environment for computer-use agents, enabling scalable agent training.",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-12-09",
+          "url": "https://arxiv.org/abs/2604.06126",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
           "id": "ms-e7e6274359ef",
           "title": "prompt2adapter: Automated LoRA Generation from Task Descriptions",
           "summary": "A new system automatically converts task descriptions and few examples into LoRA adapters, enabling efficient 'System 1.5' inference on deployed LLMs without per-row labeling.",
@@ -1328,25 +1404,6 @@
           }
         },
         {
-          "id": "ms-ec2d59005522",
-          "title": "LLM native axes show cross-model and brain alignment",
-          "summary": "Research across 12 LLMs reveals native representation axes align consistently across models, human brain responses, and linguistic features, challenging the assumption that axes are arbitrary.",
-          "category": "Computing & AGI",
-          "subcategory": "benchmarks",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-11-23",
-          "url": "https://arxiv.org/abs/2611.26920",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-d2caac37af2b",
           "title": "LongCat Recall Sparse Attention: Co-Designed Retrieval for Efficient Long-Context Inference",
           "summary": "LRSA introduces a fine-grained representative and paged retrieval index to overcome the retrieval bottleneck in sparse attention for long sequences.",
@@ -1357,6 +1414,25 @@
           "source": "arXiv",
           "date": "2026-11-23",
           "url": "https://arxiv.org/abs/2611.27233",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-ec2d59005522",
+          "title": "LLM native axes show cross-model and brain alignment",
+          "summary": "Research across 12 LLMs reveals native representation axes align consistently across models, human brain responses, and linguistic features, challenging the assumption that axes are arbitrary.",
+          "category": "Computing & AGI",
+          "subcategory": "benchmarks",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-11-23",
+          "url": "https://arxiv.org/abs/2611.26920",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,

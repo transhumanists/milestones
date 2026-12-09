@@ -2,7 +2,7 @@
 
 > **Live dashboard:** [transhumanists.github.io](https://transhumanists.github.io) · **API engine:** [transhumanists/apis](https://github.com/transhumanists/apis)
 
-*Auto-generated: 2026-12-08T18:22:23.939447Z · 185 active milestones across 7 categories*
+*Auto-generated: 2026-12-09T20:40:56.662629Z · 189 active milestones across 7 categories*
 
 ---
 
@@ -12,64 +12,67 @@
 
 | # | Subcategory | Milestone | Value | Source | Date |
 |:---|:------------|:-----------|:------|:-------|:-----|
-| 1 | `gene_editing` | Mismatch-programmed ADARs enable precision adenine  | — | Nature Biotechnology | 2026-12-08 |
-| 2 | `immunotherapy` | Ivonescimab beats Keytruda combo in first-line NSC  | **30** % reduction in progression or death risk | Summit Therapeutics | 2026-12-02 |
-| 3 | `medical_implants` | FDA approves Johnson & Johnson's VARIPULSE Pro Pla  | — | Johnson & Johnson | 2026-12-02 |
-| 4 | `molecular_diagnostics` | NeoGenomics secures Medicare coverage for RaDaR ST  | — | NeoGenomics | 2026-12-02 |
-| 5 | `neuroscience` | Lundbeck's epilepsy drug reduces seizures in Phase  | — | Lundbeck | 2026-12-02 |
-| 6 | `gene_therapy` | Modular mRNA-encoded helper proteins boost DNA del  | — | Nature Biotechnology | 2026-11-24 |
-| 7 | `synthetic_biology` | RhoAgent: Virtual scientist for programmable funct  | — | Nature Biotechnology | 2026-11-19 |
-| 8 | `gene_therapy` | CD7-targeted AAV variant enables efficient T and N  | — | Nature Biotechnology | 2026-11-16 |
-| 9 | `fdr_control` | Unified taxonomy for false discovery rate control   | — | Nature Biotechnology | 2026-11-13 |
-| 10 | `synthetic_biology` | De novo design of proteases  | — | Nature Biotechnology | 2026-11-10 |
-| 11 | `synthetic_biology` | RNA fingerprint-based search of perturbation dicti  | — | Nature Biotechnology | 2026-11-10 |
-| 12 | `immune_brain_profiling` | UK Biobank adds immune and brain health data layer  | — | UK Biobank | 2026-11-10 |
-| 13 | `gene_editing` | Cas12a combinatorial knockout screens map DNA dama  | — | Nature Biotechnology | 2026-11-06 |
-| 14 | `neuroscience` | BrainBind: Synchronized EEG-fMRI Decoding for Natu  | — | arXiv | 2026-11-05 |
-| 15 | `immunotherapy` | mRNA vaccine protects dairy cows from H5N1 influen  | — | Nature Biotechnology | 2026-10-28 |
-| 16 | `gene_editing` | Engineered compact Cas12m variant enables multiple  | — | Nature Biotechnology | 2026-10-28 |
-| 17 | `microscopy` | Malaria Parasite Invasion Mechanism Visualized at   | — | Quanta Magazine | 2026-10-23 |
-| 18 | `gene_therapy` | Human AGO2-based programmable RNA editor ALTER avo  | — | Nature Biotechnology | 2026-10-22 |
-| 19 | `synthetic_biology` | Recordanelles enable multi-day recording of transi  | — | Research team (affil | 2026-10-22 |
-| 20 | `gene_editing` | Human AGO2-based programmable RNA editor ALTER avo  | — | Nature Biotechnology | 2026-10-22 |
-| 21 | `synthetic_biology` | Recordanelles enable continuous transcriptome reco  | — | Nature Biotechnology | 2026-10-21 |
-| 22 | `transcriptome_recording` | Recordanelles enable continuous transcriptome-wide  | — | Not specified | 2026-10-21 |
-| 23 | `single_cell_multiomics` | DynaVelo deep learning model predicts B-cell pertu  | — | Nature Biotechnology | 2026-10-21 |
-| 24 | `synthetic_biology` | Plant-directed control of bacterial activity via g  | — | Nature Biotechnology | 2026-10-20 |
-| 25 | `gene_editing` | Engineered human Argonaute 2 enables targeted C-to  | — | Nature Biotechnology | 2026-10-20 |
-| 26 | `gene_editing` | HitSV improves structural variant detection across  | — | Nature Biotechnology | 2026-10-15 |
-| 27 | `structural_variant_detection` | HitSV improves structural variant detection across  | — | Nature Biotechnology | 2026-10-15 |
-| 28 | `immunotherapy` | In vivo engineering of CAR NK cells via ligand-dir  | — | Nature Biotechnology | 2026-10-13 |
-| 29 | `longevity` | Proteomic aging clocks deployed in clinical trial   | — | Nature Biotechnology | 2026-10-13 |
-| 30 | `immunotherapy` | RevMed's pancreatic cancer drug first  | — | RevMed | 2026-10-12 |
-| 31 | `neuroscience` | Engrafting human cortical organoids  | — | Nature Biotechnology | 2026-10-12 |
-| 32 | `synthetic_biology` | Shotgun genetic engineering enables novel metaboli  | — | Nature Biotechnology | 2026-10-06 |
-| 33 | `synthetic_biology` | Highly multiplexed mammalian metabolic engineering  | — | Nature Biotechnology | 2026-10-06 |
-| 34 | `gene_therapy` | Engineered avian R2 retrotransposons enable target  | — | Nature Biotechnology | 2026-10-05 |
-| 35 | `gene_editing` | Engineered avian R2 retrotransposons enable all-RN  | — | Nature Biotechnology | 2026-10-05 |
-| 36 | `biosensors` | Detectrons: RNA-to-DNA barcode conversion for high  | — | Nature Biotechnology | 2026-10-05 |
-| 37 | `ml_perturbation` | Deep learning perturbation models outperform basel  | — | Nature Biotechnology | 2026-10-01 |
-| 38 | `gene_therapy` | AI-guided optimization yields thermostable mRNA va  | **37** °C | Nature Biotechnology | 2026-09-28 |
-| 39 | `synthetic_biology` | AI-guided optimization yields thermostable mRNA va  | **2** months | Nature Biotechnology | 2026-09-28 |
-| 40 | `gene_therapy` | LC-1 lipid nanoparticle enables efficient delivery  | — | Nature Biotechnology | 2026-09-28 |
-| 41 | `synthetic_biology` | AI-accelerated discovery of thermostable mRNA–LNP   | — | Nature Biotechnology | 2026-09-28 |
-| 42 | `gene_editing` | Lipid nanoparticles optimized for large RNA cargo   | — | Nature Biotechnology | 2026-09-28 |
-| 43 | `microscopy` | Photolabile oligonucleotides enable spatially reso  | — | Nature Biotechnology | 2026-09-25 |
-| 44 | `neuroscience` | Alkermes reports pioneering ADHD data for orexin a  | — | Alkermes | 2026-09-22 |
-| 45 | `biosensors` | Versatile nanopore sensor simultaneously identifie  | **98.7** percent | Unknown | 2026-09-15 |
-| 46 | `biosensors` | Engineered nanopore simultaneously identifies sacc  | — | Nature Biotechnology | 2026-09-14 |
-| 47 | `immunotherapy` | Moderna mRNA flu vaccine receives FDA approval  | — | FDA | 2026-09-10 |
-| 48 | `synthetic_biology` | Biomimetic cells enable new platform for T cell me  | — | Nature Biotechnology | 2026-09-10 |
-| 49 | `gene_editing` | CRISPR in-vivo editing efficiency  | **94.2** % | Broad Institute | 2026-08-25 |
-| 50 | `medical_implants` | Neural implant electrode density  | **16384** channels/cm² | Neuralink | 2026-08-20 |
-| 51 | `microscopy` | Electron microscope resolution  | **0.39** Ångström | Thermo Fisher FEI | 2026-08-18 |
-| 52 | `immunotherapy` | CAR-T manufacturing speed (bedside)  | **7** days | 驯玉兰生物 | 2026-08-01 |
-| 53 | `biosensors` | Wearable simultaneous biomarker sensors  | **12** analytes | Dexcom | 2026-07-20 |
-| 54 | `longevity` | Max lifespan extension (mouse)  | **38.4** % | Harvard Sinclair Lab | 2026-07-15 |
-| 55 | `macroscopy` | In-vivo whole-organ 3D imaging  | **3.2** µm | MPI-CBG | 2026-07-01 |
-| 56 | `gene_therapy` | AAV vector delivery efficiency  | **91.7** % | Spark Therapeutics | 2026-06-15 |
-| 57 | `synthetic_biology` | Largest synthetic genome synthesized  | **1500000000** bp | JCVI | 2026-06-01 |
-| 58 | `neuroscience` | Brain organoid complexity (neurons)  | **100000000** neurons | ETH Zürich | 2026-05-20 |
+| 1 | `immunotherapy` | First plasmid DNA immunotherapy receives FDA appro  | — | FDA | 2026-12-09 |
+| 2 | `gene_editing` | Scalable single-cell quantification of CRISPR–Cas9  | — | Nature Biotechnology | 2026-12-09 |
+| 3 | `medical_implants` | Plant-root-inspired bioadhesive achieves strong, b  | — | Nature Biotechnology | 2026-12-09 |
+| 4 | `gene_editing` | Mismatch-programmed ADARs enable precision adenine  | — | Nature Biotechnology | 2026-12-08 |
+| 5 | `immunotherapy` | Ivonescimab beats Keytruda combo in first-line NSC  | **30** % reduction in progression or death risk | Summit Therapeutics | 2026-12-02 |
+| 6 | `medical_implants` | FDA approves Johnson & Johnson's VARIPULSE Pro Pla  | — | Johnson & Johnson | 2026-12-02 |
+| 7 | `molecular_diagnostics` | NeoGenomics secures Medicare coverage for RaDaR ST  | — | NeoGenomics | 2026-12-02 |
+| 8 | `neuroscience` | Lundbeck's epilepsy drug reduces seizures in Phase  | — | Lundbeck | 2026-12-02 |
+| 9 | `gene_therapy` | Modular mRNA-encoded helper proteins boost DNA del  | — | Nature Biotechnology | 2026-11-24 |
+| 10 | `synthetic_biology` | RhoAgent: Virtual scientist for programmable funct  | — | Nature Biotechnology | 2026-11-19 |
+| 11 | `gene_therapy` | CD7-targeted AAV variant enables efficient T and N  | — | Nature Biotechnology | 2026-11-16 |
+| 12 | `fdr_control` | Unified taxonomy for false discovery rate control   | — | Nature Biotechnology | 2026-11-13 |
+| 13 | `synthetic_biology` | De novo design of proteases  | — | Nature Biotechnology | 2026-11-10 |
+| 14 | `synthetic_biology` | RNA fingerprint-based search of perturbation dicti  | — | Nature Biotechnology | 2026-11-10 |
+| 15 | `immune_brain_profiling` | UK Biobank adds immune and brain health data layer  | — | UK Biobank | 2026-11-10 |
+| 16 | `gene_editing` | Cas12a combinatorial knockout screens map DNA dama  | — | Nature Biotechnology | 2026-11-06 |
+| 17 | `neuroscience` | BrainBind: Synchronized EEG-fMRI Decoding for Natu  | — | arXiv | 2026-11-05 |
+| 18 | `gene_editing` | Engineered compact Cas12m variant enables multiple  | — | Nature Biotechnology | 2026-10-28 |
+| 19 | `immunotherapy` | mRNA vaccine protects dairy cows from H5N1 influen  | — | Nature Biotechnology | 2026-10-28 |
+| 20 | `microscopy` | Malaria Parasite Invasion Mechanism Visualized at   | — | Quanta Magazine | 2026-10-23 |
+| 21 | `gene_editing` | Human AGO2-based programmable RNA editor ALTER avo  | — | Nature Biotechnology | 2026-10-22 |
+| 22 | `gene_therapy` | Human AGO2-based programmable RNA editor ALTER avo  | — | Nature Biotechnology | 2026-10-22 |
+| 23 | `synthetic_biology` | Recordanelles enable multi-day recording of transi  | — | Research team (affil | 2026-10-22 |
+| 24 | `synthetic_biology` | Recordanelles enable continuous transcriptome reco  | — | Nature Biotechnology | 2026-10-21 |
+| 25 | `transcriptome_recording` | Recordanelles enable continuous transcriptome-wide  | — | Not specified | 2026-10-21 |
+| 26 | `single_cell_multiomics` | DynaVelo deep learning model predicts B-cell pertu  | — | Nature Biotechnology | 2026-10-21 |
+| 27 | `gene_editing` | Engineered human Argonaute 2 enables targeted C-to  | — | Nature Biotechnology | 2026-10-20 |
+| 28 | `synthetic_biology` | Plant-directed control of bacterial activity via g  | — | Nature Biotechnology | 2026-10-20 |
+| 29 | `gene_editing` | HitSV improves structural variant detection across  | — | Nature Biotechnology | 2026-10-15 |
+| 30 | `structural_variant_detection` | HitSV improves structural variant detection across  | — | Nature Biotechnology | 2026-10-15 |
+| 31 | `immunotherapy` | In vivo engineering of CAR NK cells via ligand-dir  | — | Nature Biotechnology | 2026-10-13 |
+| 32 | `longevity` | Proteomic aging clocks deployed in clinical trial   | — | Nature Biotechnology | 2026-10-13 |
+| 33 | `immunotherapy` | RevMed's pancreatic cancer drug first  | — | RevMed | 2026-10-12 |
+| 34 | `neuroscience` | Engrafting human cortical organoids  | — | Nature Biotechnology | 2026-10-12 |
+| 35 | `synthetic_biology` | Shotgun genetic engineering enables novel metaboli  | — | Nature Biotechnology | 2026-10-06 |
+| 36 | `synthetic_biology` | Highly multiplexed mammalian metabolic engineering  | — | Nature Biotechnology | 2026-10-06 |
+| 37 | `gene_editing` | Engineered avian R2 retrotransposons enable all-RN  | — | Nature Biotechnology | 2026-10-05 |
+| 38 | `gene_therapy` | Engineered avian R2 retrotransposons enable target  | — | Nature Biotechnology | 2026-10-05 |
+| 39 | `biosensors` | Detectrons: RNA-to-DNA barcode conversion for high  | — | Nature Biotechnology | 2026-10-05 |
+| 40 | `ml_perturbation` | Deep learning perturbation models outperform basel  | — | Nature Biotechnology | 2026-10-01 |
+| 41 | `gene_therapy` | AI-guided optimization yields thermostable mRNA va  | **37** °C | Nature Biotechnology | 2026-09-28 |
+| 42 | `synthetic_biology` | AI-guided optimization yields thermostable mRNA va  | **2** months | Nature Biotechnology | 2026-09-28 |
+| 43 | `gene_editing` | Lipid nanoparticles optimized for large RNA cargo   | — | Nature Biotechnology | 2026-09-28 |
+| 44 | `gene_therapy` | LC-1 lipid nanoparticle enables efficient delivery  | — | Nature Biotechnology | 2026-09-28 |
+| 45 | `synthetic_biology` | AI-accelerated discovery of thermostable mRNA–LNP   | — | Nature Biotechnology | 2026-09-28 |
+| 46 | `microscopy` | Photolabile oligonucleotides enable spatially reso  | — | Nature Biotechnology | 2026-09-25 |
+| 47 | `neuroscience` | Alkermes reports pioneering ADHD data for orexin a  | — | Alkermes | 2026-09-22 |
+| 48 | `biosensors` | Versatile nanopore sensor simultaneously identifie  | **98.7** percent | Unknown | 2026-09-15 |
+| 49 | `biosensors` | Engineered nanopore simultaneously identifies sacc  | — | Nature Biotechnology | 2026-09-14 |
+| 50 | `immunotherapy` | Moderna mRNA flu vaccine receives FDA approval  | — | FDA | 2026-09-10 |
+| 51 | `synthetic_biology` | Biomimetic cells enable new platform for T cell me  | — | Nature Biotechnology | 2026-09-10 |
+| 52 | `gene_editing` | CRISPR in-vivo editing efficiency  | **94.2** % | Broad Institute | 2026-08-25 |
+| 53 | `medical_implants` | Neural implant electrode density  | **16384** channels/cm² | Neuralink | 2026-08-20 |
+| 54 | `microscopy` | Electron microscope resolution  | **0.39** Ångström | Thermo Fisher FEI | 2026-08-18 |
+| 55 | `immunotherapy` | CAR-T manufacturing speed (bedside)  | **7** days | 驯玉兰生物 | 2026-08-01 |
+| 56 | `biosensors` | Wearable simultaneous biomarker sensors  | **12** analytes | Dexcom | 2026-07-20 |
+| 57 | `longevity` | Max lifespan extension (mouse)  | **38.4** % | Harvard Sinclair Lab | 2026-07-15 |
+| 58 | `macroscopy` | In-vivo whole-organ 3D imaging  | **3.2** µm | MPI-CBG | 2026-07-01 |
+| 59 | `gene_therapy` | AAV vector delivery efficiency  | **91.7** % | Spark Therapeutics | 2026-06-15 |
+| 60 | `synthetic_biology` | Largest synthetic genome synthesized  | **1500000000** bp | JCVI | 2026-06-01 |
+| 61 | `neuroscience` | Brain organoid complexity (neurons)  | **100000000** neurons | ETH Zürich | 2026-05-20 |
 
 ## 2. Computing & AGI 🧠
 
@@ -77,81 +80,82 @@
 
 | # | Subcategory | Milestone | Value | Source | Date |
 |:---|:------------|:-----------|:------|:-------|:-----|
-| 1 | `inference_cost` | prompt2adapter: Automated LoRA Generation from Tas  | — | arXiv | 2026-12-08 |
-| 2 | `benchmarks` | LSTM achieves 86.2% top-1 accuracy in one-step veh  | **86.2** percent | arXiv | 2026-12-07 |
-| 3 | `inference_cost` | ExpertScaler: Runtime Policy for MoE Load Balancin  | — | arXiv | 2026-12-07 |
-| 4 | `multimodal` | Unified Continuous Diffusion for Multimodal Modeli  | — | arXiv | 2026-12-06 |
-| 5 | `multimodal` | Qure-VL achieves automated radiology reporting acr  | **100** finding concepts | Qure.ai | 2026-12-04 |
-| 6 | `benchmarks` | TraceWitness: Evidence-Grounded Evaluation of Chai  | — | arXiv | 2026-12-04 |
-| 7 | `agentic_ai` | EDGAR framework enables adaptive error recovery fo  | — | arXiv | 2026-12-04 |
-| 8 | `agentic_ai` | Jacobian Steering Induces Sustained Reasoning in Q  | — | arXiv | 2026-12-03 |
-| 9 | `agentic_ai` | Gemini API adds mid-conversation instruction and t  | — | Google | 2026-12-03 |
-| 10 | `benchmarks` | CreativeTrace benchmark launched for idea provenan  | — | Unknown | 2026-12-01 |
-| 11 | `frontier_models` | Search-Native Pretraining teaches language models   | — | arXiv | 2026-11-26 |
-| 12 | `benchmarks` | LLM native axes show cross-model and brain alignme  | — | arXiv | 2026-11-23 |
+| 1 | `agentic_ai` | Gym-Anything framework automates creation of agent  | — | arXiv | 2026-12-09 |
+| 2 | `inference_cost` | prompt2adapter: Automated LoRA Generation from Tas  | — | arXiv | 2026-12-08 |
+| 3 | `benchmarks` | LSTM achieves 86.2% top-1 accuracy in one-step veh  | **86.2** percent | arXiv | 2026-12-07 |
+| 4 | `inference_cost` | ExpertScaler: Runtime Policy for MoE Load Balancin  | — | arXiv | 2026-12-07 |
+| 5 | `multimodal` | Unified Continuous Diffusion for Multimodal Modeli  | — | arXiv | 2026-12-06 |
+| 6 | `multimodal` | Qure-VL achieves automated radiology reporting acr  | **100** finding concepts | Qure.ai | 2026-12-04 |
+| 7 | `benchmarks` | TraceWitness: Evidence-Grounded Evaluation of Chai  | — | arXiv | 2026-12-04 |
+| 8 | `agentic_ai` | EDGAR framework enables adaptive error recovery fo  | — | arXiv | 2026-12-04 |
+| 9 | `agentic_ai` | Jacobian Steering Induces Sustained Reasoning in Q  | — | arXiv | 2026-12-03 |
+| 10 | `agentic_ai` | Gemini API adds mid-conversation instruction and t  | — | Google | 2026-12-03 |
+| 11 | `benchmarks` | CreativeTrace benchmark launched for idea provenan  | — | Unknown | 2026-12-01 |
+| 12 | `frontier_models` | Search-Native Pretraining teaches language models   | — | arXiv | 2026-11-26 |
 | 13 | `inference_cost` | LongCat Recall Sparse Attention: Co-Designed Retri  | — | arXiv | 2026-11-23 |
-| 14 | `agentic_ai` | MedicalRSI: Recursive Self-Improving Medical Agent  | — | arXiv | 2026-11-23 |
-| 15 | `agentic_ai` | Correct Precedents Induce Policy Violations in On-  | — | arXiv | 2026-11-23 |
-| 16 | `benchmarks` | MInfoVisQA multilingual benchmark for InfoVis QA w  | **8960** QA configurations | arXiv | 2026-11-19 |
-| 17 | `math_reasoning` | Limite 1B - Violetto achieves 94.01% on mathematic  | **94.01** % | Limite Research | 2026-11-19 |
-| 18 | `frontier_models` | Token Commitment as Control Surface for Steering M  | — | arXiv | 2026-11-19 |
-| 19 | `benchmarks` | RSI-PDEbench: 1,001-case benchmark for self-improv  | **1001** cases | arXiv | 2026-11-14 |
-| 20 | `math_reasoning` | Proof-step verification boosts math reasoning prec  | **46** percentage points | arXiv preprint | 2026-11-14 |
-| 21 | `multimodal` | Neuro-VL: Frontier Vision-Language Model for Human  | — | arXiv (preprint) | 2026-11-14 |
-| 22 | `inference_cost` | Training-free entropy-gated decoding cuts LLM toke  | **34.9** % token reduction | arXiv | 2026-11-10 |
-| 23 | `benchmarks` | Khmer PFGen-Bench: First judge-free benchmark for   | — | arXiv | 2026-11-10 |
-| 24 | `benchmarks` | First judge-free benchmark for open-ended Khmer ge  | — | arXiv | 2026-11-09 |
-| 25 | `agentic_ai` | MARS: Retriever-Free Multilingual Search Agents  | — | arXiv | 2026-11-09 |
-| 26 | `code_generation` | Behavior-Conditioned Symbolic Synthesis (BCSS) sca  | — | arXiv | 2026-11-07 |
-| 27 | `inference_cost` | FlashOffloading: Low-Latency KV Cache Offloading f  | — | arXiv preprint | 2026-11-06 |
-| 28 | `agentic_ai` | Generate-then-Rank: Symbolic Goal Interpretation f  | — | arXiv | 2026-11-06 |
-| 29 | `benchmarks` | PAYWORTHY benchmark evaluates LLM predictions of A  | **1494** jobs | arXiv | 2026-11-05 |
-| 30 | `multimodal` | Google releases Gemini Omni 1.2 Flash with faster,  | — | Google | 2026-11-05 |
-| 31 | `agentic_ai` | Novel Method Tests AI Introspection by Injecting T  | — | Quanta Magazine | 2026-11-04 |
-| 32 | `benchmarks` | CST-Bench: New benchmark for counterfactual spatia  | **7082** examples | arXiv | 2026-11-01 |
-| 33 | `benchmarks` | PreRun benchmark launched for pre-execution deep l  | **2685** records | arXiv | 2026-11-01 |
-| 34 | `benchmarks` | HireWatch benchmark evaluates LLM compliance with   | **200** questions | arXiv | 2026-11-01 |
-| 35 | `benchmarks` | Grammar-lens benchmark reveals incremental reasoni  | **52** percent | arXiv authors | 2026-11-01 |
-| 36 | `benchmarks` | First 1B-parameter monolingual Icelandic encoder t  | **1000000000** parameters | University of Icelan | 2026-10-28 |
-| 37 | `multimodal` | Omni-Woodpecker: Training-Free Hallucination Corre  | — | arXiv | 2026-10-21 |
-| 38 | `benchmarks` | ReuF2F: New Benchmark for Coding Agents on Formali  | — | arXiv | 2026-10-21 |
-| 39 | `math_reasoning` | AI proves Quasi-Riemann Hypothesis  | — | Quanta Magazine | 2026-10-19 |
-| 40 | `benchmarks` | RealCLI: Unified Benchmark for Human-Agent CLI Col  | — | arXiv | 2026-10-19 |
-| 41 | `agentic_ai` | Self-Evolving Coding Agents via Harness-Policy Opt  | — | arXiv | 2026-10-19 |
-| 42 | `benchmarks` | EmbodiedCLBench: First benchmark for continual lea  | — | arXiv | 2026-10-13 |
-| 43 | `multimodal` | Few-shot multimodal representation alignment via d  | — | arXiv | 2026-10-13 |
-| 44 | `agentic_ai` | CLEAT: Value-Guided Clarification for Interactive   | — | arXiv | 2026-10-13 |
-| 45 | `inference_cost` | Persistent KV cache enables 50M-token context wind  | **50000000** tokens | arXiv (galahad-kv au | 2026-10-09 |
-| 46 | `inference_cost` | Prefill-Only Decision Models Reduce Inference Cost  | **100** x | arXiv | 2026-10-07 |
-| 47 | `gpu_efficiency` | Format-aware fusion enables fast FP4 pretraining a  | **160** billion tokens | arXiv | 2026-10-03 |
-| 48 | `low_resource_speech` | TutlAit v1: first crowdsourced Moroccan Tamazight   | — | arXiv | 2026-10-02 |
-| 49 | `benchmarks` | BACKDROP benchmark evaluates agent robustness unde  | — | arXiv | 2026-10-02 |
-| 50 | `benchmarks` | Tampered ML benchmark introduced for evaluating LL  | **1858** item-pairs | arXiv | 2026-10-01 |
-| 51 | `benchmarks` | Forecast-Dojo: Replayable Benchmark for LLM Foreca  | **1568** events | arXiv preprint | 2026-09-25 |
-| 52 | `benchmarks` | New evaluation protocol detects sequential reappea  | — | arXiv (Cornell Unive | 2026-09-23 |
-| 53 | `agentic_ai` | STAM: State-Transition-Aware Memory for Clinical L  | — | arXiv | 2026-09-01 |
-| 54 | `frontier_models` | MMLU benchmark  | **94.7** % | OpenAI GPT-6 | 2026-08-19 |
-| 55 | `agentic_ai` | HumanEval pass@1  | **98.4** % | Anthropic Claude-4 | 2026-08-15 |
-| 56 | `frontier_models` | Training compute (FLOP)  | **2.4e+25** FLOP | Google Gemini-Ultra | 2026-08-01 |
-| 57 | `agentic_ai` | CrystalMem: Elastic Memory for Self-Evolving LLM A  | **50** % | CrystalMem Research  | 2026-07-31 |
-| 58 | `gpu_efficiency` | Training TFLOPS/W  | **2.1** TFLOPS/W | NVIDIA GB300 | 2026-07-28 |
-| 59 | `agentic_ai` | Autonomous task completion rate  | **87.3** % | AutoGPT v4 | 2026-07-20 |
-| 60 | `benchmarks` | EgoSafetyBench: 1,200-scenario egocentric video be  | **1200** scenarios | Research consortium | 2026-06-30 |
-| 61 | `benchmarks` | ALEE benchmark evaluates text embeddings across 27  | **275** languages | Andrian0s | 2026-06-30 |
-| 62 | `agentic_ai` | ASPIRE achieves up to 77% improvement on robotic m  | **77** percent improvement | ASPIRE Research Team | 2026-06-30 |
-| 63 | `inference_cost` | Neurosymbolic layer cuts LLM token usage 50% and b  | **50** percent token reduction | Research paper (auth | 2026-06-30 |
-| 64 | `benchmarks` | Evaluation-as-Search adaptive probing finds 2.5× m  | **2.5** x | Research Team | 2026-06-30 |
-| 65 | `benchmarks` | CNN beats prior best on RADAI radiological detecti  | **1** false alarms per hour | Academic research te | 2026-06-30 |
-| 66 | `agentic_ai` | Persistent memory architecture enables 86.7% coord  | **0.867** coordination_score | Research Team | 2026-06-30 |
-| 67 | `multimodal` | ORACLE-2 Omni achieves 0.73 macro F1 for real-time  | **0.73** macro F1 score | ZTF collaboration /  | 2026-06-30 |
-| 68 | `benchmarks` | SLIM-RL matches TraceRL MATH500 accuracy with 0.46  | **0.46** x | SLIM-RL authors | 2026-06-30 |
-| 69 | `multimodal` | Adaptive Perturbation Selection Boosts Audio-Langu  | **81.4** % accuracy | Research Institution | 2026-06-30 |
-| 70 | `agentic_ai` | Mnemosyne introduces Agentic Transaction Processin  | **5.9** % throughput overhead | Academic researchers | 2026-06-30 |
-| 71 | `benchmarks` | SEFORA Corpus and UniMatch Framework for LLM Writi  | **0.4** F1 score | Academic researchers | 2026-06-30 |
-| 72 | `benchmarks` | New diagnostic framework reveals frontier LLMs str  | — | Unknown | 2026-06-30 |
-| 73 | `benchmarks` | Theoretical sample complexity bounds for Gumbel-Ma  | — | arXiv preprint | 2026-06-30 |
-| 74 | `frontier_models` | Seed2.0: New Frontier Model Series with World-Lead  | — | ByteDance | 2026-06-30 |
-| 75 | `test_time_adaptation` | Multi-hypothesis TTA framework mitigates underspec  | — | Unknown | 2026-06-30 |
+| 14 | `benchmarks` | LLM native axes show cross-model and brain alignme  | — | arXiv | 2026-11-23 |
+| 15 | `agentic_ai` | MedicalRSI: Recursive Self-Improving Medical Agent  | — | arXiv | 2026-11-23 |
+| 16 | `agentic_ai` | Correct Precedents Induce Policy Violations in On-  | — | arXiv | 2026-11-23 |
+| 17 | `benchmarks` | MInfoVisQA multilingual benchmark for InfoVis QA w  | **8960** QA configurations | arXiv | 2026-11-19 |
+| 18 | `math_reasoning` | Limite 1B - Violetto achieves 94.01% on mathematic  | **94.01** % | Limite Research | 2026-11-19 |
+| 19 | `frontier_models` | Token Commitment as Control Surface for Steering M  | — | arXiv | 2026-11-19 |
+| 20 | `benchmarks` | RSI-PDEbench: 1,001-case benchmark for self-improv  | **1001** cases | arXiv | 2026-11-14 |
+| 21 | `math_reasoning` | Proof-step verification boosts math reasoning prec  | **46** percentage points | arXiv preprint | 2026-11-14 |
+| 22 | `multimodal` | Neuro-VL: Frontier Vision-Language Model for Human  | — | arXiv (preprint) | 2026-11-14 |
+| 23 | `inference_cost` | Training-free entropy-gated decoding cuts LLM toke  | **34.9** % token reduction | arXiv | 2026-11-10 |
+| 24 | `benchmarks` | Khmer PFGen-Bench: First judge-free benchmark for   | — | arXiv | 2026-11-10 |
+| 25 | `benchmarks` | First judge-free benchmark for open-ended Khmer ge  | — | arXiv | 2026-11-09 |
+| 26 | `agentic_ai` | MARS: Retriever-Free Multilingual Search Agents  | — | arXiv | 2026-11-09 |
+| 27 | `code_generation` | Behavior-Conditioned Symbolic Synthesis (BCSS) sca  | — | arXiv | 2026-11-07 |
+| 28 | `inference_cost` | FlashOffloading: Low-Latency KV Cache Offloading f  | — | arXiv preprint | 2026-11-06 |
+| 29 | `agentic_ai` | Generate-then-Rank: Symbolic Goal Interpretation f  | — | arXiv | 2026-11-06 |
+| 30 | `benchmarks` | PAYWORTHY benchmark evaluates LLM predictions of A  | **1494** jobs | arXiv | 2026-11-05 |
+| 31 | `multimodal` | Google releases Gemini Omni 1.2 Flash with faster,  | — | Google | 2026-11-05 |
+| 32 | `agentic_ai` | Novel Method Tests AI Introspection by Injecting T  | — | Quanta Magazine | 2026-11-04 |
+| 33 | `benchmarks` | CST-Bench: New benchmark for counterfactual spatia  | **7082** examples | arXiv | 2026-11-01 |
+| 34 | `benchmarks` | PreRun benchmark launched for pre-execution deep l  | **2685** records | arXiv | 2026-11-01 |
+| 35 | `benchmarks` | HireWatch benchmark evaluates LLM compliance with   | **200** questions | arXiv | 2026-11-01 |
+| 36 | `benchmarks` | Grammar-lens benchmark reveals incremental reasoni  | **52** percent | arXiv authors | 2026-11-01 |
+| 37 | `benchmarks` | First 1B-parameter monolingual Icelandic encoder t  | **1000000000** parameters | University of Icelan | 2026-10-28 |
+| 38 | `multimodal` | Omni-Woodpecker: Training-Free Hallucination Corre  | — | arXiv | 2026-10-21 |
+| 39 | `benchmarks` | ReuF2F: New Benchmark for Coding Agents on Formali  | — | arXiv | 2026-10-21 |
+| 40 | `math_reasoning` | AI proves Quasi-Riemann Hypothesis  | — | Quanta Magazine | 2026-10-19 |
+| 41 | `benchmarks` | RealCLI: Unified Benchmark for Human-Agent CLI Col  | — | arXiv | 2026-10-19 |
+| 42 | `agentic_ai` | Self-Evolving Coding Agents via Harness-Policy Opt  | — | arXiv | 2026-10-19 |
+| 43 | `benchmarks` | EmbodiedCLBench: First benchmark for continual lea  | — | arXiv | 2026-10-13 |
+| 44 | `multimodal` | Few-shot multimodal representation alignment via d  | — | arXiv | 2026-10-13 |
+| 45 | `agentic_ai` | CLEAT: Value-Guided Clarification for Interactive   | — | arXiv | 2026-10-13 |
+| 46 | `inference_cost` | Persistent KV cache enables 50M-token context wind  | **50000000** tokens | arXiv (galahad-kv au | 2026-10-09 |
+| 47 | `inference_cost` | Prefill-Only Decision Models Reduce Inference Cost  | **100** x | arXiv | 2026-10-07 |
+| 48 | `gpu_efficiency` | Format-aware fusion enables fast FP4 pretraining a  | **160** billion tokens | arXiv | 2026-10-03 |
+| 49 | `low_resource_speech` | TutlAit v1: first crowdsourced Moroccan Tamazight   | — | arXiv | 2026-10-02 |
+| 50 | `benchmarks` | BACKDROP benchmark evaluates agent robustness unde  | — | arXiv | 2026-10-02 |
+| 51 | `benchmarks` | Tampered ML benchmark introduced for evaluating LL  | **1858** item-pairs | arXiv | 2026-10-01 |
+| 52 | `benchmarks` | Forecast-Dojo: Replayable Benchmark for LLM Foreca  | **1568** events | arXiv preprint | 2026-09-25 |
+| 53 | `benchmarks` | New evaluation protocol detects sequential reappea  | — | arXiv (Cornell Unive | 2026-09-23 |
+| 54 | `agentic_ai` | STAM: State-Transition-Aware Memory for Clinical L  | — | arXiv | 2026-09-01 |
+| 55 | `frontier_models` | MMLU benchmark  | **94.7** % | OpenAI GPT-6 | 2026-08-19 |
+| 56 | `agentic_ai` | HumanEval pass@1  | **98.4** % | Anthropic Claude-4 | 2026-08-15 |
+| 57 | `frontier_models` | Training compute (FLOP)  | **2.4e+25** FLOP | Google Gemini-Ultra | 2026-08-01 |
+| 58 | `agentic_ai` | CrystalMem: Elastic Memory for Self-Evolving LLM A  | **50** % | CrystalMem Research  | 2026-07-31 |
+| 59 | `gpu_efficiency` | Training TFLOPS/W  | **2.1** TFLOPS/W | NVIDIA GB300 | 2026-07-28 |
+| 60 | `agentic_ai` | Autonomous task completion rate  | **87.3** % | AutoGPT v4 | 2026-07-20 |
+| 61 | `benchmarks` | EgoSafetyBench: 1,200-scenario egocentric video be  | **1200** scenarios | Research consortium | 2026-06-30 |
+| 62 | `benchmarks` | ALEE benchmark evaluates text embeddings across 27  | **275** languages | Andrian0s | 2026-06-30 |
+| 63 | `agentic_ai` | ASPIRE achieves up to 77% improvement on robotic m  | **77** percent improvement | ASPIRE Research Team | 2026-06-30 |
+| 64 | `inference_cost` | Neurosymbolic layer cuts LLM token usage 50% and b  | **50** percent token reduction | Research paper (auth | 2026-06-30 |
+| 65 | `benchmarks` | Evaluation-as-Search adaptive probing finds 2.5× m  | **2.5** x | Research Team | 2026-06-30 |
+| 66 | `benchmarks` | CNN beats prior best on RADAI radiological detecti  | **1** false alarms per hour | Academic research te | 2026-06-30 |
+| 67 | `agentic_ai` | Persistent memory architecture enables 86.7% coord  | **0.867** coordination_score | Research Team | 2026-06-30 |
+| 68 | `multimodal` | ORACLE-2 Omni achieves 0.73 macro F1 for real-time  | **0.73** macro F1 score | ZTF collaboration /  | 2026-06-30 |
+| 69 | `benchmarks` | SLIM-RL matches TraceRL MATH500 accuracy with 0.46  | **0.46** x | SLIM-RL authors | 2026-06-30 |
+| 70 | `multimodal` | Adaptive Perturbation Selection Boosts Audio-Langu  | **81.4** % accuracy | Research Institution | 2026-06-30 |
+| 71 | `agentic_ai` | Mnemosyne introduces Agentic Transaction Processin  | **5.9** % throughput overhead | Academic researchers | 2026-06-30 |
+| 72 | `benchmarks` | SEFORA Corpus and UniMatch Framework for LLM Writi  | **0.4** F1 score | Academic researchers | 2026-06-30 |
+| 73 | `benchmarks` | New diagnostic framework reveals frontier LLMs str  | — | Unknown | 2026-06-30 |
+| 74 | `benchmarks` | Theoretical sample complexity bounds for Gumbel-Ma  | — | arXiv preprint | 2026-06-30 |
+| 75 | `frontier_models` | Seed2.0: New Frontier Model Series with World-Lead  | — | ByteDance | 2026-06-30 |
+| 76 | `test_time_adaptation` | Multi-hypothesis TTA framework mitigates underspec  | — | Unknown | 2026-06-30 |
 
 ## 3. Quantum Physics ⚛️
 
@@ -241,4 +245,4 @@
 | 5 | `air_defense` | Iron Dome intercept success (2026 Q1)  | **96.8** % | Rafael / IDF | 2026-04-01 |
 
 ---
-*Last auto-generated: 2026-12-08T18:22:23.939447Z · Pipeline: `transhumanists/apis`*
+*Last auto-generated: 2026-12-09T20:40:56.662629Z · Pipeline: `transhumanists/apis`*

@@ -1,7 +1,137 @@
 {
-  "last_update": "2026-12-08T18:22:23.934336Z",
+  "last_update": "2026-12-09T20:40:56.658424Z",
   "version": "2.0.0",
   "events": [
+    {
+      "id": "ev-ms-d0640c9d722b",
+      "title": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing",
+      "category": "Biotechnology",
+      "value": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing",
+      "source": "Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03367-y",
+      "date": "2026-12-08",
+      "geolocation": {
+        "lat": 32.0603,
+        "lon": 118.7969
+      }
+    },
+    {
+      "id": "ev-ms-3bf5df056956",
+      "title": "Cas12a combinatorial knockout screens map DNA damage response genetic architecture",
+      "category": "Biotechnology",
+      "value": "Cas12a combinatorial knockout screens map DNA damage response genetic architecture",
+      "source": "Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03339-2",
+      "date": "2026-11-06",
+      "geolocation": {
+        "lat": 32.0603,
+        "lon": 118.7969
+      }
+    },
+    {
+      "id": "ev-ms-e4b02d4f0790",
+      "title": "Engineered compact Cas12m variant enables multiplexed gene activation in vivo",
+      "category": "Biotechnology",
+      "value": "Engineered compact Cas12m variant enables multiplexed gene activation in vivo",
+      "source": "Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03352-5",
+      "date": "2026-10-28",
+      "geolocation": {
+        "lat": 32.0603,
+        "lon": 118.7969
+      }
+    },
+    {
+      "id": "ev-ms-fdff7b9161cc",
+      "title": "Human AGO2-based programmable RNA editor ALTER avoids immune responses",
+      "category": "Biotechnology",
+      "value": "Human AGO2-based programmable RNA editor ALTER avoids immune responses",
+      "source": "Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03358-z",
+      "date": "2026-10-22",
+      "geolocation": {
+        "lat": 32.0603,
+        "lon": 118.7969
+      }
+    },
+    {
+      "id": "ev-ms-1fae27bb196d",
+      "title": "Engineered human Argonaute 2 enables targeted C-to-U RNA base editing",
+      "category": "Biotechnology",
+      "value": "Engineered human Argonaute 2 enables targeted C-to-U RNA base editing",
+      "source": "Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03359-y",
+      "date": "2026-10-20",
+      "geolocation": {
+        "lat": 32.0603,
+        "lon": 118.7969
+      }
+    },
+    {
+      "id": "ev-ms-f81083f4be60",
+      "title": "HitSV improves structural variant detection across sequencing technologies",
+      "category": "Biotechnology",
+      "value": "HitSV improves structural variant detection across sequencing technologies",
+      "source": "Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03332-9",
+      "date": "2026-10-15",
+      "geolocation": {
+        "lat": 32.0603,
+        "lon": 118.7969
+      }
+    },
+    {
+      "id": "ev-ms-45ba0e7b2200",
+      "title": "Engineered avian R2 retrotransposons enable all-RNA targeted DNA integration in human cells",
+      "category": "Biotechnology",
+      "value": "Engineered avian R2 retrotransposons enable all-RNA targeted DNA integration in human cells",
+      "source": "Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03315-w",
+      "date": "2026-10-05",
+      "geolocation": {
+        "lat": 32.0603,
+        "lon": 118.7969
+      }
+    },
+    {
+      "id": "ev-ms-e0d7fb1f057f",
+      "title": "Lipid nanoparticles optimized for large RNA cargo enhance in vivo genome editing",
+      "category": "Biotechnology",
+      "value": "Lipid nanoparticles optimized for large RNA cargo enhance in vivo genome editing",
+      "source": "Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03298-8",
+      "date": "2026-09-28",
+      "geolocation": {
+        "lat": 32.0603,
+        "lon": 118.7969
+      }
+    },
+    {
+      "id": "ev-bio-001",
+      "title": "CRISPR in-vivo editing efficiency",
+      "category": "Biotechnology",
+      "value": "94.2 %",
+      "source": "Broad Institute",
+      "url": "https://www.broadinstitute.org",
+      "date": "2026-08-25",
+      "geolocation": {
+        "lat": 42.3375,
+        "lon": -71.1061
+      }
+    },
+    {
+      "id": "ev-ms-13f2f301aee8",
+      "title": "Scalable single-cell quantification of CRISPR–Cas9 edits",
+      "category": "Biotechnology",
+      "value": "Scalable single-cell quantification of CRISPR–Cas9 edits",
+      "source": "Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03421-9",
+      "date": "2026-12-09",
+      "geolocation": {
+        "lat": 32.0603,
+        "lon": 118.7969
+      }
+    },
     {
       "id": "ev-ms-aada780693b8",
       "title": "Ivonescimab beats Keytruda combo in first-line NSCLC with 30% reduction in progression or death",
@@ -68,6 +198,19 @@
       }
     },
     {
+      "id": "ev-ms-b8db4f68f43c",
+      "title": "First plasmid DNA immunotherapy receives FDA approval",
+      "category": "Biotechnology",
+      "value": "First plasmid DNA immunotherapy receives FDA approval",
+      "source": "FDA",
+      "url": "https://www.nature.com/articles/s41587-026-03412-w",
+      "date": "2026-12-09",
+      "geolocation": {
+        "lat": 39.0555,
+        "lon": -77.038
+      }
+    },
+    {
       "id": "ev-bio-002",
       "title": "Neural implant electrode density",
       "category": "Biotechnology",
@@ -78,6 +221,19 @@
       "geolocation": {
         "lat": 37.4861,
         "lon": -122.1519
+      }
+    },
+    {
+      "id": "ev-ms-b1fcc2a576a3",
+      "title": "Plant-root-inspired bioadhesive achieves strong, biocompatible vascular repair",
+      "category": "Biotechnology",
+      "value": "Plant-root-inspired bioadhesive achieves strong, biocompatible vascular repair",
+      "source": "Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03419-3",
+      "date": "2026-12-09",
+      "geolocation": {
+        "lat": 32.0603,
+        "lon": 118.7969
       }
     },
     {
@@ -361,123 +517,6 @@
       "source": "Nature Biotechnology",
       "url": "https://www.nature.com/articles/s41587-026-03379-8",
       "date": "2026-11-13",
-      "geolocation": {
-        "lat": 32.0603,
-        "lon": 118.7969
-      }
-    },
-    {
-      "id": "ev-ms-3bf5df056956",
-      "title": "Cas12a combinatorial knockout screens map DNA damage response genetic architecture",
-      "category": "Biotechnology",
-      "value": "Cas12a combinatorial knockout screens map DNA damage response genetic architecture",
-      "source": "Nature Biotechnology",
-      "url": "https://www.nature.com/articles/s41587-026-03339-2",
-      "date": "2026-11-06",
-      "geolocation": {
-        "lat": 32.0603,
-        "lon": 118.7969
-      }
-    },
-    {
-      "id": "ev-ms-e4b02d4f0790",
-      "title": "Engineered compact Cas12m variant enables multiplexed gene activation in vivo",
-      "category": "Biotechnology",
-      "value": "Engineered compact Cas12m variant enables multiplexed gene activation in vivo",
-      "source": "Nature Biotechnology",
-      "url": "https://www.nature.com/articles/s41587-026-03352-5",
-      "date": "2026-10-28",
-      "geolocation": {
-        "lat": 32.0603,
-        "lon": 118.7969
-      }
-    },
-    {
-      "id": "ev-ms-fdff7b9161cc",
-      "title": "Human AGO2-based programmable RNA editor ALTER avoids immune responses",
-      "category": "Biotechnology",
-      "value": "Human AGO2-based programmable RNA editor ALTER avoids immune responses",
-      "source": "Nature Biotechnology",
-      "url": "https://www.nature.com/articles/s41587-026-03358-z",
-      "date": "2026-10-22",
-      "geolocation": {
-        "lat": 32.0603,
-        "lon": 118.7969
-      }
-    },
-    {
-      "id": "ev-ms-1fae27bb196d",
-      "title": "Engineered human Argonaute 2 enables targeted C-to-U RNA base editing",
-      "category": "Biotechnology",
-      "value": "Engineered human Argonaute 2 enables targeted C-to-U RNA base editing",
-      "source": "Nature Biotechnology",
-      "url": "https://www.nature.com/articles/s41587-026-03359-y",
-      "date": "2026-10-20",
-      "geolocation": {
-        "lat": 32.0603,
-        "lon": 118.7969
-      }
-    },
-    {
-      "id": "ev-ms-f81083f4be60",
-      "title": "HitSV improves structural variant detection across sequencing technologies",
-      "category": "Biotechnology",
-      "value": "HitSV improves structural variant detection across sequencing technologies",
-      "source": "Nature Biotechnology",
-      "url": "https://www.nature.com/articles/s41587-026-03332-9",
-      "date": "2026-10-15",
-      "geolocation": {
-        "lat": 32.0603,
-        "lon": 118.7969
-      }
-    },
-    {
-      "id": "ev-ms-45ba0e7b2200",
-      "title": "Engineered avian R2 retrotransposons enable all-RNA targeted DNA integration in human cells",
-      "category": "Biotechnology",
-      "value": "Engineered avian R2 retrotransposons enable all-RNA targeted DNA integration in human cells",
-      "source": "Nature Biotechnology",
-      "url": "https://www.nature.com/articles/s41587-026-03315-w",
-      "date": "2026-10-05",
-      "geolocation": {
-        "lat": 32.0603,
-        "lon": 118.7969
-      }
-    },
-    {
-      "id": "ev-ms-e0d7fb1f057f",
-      "title": "Lipid nanoparticles optimized for large RNA cargo enhance in vivo genome editing",
-      "category": "Biotechnology",
-      "value": "Lipid nanoparticles optimized for large RNA cargo enhance in vivo genome editing",
-      "source": "Nature Biotechnology",
-      "url": "https://www.nature.com/articles/s41587-026-03298-8",
-      "date": "2026-09-28",
-      "geolocation": {
-        "lat": 32.0603,
-        "lon": 118.7969
-      }
-    },
-    {
-      "id": "ev-bio-001",
-      "title": "CRISPR in-vivo editing efficiency",
-      "category": "Biotechnology",
-      "value": "94.2 %",
-      "source": "Broad Institute",
-      "url": "https://www.broadinstitute.org",
-      "date": "2026-08-25",
-      "geolocation": {
-        "lat": 42.3375,
-        "lon": -71.1061
-      }
-    },
-    {
-      "id": "ev-ms-d0640c9d722b",
-      "title": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing",
-      "category": "Biotechnology",
-      "value": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing",
-      "source": "Nature Biotechnology",
-      "url": "https://www.nature.com/articles/s41587-026-03367-y",
-      "date": "2026-12-08",
       "geolocation": {
         "lat": 32.0603,
         "lon": 118.7969
