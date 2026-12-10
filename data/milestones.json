@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-09T20:40:56.658424Z",
+  "last_update": "2026-12-10T22:33:55.856781Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -26,6 +26,25 @@
         "ml_perturbation"
       ],
       "milestones": [
+        {
+          "id": "ms-2454cdf14443",
+          "title": "First plasmid DNA immunotherapy receives FDA approval",
+          "summary": "The FDA has approved the first plasmid DNA-based immunotherapy, marking a regulatory milestone for a new class of gene therapy that uses bacterial plasmids to stimulate anti-tumor immune responses.",
+          "category": "Biotechnology",
+          "subcategory": "gene_therapy",
+          "value": 1,
+          "unit": "first approval",
+          "source": "FDA",
+          "date": "2026-12-09",
+          "url": "https://www.nature.com/articles/s41587-026-03412-w",
+          "is_record": true,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 39.0555,
+            "lon": -77.038
+          }
+        },
         {
           "id": "ms-b8db4f68f43c",
           "title": "First plasmid DNA immunotherapy receives FDA approval",
@@ -350,25 +369,6 @@
           }
         },
         {
-          "id": "ms-e4b02d4f0790",
-          "title": "Engineered compact Cas12m variant enables multiplexed gene activation in vivo",
-          "summary": "Researchers developed a compact Cas12m variant (smCRISPRa) enabling high-efficiency multiplexed gene activation in mouse models.",
-          "category": "Biotechnology",
-          "subcategory": "gene_editing",
-          "value": null,
-          "unit": null,
-          "source": "Nature Biotechnology",
-          "date": "2026-10-28",
-          "url": "https://www.nature.com/articles/s41587-026-03352-5",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 32.0603,
-            "lon": 118.7969
-          }
-        },
-        {
           "id": "ms-9b3c098a1571",
           "title": "mRNA vaccine protects dairy cows from H5N1 influenza",
           "summary": "An mRNA-lipid nanoparticle vaccine successfully protects lactating dairy cows from H5N1 influenza infection, demonstrating a novel veterinary application of mRNA vaccine technology.",
@@ -379,6 +379,25 @@
           "source": "Nature Biotechnology",
           "date": "2026-10-28",
           "url": "https://www.nature.com/articles/s41587-026-03343-6",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 32.0603,
+            "lon": 118.7969
+          }
+        },
+        {
+          "id": "ms-e4b02d4f0790",
+          "title": "Engineered compact Cas12m variant enables multiplexed gene activation in vivo",
+          "summary": "Researchers developed a compact Cas12m variant (smCRISPRa) enabling high-efficiency multiplexed gene activation in mouse models.",
+          "category": "Biotechnology",
+          "subcategory": "gene_editing",
+          "value": null,
+          "unit": null,
+          "source": "Nature Biotechnology",
+          "date": "2026-10-28",
+          "url": "https://www.nature.com/articles/s41587-026-03352-5",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1176,6 +1195,63 @@
       ],
       "milestones": [
         {
+          "id": "ms-646473bf7ad0",
+          "title": "Cross-lingual emotion steering demonstrated in LLMs via shared activation geometry",
+          "summary": "Research shows emotion representations in LLMs share geometry across languages, enabling cross-lingual steering of emotional tone even for low-resource languages across five open-weight models.",
+          "category": "Computing & AGI",
+          "subcategory": "multimodal",
+          "value": 5,
+          "unit": "models_tested",
+          "source": "arXiv",
+          "date": "2026-12-10",
+          "url": "https://arxiv.org/abs/2612.14333",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-a3ec6b9b9237",
+          "title": "Multi-Granular Tree Memory for Long-Term Conversational Agents",
+          "summary": "New memory architecture preserves temporal locality for long-term conversational agents using a multi-granular tree structure.",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-12-10",
+          "url": "https://arxiv.org/abs/2612.14626",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-00b16a6d540f",
+          "title": "IRIS Framework Introduced for Figurative Meaning Evaluation in Idiom Image Generation",
+          "summary": "New IRIS framework separates figurative evidence from literal depiction in AI-generated idiom images, addressing measurement-target mismatch in multimodal evaluation.",
+          "category": "Computing & AGI",
+          "subcategory": "benchmarks",
+          "value": null,
+          "unit": null,
+          "source": "arXiv preprint",
+          "date": "2026-12-10",
+          "url": "https://arxiv.org/abs/2612.14410",
+          "is_record": false,
+          "is_breakthrough": false,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
           "id": "ms-179211d27953",
           "title": "Gym-Anything framework automates creation of agent environments for any software",
           "summary": "Gym-Anything introduces a multi-agent framework that automatically converts any software into an interactive environment for computer-use agents, enabling scalable agent training.",
@@ -1290,25 +1366,6 @@
           }
         },
         {
-          "id": "ms-d273d31b7e10",
-          "title": "TraceWitness: Evidence-Grounded Evaluation of Chain-of-Thought Reconstructions",
-          "summary": "TraceWitness introduces a benchmark framework for evaluating chain-of-thought reconstructions in tool-using agents, exposing gaps between semantic resemblance and execution fidelity.",
-          "category": "Computing & AGI",
-          "subcategory": "benchmarks",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-12-04",
-          "url": "https://arxiv.org/abs/2612.05074",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-ec9bff34bf48",
           "title": "EDGAR framework enables adaptive error recovery for LLM agents using experience and graph guidance",
           "summary": "Researchers introduce EDGAR, a novel framework that uses verifiers trained on successful and failed episodes plus execution dependency graphs to diagnose and recover from errors in LLM agent trajector",
@@ -1319,6 +1376,25 @@
           "source": "arXiv",
           "date": "2026-12-04",
           "url": "https://arxiv.org/abs/2612.05065",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-d273d31b7e10",
+          "title": "TraceWitness: Evidence-Grounded Evaluation of Chain-of-Thought Reconstructions",
+          "summary": "TraceWitness introduces a benchmark framework for evaluating chain-of-thought reconstructions in tool-using agents, exposing gaps between semantic resemblance and execution fidelity.",
+          "category": "Computing & AGI",
+          "subcategory": "benchmarks",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-12-04",
+          "url": "https://arxiv.org/abs/2612.05074",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1404,44 +1480,6 @@
           }
         },
         {
-          "id": "ms-d2caac37af2b",
-          "title": "LongCat Recall Sparse Attention: Co-Designed Retrieval for Efficient Long-Context Inference",
-          "summary": "LRSA introduces a fine-grained representative and paged retrieval index to overcome the retrieval bottleneck in sparse attention for long sequences.",
-          "category": "Computing & AGI",
-          "subcategory": "inference_cost",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-11-23",
-          "url": "https://arxiv.org/abs/2611.27233",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
-          "id": "ms-ec2d59005522",
-          "title": "LLM native axes show cross-model and brain alignment",
-          "summary": "Research across 12 LLMs reveals native representation axes align consistently across models, human brain responses, and linguistic features, challenging the assumption that axes are arbitrary.",
-          "category": "Computing & AGI",
-          "subcategory": "benchmarks",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-11-23",
-          "url": "https://arxiv.org/abs/2611.26920",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-5053303ad547",
           "title": "MedicalRSI: Recursive Self-Improving Medical Agents via Model-Harness Co-Evolution",
           "summary": "New recursive self-improvement framework enables medical AI agents to continuously improve from clinical experience without fixed strategies.",
@@ -1471,6 +1509,44 @@
           "source": "arXiv",
           "date": "2026-11-23",
           "url": "https://arxiv.org/abs/2611.27216",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-d2caac37af2b",
+          "title": "LongCat Recall Sparse Attention: Co-Designed Retrieval for Efficient Long-Context Inference",
+          "summary": "LRSA introduces a fine-grained representative and paged retrieval index to overcome the retrieval bottleneck in sparse attention for long sequences.",
+          "category": "Computing & AGI",
+          "subcategory": "inference_cost",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-11-23",
+          "url": "https://arxiv.org/abs/2611.27233",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-ec2d59005522",
+          "title": "LLM native axes show cross-model and brain alignment",
+          "summary": "Research across 12 LLMs reveals native representation axes align consistently across models, human brain responses, and linguistic features, challenging the assumption that axes are arbitrary.",
+          "category": "Computing & AGI",
+          "subcategory": "benchmarks",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-11-23",
+          "url": "https://arxiv.org/abs/2611.26920",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1632,25 +1708,6 @@
           }
         },
         {
-          "id": "ms-dd36a3fd7923",
-          "title": "First judge-free benchmark for open-ended Khmer generation",
-          "summary": "Researchers introduce Khmer PFGen-Bench, the first judge-free benchmark for multi-sentence open-ended generation in Khmer, adapting a keyword-rule scorer from Japanese to a low-resource language.",
-          "category": "Computing & AGI",
-          "subcategory": "benchmarks",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-11-09",
-          "url": "https://arxiv.org/abs/2611.09222",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-96de7417cda1",
           "title": "MARS: Retriever-Free Multilingual Search Agents",
           "summary": "MARS introduces retriever-free multilingual search agents that directly interact with raw corpora via executable commands, eliminating reliance on learned retrievers.",
@@ -1661,6 +1718,25 @@
           "source": "arXiv",
           "date": "2026-11-09",
           "url": "https://arxiv.org/abs/2611.09090",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-dd36a3fd7923",
+          "title": "First judge-free benchmark for open-ended Khmer generation",
+          "summary": "Researchers introduce Khmer PFGen-Bench, the first judge-free benchmark for multi-sentence open-ended generation in Khmer, adapting a keyword-rule scorer from Japanese to a low-resource language.",
+          "category": "Computing & AGI",
+          "subcategory": "benchmarks",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-11-09",
+          "url": "https://arxiv.org/abs/2611.09222",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1689,25 +1765,6 @@
           }
         },
         {
-          "id": "ms-51bcfbaae246",
-          "title": "FlashOffloading: Low-Latency KV Cache Offloading for Long-Context LLM Serving",
-          "summary": "FlashOffloading introduces a host-DRAM KV cache offloading technique that reduces latency and improves concurrency for long-context LLM inference.",
-          "category": "Computing & AGI",
-          "subcategory": "inference_cost",
-          "value": null,
-          "unit": null,
-          "source": "arXiv preprint",
-          "date": "2026-11-06",
-          "url": "https://arxiv.org/abs/2611.07542",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-4930d4a77b4b",
           "title": "Generate-then-Rank: Symbolic Goal Interpretation for Embodied Agents",
           "summary": "New two-stage generate-then-rank method improves symbolic goal interpretation for embodied agents using LLMs.",
@@ -1718,6 +1775,25 @@
           "source": "arXiv",
           "date": "2026-11-06",
           "url": "https://arxiv.org/abs/2611.07825",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-51bcfbaae246",
+          "title": "FlashOffloading: Low-Latency KV Cache Offloading for Long-Context LLM Serving",
+          "summary": "FlashOffloading introduces a host-DRAM KV cache offloading technique that reduces latency and improves concurrency for long-context LLM inference.",
+          "category": "Computing & AGI",
+          "subcategory": "inference_cost",
+          "value": null,
+          "unit": null,
+          "source": "arXiv preprint",
+          "date": "2026-11-06",
+          "url": "https://arxiv.org/abs/2611.07542",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1936,25 +2012,6 @@
           }
         },
         {
-          "id": "ms-8e8ae326b12d",
-          "title": "RealCLI: Unified Benchmark for Human-Agent CLI Collaboration",
-          "summary": "Introduces REALCLI, a paired benchmark unifying task execution and human-agent collaboration quality evaluation for CLI agents via a five-dimensional framework.",
-          "category": "Computing & AGI",
-          "subcategory": "benchmarks",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-10-19",
-          "url": "https://arxiv.org/abs/2610.22507",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-8e04e5377614",
           "title": "Self-Evolving Coding Agents via Harness-Policy Optimization",
           "summary": "New recursive self-improvement framework (Self-HPO) co-evolves LLM policy models and their execution harnesses to advance autonomous coding agents.",
@@ -1965,6 +2022,25 @@
           "source": "arXiv",
           "date": "2026-10-19",
           "url": "https://arxiv.org/abs/2610.22791",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-8e8ae326b12d",
+          "title": "RealCLI: Unified Benchmark for Human-Agent CLI Collaboration",
+          "summary": "Introduces REALCLI, a paired benchmark unifying task execution and human-agent collaboration quality evaluation for CLI agents via a five-dimensional framework.",
+          "category": "Computing & AGI",
+          "subcategory": "benchmarks",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-10-19",
+          "url": "https://arxiv.org/abs/2610.22507",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1993,25 +2069,6 @@
           }
         },
         {
-          "id": "ms-cccd1dd1feae",
-          "title": "Few-shot multimodal representation alignment via distilled optimal transport",
-          "summary": "New method aligns independently pretrained unimodal encoders using only 100-500 paired examples via optimal transport, drastically reducing paired data requirements.",
-          "category": "Computing & AGI",
-          "subcategory": "multimodal",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-10-13",
-          "url": "https://arxiv.org/abs/2610.12781",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-54e3ea140a46",
           "title": "CLEAT: Value-Guided Clarification for Interactive LLM Agents",
           "summary": "New training method CLEAT teaches LLM agents to ask high-value clarifying questions that improve decision-making under ambiguous user intent.",
@@ -2022,6 +2079,25 @@
           "source": "arXiv",
           "date": "2026-10-13",
           "url": "https://arxiv.org/abs/2610.12655",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-cccd1dd1feae",
+          "title": "Few-shot multimodal representation alignment via distilled optimal transport",
+          "summary": "New method aligns independently pretrained unimodal encoders using only 100-500 paired examples via optimal transport, drastically reducing paired data requirements.",
+          "category": "Computing & AGI",
+          "subcategory": "multimodal",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-10-13",
+          "url": "https://arxiv.org/abs/2610.12781",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
