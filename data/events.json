@@ -1,7 +1,111 @@
 {
-  "last_update": "2026-12-10T22:33:55.856781Z",
+  "last_update": "2026-12-11T23:25:16.305599Z",
   "version": "2.0.0",
   "events": [
+    {
+      "id": "ev-ms-2454cdf14443",
+      "title": "First plasmid DNA immunotherapy receives FDA approval",
+      "category": "Biotechnology",
+      "value": "1 first approval",
+      "source": "FDA",
+      "url": "https://www.nature.com/articles/s41587-026-03412-w",
+      "date": "2026-12-09",
+      "geolocation": {
+        "lat": 39.0555,
+        "lon": -77.038
+      }
+    },
+    {
+      "id": "ev-ms-8942415bf1a5",
+      "title": "Modular mRNA-encoded helper proteins boost DNA delivery efficiency",
+      "category": "Biotechnology",
+      "value": "Modular mRNA-encoded helper proteins boost DNA delivery efficiency",
+      "source": "Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03351-6",
+      "date": "2026-11-24",
+      "geolocation": {
+        "lat": 32.0603,
+        "lon": 118.7969
+      }
+    },
+    {
+      "id": "ev-ms-9cb8570cfb2b",
+      "title": "CD7-targeted AAV variant enables efficient T and NK cell engineering in vivo",
+      "category": "Biotechnology",
+      "value": "CD7-targeted AAV variant enables efficient T and NK cell engineering in vivo",
+      "source": "Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03344-5",
+      "date": "2026-11-16",
+      "geolocation": {
+        "lat": 32.0603,
+        "lon": 118.7969
+      }
+    },
+    {
+      "id": "ev-ms-b386b182f23d",
+      "title": "Human AGO2-based programmable RNA editor ALTER avoids immune responses",
+      "category": "Biotechnology",
+      "value": "Human AGO2-based programmable RNA editor ALTER avoids immune responses",
+      "source": "Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03358-z",
+      "date": "2026-10-22",
+      "geolocation": {
+        "lat": 32.0603,
+        "lon": 118.7969
+      }
+    },
+    {
+      "id": "ev-ms-fd76df20d111",
+      "title": "Engineered avian R2 retrotransposons enable targeted DNA integration in human cells",
+      "category": "Biotechnology",
+      "value": "Engineered avian R2 retrotransposons enable targeted DNA integration in human cells",
+      "source": "Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03315-w",
+      "date": "2026-10-05",
+      "geolocation": {
+        "lat": 32.0603,
+        "lon": 118.7969
+      }
+    },
+    {
+      "id": "ev-ms-bc2c513b6177",
+      "title": "AI-guided optimization yields thermostable mRNA vaccines stable at 37°C for 2 months",
+      "category": "Biotechnology",
+      "value": "37 °C",
+      "source": "Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03330-x",
+      "date": "2026-09-28",
+      "geolocation": {
+        "lat": 32.0603,
+        "lon": 118.7969
+      }
+    },
+    {
+      "id": "ev-ms-8644b2a34d60",
+      "title": "LC-1 lipid nanoparticle enables efficient delivery of large gene editors in mice",
+      "category": "Biotechnology",
+      "value": "LC-1 lipid nanoparticle enables efficient delivery of large gene editors in mice",
+      "source": "Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03297-9",
+      "date": "2026-09-28",
+      "geolocation": {
+        "lat": 32.0603,
+        "lon": 118.7969
+      }
+    },
+    {
+      "id": "ev-bio-008",
+      "title": "AAV vector delivery efficiency",
+      "category": "Biotechnology",
+      "value": "91.7 %",
+      "source": "Spark Therapeutics",
+      "url": "https://sparktx.com",
+      "date": "2026-06-15",
+      "geolocation": {
+        "lat": 39.9526,
+        "lon": -75.1652
+      }
+    },
     {
       "id": "ev-ms-b8db4f68f43c",
       "title": "First plasmid DNA immunotherapy receives FDA approval",
@@ -212,9 +316,9 @@
     },
     {
       "id": "ev-ms-b1fcc2a576a3",
-      "title": "Plant-root-inspired bioadhesive achieves strong, biocompatible vascular repair",
+      "title": "Plant-root-inspired bioadhesive for vascular repair",
       "category": "Biotechnology",
-      "value": "Plant-root-inspired bioadhesive achieves strong, biocompatible vascular repair",
+      "value": "Plant-root-inspired bioadhesive for vascular repair",
       "source": "Nature Biotechnology",
       "url": "https://www.nature.com/articles/s41587-026-03419-3",
       "date": "2026-12-09",
@@ -273,110 +377,6 @@
       "geolocation": {
         "lat": 47.3769,
         "lon": 8.5417
-      }
-    },
-    {
-      "id": "ev-ms-8942415bf1a5",
-      "title": "Modular mRNA-encoded helper proteins boost DNA delivery efficiency",
-      "category": "Biotechnology",
-      "value": "Modular mRNA-encoded helper proteins boost DNA delivery efficiency",
-      "source": "Nature Biotechnology",
-      "url": "https://www.nature.com/articles/s41587-026-03351-6",
-      "date": "2026-11-24",
-      "geolocation": {
-        "lat": 32.0603,
-        "lon": 118.7969
-      }
-    },
-    {
-      "id": "ev-ms-9cb8570cfb2b",
-      "title": "CD7-targeted AAV variant enables efficient T and NK cell engineering in vivo",
-      "category": "Biotechnology",
-      "value": "CD7-targeted AAV variant enables efficient T and NK cell engineering in vivo",
-      "source": "Nature Biotechnology",
-      "url": "https://www.nature.com/articles/s41587-026-03344-5",
-      "date": "2026-11-16",
-      "geolocation": {
-        "lat": 32.0603,
-        "lon": 118.7969
-      }
-    },
-    {
-      "id": "ev-ms-b386b182f23d",
-      "title": "Human AGO2-based programmable RNA editor ALTER avoids immune responses",
-      "category": "Biotechnology",
-      "value": "Human AGO2-based programmable RNA editor ALTER avoids immune responses",
-      "source": "Nature Biotechnology",
-      "url": "https://www.nature.com/articles/s41587-026-03358-z",
-      "date": "2026-10-22",
-      "geolocation": {
-        "lat": 32.0603,
-        "lon": 118.7969
-      }
-    },
-    {
-      "id": "ev-ms-fd76df20d111",
-      "title": "Engineered avian R2 retrotransposons enable targeted DNA integration in human cells",
-      "category": "Biotechnology",
-      "value": "Engineered avian R2 retrotransposons enable targeted DNA integration in human cells",
-      "source": "Nature Biotechnology",
-      "url": "https://www.nature.com/articles/s41587-026-03315-w",
-      "date": "2026-10-05",
-      "geolocation": {
-        "lat": 32.0603,
-        "lon": 118.7969
-      }
-    },
-    {
-      "id": "ev-ms-bc2c513b6177",
-      "title": "AI-guided optimization yields thermostable mRNA vaccines stable at 37°C for 2 months",
-      "category": "Biotechnology",
-      "value": "37 °C",
-      "source": "Nature Biotechnology",
-      "url": "https://www.nature.com/articles/s41587-026-03330-x",
-      "date": "2026-09-28",
-      "geolocation": {
-        "lat": 32.0603,
-        "lon": 118.7969
-      }
-    },
-    {
-      "id": "ev-ms-8644b2a34d60",
-      "title": "LC-1 lipid nanoparticle enables efficient delivery of large gene editors in mice",
-      "category": "Biotechnology",
-      "value": "LC-1 lipid nanoparticle enables efficient delivery of large gene editors in mice",
-      "source": "Nature Biotechnology",
-      "url": "https://www.nature.com/articles/s41587-026-03297-9",
-      "date": "2026-09-28",
-      "geolocation": {
-        "lat": 32.0603,
-        "lon": 118.7969
-      }
-    },
-    {
-      "id": "ev-bio-008",
-      "title": "AAV vector delivery efficiency",
-      "category": "Biotechnology",
-      "value": "91.7 %",
-      "source": "Spark Therapeutics",
-      "url": "https://sparktx.com",
-      "date": "2026-06-15",
-      "geolocation": {
-        "lat": 39.9526,
-        "lon": -75.1652
-      }
-    },
-    {
-      "id": "ev-ms-2454cdf14443",
-      "title": "First plasmid DNA immunotherapy receives FDA approval",
-      "category": "Biotechnology",
-      "value": "1 first approval",
-      "source": "FDA",
-      "url": "https://www.nature.com/articles/s41587-026-03412-w",
-      "date": "2026-12-09",
-      "geolocation": {
-        "lat": 39.0555,
-        "lon": -77.038
       }
     },
     {
@@ -679,6 +679,32 @@
       }
     },
     {
+      "id": "ev-ms-0733cf9e88aa",
+      "title": "Google releases Gemini Omni 1.2 Flash with faster, cheaper multimodal processing",
+      "category": "Computing & AGI",
+      "value": "Google releases Gemini Omni 1.2 Flash with faster, cheaper multimodal processing",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+      "date": "2026-11-05",
+      "geolocation": {
+        "lat": 37.4219,
+        "lon": -122.084
+      }
+    },
+    {
+      "id": "ev-ms-fc6083e0cc69",
+      "title": "ORACLE-2 Omni achieves 0.73 macro F1 for real-time ZTF transient classification",
+      "category": "Computing & AGI",
+      "value": "0.73 macro F1 score",
+      "source": "ZTF collaboration / Caltech",
+      "url": "http://arxiv.org/abs/2607.00228v1",
+      "date": "2026-06-30",
+      "geolocation": {
+        "lat": 34.1377,
+        "lon": -118.1253
+      }
+    },
+    {
       "id": "ev-ms-b0d6355c794d",
       "title": "Gemini API adds mid-conversation instruction and tool change preview",
       "category": "Computing & AGI",
@@ -715,32 +741,6 @@
       "geolocation": {
         "lat": 37.7749,
         "lon": -122.4194
-      }
-    },
-    {
-      "id": "ev-ms-0733cf9e88aa",
-      "title": "Google releases Gemini Omni 1.2 Flash with faster, cheaper multimodal processing",
-      "category": "Computing & AGI",
-      "value": "Google releases Gemini Omni 1.2 Flash with faster, cheaper multimodal processing",
-      "source": "Google",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
-      "date": "2026-11-05",
-      "geolocation": {
-        "lat": 37.4219,
-        "lon": -122.084
-      }
-    },
-    {
-      "id": "ev-ms-fc6083e0cc69",
-      "title": "ORACLE-2 Omni achieves 0.73 macro F1 for real-time ZTF transient classification",
-      "category": "Computing & AGI",
-      "value": "0.73 macro F1 score",
-      "source": "ZTF collaboration / Caltech",
-      "url": "http://arxiv.org/abs/2607.00228v1",
-      "date": "2026-06-30",
-      "geolocation": {
-        "lat": 34.1377,
-        "lon": -118.1253
       }
     },
     {

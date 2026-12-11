@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-10T22:33:55.856781Z",
+  "last_update": "2026-12-11T23:25:16.305599Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -48,7 +48,7 @@
         {
           "id": "ms-b8db4f68f43c",
           "title": "First plasmid DNA immunotherapy receives FDA approval",
-          "summary": "FDA approves first plasmid DNA immunotherapy, marking a regulatory milestone for DNA-based medicines.",
+          "summary": "FDA approves first plasmid DNA-based immunotherapy, marking a regulatory milestone for DNA vaccine technology.",
           "category": "Biotechnology",
           "subcategory": "immunotherapy",
           "value": null,
@@ -85,8 +85,8 @@
         },
         {
           "id": "ms-b1fcc2a576a3",
-          "title": "Plant-root-inspired bioadhesive achieves strong, biocompatible vascular repair",
-          "summary": "Researchers develop a plant-root-mimetic bioadhesive that rapidly seals blood vessels with high strength and biocompatibility, offering a promising alternative to sutures.",
+          "title": "Plant-root-inspired bioadhesive for vascular repair",
+          "summary": "Researchers develop plant-root-inspired bioadhesives that effectively seal blood vessels, offering a novel approach for vascular surgery.",
           "category": "Biotechnology",
           "subcategory": "medical_implants",
           "value": null,
@@ -426,11 +426,11 @@
           }
         },
         {
-          "id": "ms-fdff7b9161cc",
+          "id": "ms-b386b182f23d",
           "title": "Human AGO2-based programmable RNA editor ALTER avoids immune responses",
-          "summary": "Researchers developed ALTER, a programmable RNA base editor using human Argonaute 2, reducing immune risks and outperforming dCas13 editors.",
+          "summary": "ALTER uses human Argonaute 2 for programmable RNA editing, eliminating bacterial protein immunogenicity risks and outperforming dCas13 editors.",
           "category": "Biotechnology",
-          "subcategory": "gene_editing",
+          "subcategory": "gene_therapy",
           "value": null,
           "unit": null,
           "source": "Nature Biotechnology",
@@ -445,11 +445,11 @@
           }
         },
         {
-          "id": "ms-b386b182f23d",
+          "id": "ms-fdff7b9161cc",
           "title": "Human AGO2-based programmable RNA editor ALTER avoids immune responses",
-          "summary": "ALTER uses human Argonaute 2 for programmable RNA editing, eliminating bacterial protein immunogenicity risks and outperforming dCas13 editors.",
+          "summary": "Researchers developed ALTER, a programmable RNA base editor using human Argonaute 2, reducing immune risks and outperforming dCas13 editors.",
           "category": "Biotechnology",
-          "subcategory": "gene_therapy",
+          "subcategory": "gene_editing",
           "value": null,
           "unit": null,
           "source": "Nature Biotechnology",
@@ -730,11 +730,11 @@
           }
         },
         {
-          "id": "ms-45ba0e7b2200",
-          "title": "Engineered avian R2 retrotransposons enable all-RNA targeted DNA integration in human cells",
-          "summary": "Researchers engineered avian R2 retrotransposons to achieve site-specific DNA integration in human cells using an all-RNA system.",
+          "id": "ms-fd76df20d111",
+          "title": "Engineered avian R2 retrotransposons enable targeted DNA integration in human cells",
+          "summary": "Researchers engineered avian R2 retrotransposons to achieve site-specific DNA integration in human cells, a breakthrough for gene therapy.",
           "category": "Biotechnology",
-          "subcategory": "gene_editing",
+          "subcategory": "gene_therapy",
           "value": null,
           "unit": null,
           "source": "Nature Biotechnology",
@@ -749,11 +749,11 @@
           }
         },
         {
-          "id": "ms-fd76df20d111",
-          "title": "Engineered avian R2 retrotransposons enable targeted DNA integration in human cells",
-          "summary": "Researchers engineered avian R2 retrotransposons to achieve site-specific DNA integration in human cells, a breakthrough for gene therapy.",
+          "id": "ms-45ba0e7b2200",
+          "title": "Engineered avian R2 retrotransposons enable all-RNA targeted DNA integration in human cells",
+          "summary": "Researchers engineered avian R2 retrotransposons to achieve site-specific DNA integration in human cells using an all-RNA system.",
           "category": "Biotechnology",
-          "subcategory": "gene_therapy",
+          "subcategory": "gene_editing",
           "value": null,
           "unit": null,
           "source": "Nature Biotechnology",
@@ -844,25 +844,6 @@
           }
         },
         {
-          "id": "ms-e0d7fb1f057f",
-          "title": "Lipid nanoparticles optimized for large RNA cargo enhance in vivo genome editing",
-          "summary": "Researchers improved lipid nanoparticle design by incorporating RNA cargo size, enabling better tissue targeting and enhanced in vivo genome editing.",
-          "category": "Biotechnology",
-          "subcategory": "gene_editing",
-          "value": null,
-          "unit": null,
-          "source": "Nature Biotechnology",
-          "date": "2026-09-28",
-          "url": "https://www.nature.com/articles/s41587-026-03298-8",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 32.0603,
-            "lon": 118.7969
-          }
-        },
-        {
           "id": "ms-8644b2a34d60",
           "title": "LC-1 lipid nanoparticle enables efficient delivery of large gene editors in mice",
           "summary": "New ionizable lipid LC-1 improves endosomal escape and enables efficient genome editing in liver, lung, and brain of mice for large mRNA cargo.",
@@ -873,6 +854,25 @@
           "source": "Nature Biotechnology",
           "date": "2026-09-28",
           "url": "https://www.nature.com/articles/s41587-026-03297-9",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 32.0603,
+            "lon": 118.7969
+          }
+        },
+        {
+          "id": "ms-e0d7fb1f057f",
+          "title": "Lipid nanoparticles optimized for large RNA cargo enhance in vivo genome editing",
+          "summary": "Researchers improved lipid nanoparticle design by incorporating RNA cargo size, enabling better tissue targeting and enhanced in vivo genome editing.",
+          "category": "Biotechnology",
+          "subcategory": "gene_editing",
+          "value": null,
+          "unit": null,
+          "source": "Nature Biotechnology",
+          "date": "2026-09-28",
+          "url": "https://www.nature.com/articles/s41587-026-03298-8",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1194,6 +1194,44 @@
         "test_time_adaptation"
       ],
       "milestones": [
+        {
+          "id": "ms-de43ba5080a5",
+          "title": "LingSante-3.1-flash: 560B-parameter open-weight medical mixture-of-experts model",
+          "summary": "LingSante-3.1-flash is an open-weight mixture-of-experts model with 560B total parameters designed for medical reasoning and clinical decision-making.",
+          "category": "Computing & AGI",
+          "subcategory": "frontier_models",
+          "value": 560,
+          "unit": "B parameters",
+          "source": "arXiv (authors unspecified)",
+          "date": "2026-12-11",
+          "url": "https://arxiv.org/abs/2612.16318",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-6609d9234b9f",
+          "title": "DecisionScore: New Decision Model for Summarization Evaluation",
+          "summary": "Researchers introduce DecisionScore, a decision-model-based evaluator that returns answer probabilities without autoregressive generation, offering a flexible and efficient alternative to LLM judges f",
+          "category": "Computing & AGI",
+          "subcategory": "benchmarks",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-12-11",
+          "url": "https://arxiv.org/abs/2612.15773",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
         {
           "id": "ms-646473bf7ad0",
           "title": "Cross-lingual emotion steering demonstrated in LLMs via shared activation geometry",
@@ -1518,25 +1556,6 @@
           }
         },
         {
-          "id": "ms-d2caac37af2b",
-          "title": "LongCat Recall Sparse Attention: Co-Designed Retrieval for Efficient Long-Context Inference",
-          "summary": "LRSA introduces a fine-grained representative and paged retrieval index to overcome the retrieval bottleneck in sparse attention for long sequences.",
-          "category": "Computing & AGI",
-          "subcategory": "inference_cost",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-11-23",
-          "url": "https://arxiv.org/abs/2611.27233",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-ec2d59005522",
           "title": "LLM native axes show cross-model and brain alignment",
           "summary": "Research across 12 LLMs reveals native representation axes align consistently across models, human brain responses, and linguistic features, challenging the assumption that axes are arbitrary.",
@@ -1547,6 +1566,25 @@
           "source": "arXiv",
           "date": "2026-11-23",
           "url": "https://arxiv.org/abs/2611.26920",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-d2caac37af2b",
+          "title": "LongCat Recall Sparse Attention: Co-Designed Retrieval for Efficient Long-Context Inference",
+          "summary": "LRSA introduces a fine-grained representative and paged retrieval index to overcome the retrieval bottleneck in sparse attention for long sequences.",
+          "category": "Computing & AGI",
+          "subcategory": "inference_cost",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-11-23",
+          "url": "https://arxiv.org/abs/2611.27233",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -2069,25 +2107,6 @@
           }
         },
         {
-          "id": "ms-54e3ea140a46",
-          "title": "CLEAT: Value-Guided Clarification for Interactive LLM Agents",
-          "summary": "New training method CLEAT teaches LLM agents to ask high-value clarifying questions that improve decision-making under ambiguous user intent.",
-          "category": "Computing & AGI",
-          "subcategory": "agentic_ai",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-10-13",
-          "url": "https://arxiv.org/abs/2610.12655",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-cccd1dd1feae",
           "title": "Few-shot multimodal representation alignment via distilled optimal transport",
           "summary": "New method aligns independently pretrained unimodal encoders using only 100-500 paired examples via optimal transport, drastically reducing paired data requirements.",
@@ -2098,6 +2117,25 @@
           "source": "arXiv",
           "date": "2026-10-13",
           "url": "https://arxiv.org/abs/2610.12781",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-54e3ea140a46",
+          "title": "CLEAT: Value-Guided Clarification for Interactive LLM Agents",
+          "summary": "New training method CLEAT teaches LLM agents to ask high-value clarifying questions that improve decision-making under ambiguous user intent.",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-10-13",
+          "url": "https://arxiv.org/abs/2610.12655",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
