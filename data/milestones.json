@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-11T23:25:16.305599Z",
+  "last_update": "2026-12-12T22:07:47.256374Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -48,11 +48,11 @@
         {
           "id": "ms-b8db4f68f43c",
           "title": "First plasmid DNA immunotherapy receives FDA approval",
-          "summary": "FDA approves first plasmid DNA-based immunotherapy, marking a regulatory milestone for DNA vaccine technology.",
+          "summary": "The FDA has approved the first plasmid DNA-based immunotherapy, marking a regulatory milestone for this novel therapeutic modality.",
           "category": "Biotechnology",
           "subcategory": "immunotherapy",
-          "value": null,
-          "unit": null,
+          "value": 1,
+          "unit": "first approval",
           "source": "FDA",
           "date": "2026-12-09",
           "url": "https://www.nature.com/articles/s41587-026-03412-w",
@@ -94,6 +94,25 @@
           "source": "Nature Biotechnology",
           "date": "2026-12-09",
           "url": "https://www.nature.com/articles/s41587-026-03419-3",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 32.0603,
+            "lon": 118.7969
+          }
+        },
+        {
+          "id": "ms-f36023c10871",
+          "title": "Selective biocontrol targets flying pests while sparing bees",
+          "summary": "Researchers develop a synthetic biology approach that selectively eliminates flying insect pests without harming bees, published in Nature Biotechnology.",
+          "category": "Biotechnology",
+          "subcategory": "synthetic_biology",
+          "value": null,
+          "unit": null,
+          "source": "Nature Biotechnology",
+          "date": "2026-12-09",
+          "url": "https://www.nature.com/articles/s41587-026-03414-8",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1233,6 +1252,25 @@
           }
         },
         {
+          "id": "ms-dda9ec2c140d",
+          "title": "AI models resolve major open problems across multiple mathematical fields",
+          "summary": "AI systems have achieved a qualitative leap by solving significant open questions in analysis, topology, algebraic geometry, and number theory since December.",
+          "category": "Computing & AGI",
+          "subcategory": "math_reasoning",
+          "value": null,
+          "unit": null,
+          "source": "Quanta Magazine",
+          "date": "2026-12-11",
+          "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
           "id": "ms-646473bf7ad0",
           "title": "Cross-lingual emotion steering demonstrated in LLMs via shared activation geometry",
           "summary": "Research shows emotion representations in LLMs share geometry across languages, enabling cross-lingual steering of emotional tone even for low-resource languages across five open-weight models.",
@@ -1404,25 +1442,6 @@
           }
         },
         {
-          "id": "ms-ec9bff34bf48",
-          "title": "EDGAR framework enables adaptive error recovery for LLM agents using experience and graph guidance",
-          "summary": "Researchers introduce EDGAR, a novel framework that uses verifiers trained on successful and failed episodes plus execution dependency graphs to diagnose and recover from errors in LLM agent trajector",
-          "category": "Computing & AGI",
-          "subcategory": "agentic_ai",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-12-04",
-          "url": "https://arxiv.org/abs/2612.05065",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-d273d31b7e10",
           "title": "TraceWitness: Evidence-Grounded Evaluation of Chain-of-Thought Reconstructions",
           "summary": "TraceWitness introduces a benchmark framework for evaluating chain-of-thought reconstructions in tool-using agents, exposing gaps between semantic resemblance and execution fidelity.",
@@ -1433,6 +1452,25 @@
           "source": "arXiv",
           "date": "2026-12-04",
           "url": "https://arxiv.org/abs/2612.05074",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-ec9bff34bf48",
+          "title": "EDGAR framework enables adaptive error recovery for LLM agents using experience and graph guidance",
+          "summary": "Researchers introduce EDGAR, a novel framework that uses verifiers trained on successful and failed episodes plus execution dependency graphs to diagnose and recover from errors in LLM agent trajector",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-12-04",
+          "url": "https://arxiv.org/abs/2612.05065",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1518,6 +1556,25 @@
           }
         },
         {
+          "id": "ms-ec2d59005522",
+          "title": "LLM native axes show cross-model and brain alignment",
+          "summary": "Research across 12 LLMs reveals native representation axes align consistently across models, human brain responses, and linguistic features, challenging the assumption that axes are arbitrary.",
+          "category": "Computing & AGI",
+          "subcategory": "benchmarks",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-11-23",
+          "url": "https://arxiv.org/abs/2611.26920",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
           "id": "ms-5053303ad547",
           "title": "MedicalRSI: Recursive Self-Improving Medical Agents via Model-Harness Co-Evolution",
           "summary": "New recursive self-improvement framework enables medical AI agents to continuously improve from clinical experience without fixed strategies.",
@@ -1547,25 +1604,6 @@
           "source": "arXiv",
           "date": "2026-11-23",
           "url": "https://arxiv.org/abs/2611.27216",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
-          "id": "ms-ec2d59005522",
-          "title": "LLM native axes show cross-model and brain alignment",
-          "summary": "Research across 12 LLMs reveals native representation axes align consistently across models, human brain responses, and linguistic features, challenging the assumption that axes are arbitrary.",
-          "category": "Computing & AGI",
-          "subcategory": "benchmarks",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-11-23",
-          "url": "https://arxiv.org/abs/2611.26920",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1746,25 +1784,6 @@
           }
         },
         {
-          "id": "ms-96de7417cda1",
-          "title": "MARS: Retriever-Free Multilingual Search Agents",
-          "summary": "MARS introduces retriever-free multilingual search agents that directly interact with raw corpora via executable commands, eliminating reliance on learned retrievers.",
-          "category": "Computing & AGI",
-          "subcategory": "agentic_ai",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-11-09",
-          "url": "https://arxiv.org/abs/2611.09090",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-dd36a3fd7923",
           "title": "First judge-free benchmark for open-ended Khmer generation",
           "summary": "Researchers introduce Khmer PFGen-Bench, the first judge-free benchmark for multi-sentence open-ended generation in Khmer, adapting a keyword-rule scorer from Japanese to a low-resource language.",
@@ -1775,6 +1794,25 @@
           "source": "arXiv",
           "date": "2026-11-09",
           "url": "https://arxiv.org/abs/2611.09222",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-96de7417cda1",
+          "title": "MARS: Retriever-Free Multilingual Search Agents",
+          "summary": "MARS introduces retriever-free multilingual search agents that directly interact with raw corpora via executable commands, eliminating reliance on learned retrievers.",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-11-09",
+          "url": "https://arxiv.org/abs/2611.09090",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -2050,25 +2088,6 @@
           }
         },
         {
-          "id": "ms-8e04e5377614",
-          "title": "Self-Evolving Coding Agents via Harness-Policy Optimization",
-          "summary": "New recursive self-improvement framework (Self-HPO) co-evolves LLM policy models and their execution harnesses to advance autonomous coding agents.",
-          "category": "Computing & AGI",
-          "subcategory": "agentic_ai",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-10-19",
-          "url": "https://arxiv.org/abs/2610.22791",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-8e8ae326b12d",
           "title": "RealCLI: Unified Benchmark for Human-Agent CLI Collaboration",
           "summary": "Introduces REALCLI, a paired benchmark unifying task execution and human-agent collaboration quality evaluation for CLI agents via a five-dimensional framework.",
@@ -2079,6 +2098,25 @@
           "source": "arXiv",
           "date": "2026-10-19",
           "url": "https://arxiv.org/abs/2610.22507",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-8e04e5377614",
+          "title": "Self-Evolving Coding Agents via Harness-Policy Optimization",
+          "summary": "New recursive self-improvement framework (Self-HPO) co-evolves LLM policy models and their execution harnesses to advance autonomous coding agents.",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-10-19",
+          "url": "https://arxiv.org/abs/2610.22791",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -2643,6 +2681,25 @@
           }
         },
         {
+          "id": "ms-cede87aeb630",
+          "title": "Seed2.0: New Frontier Model Series with World-Leading Reasoning and Visual Understanding",
+          "summary": "ByteDance releases Seed2.0 model series claiming world-leading reasoning, visual understanding, and search capabilities for complex real-world tasks.",
+          "category": "Computing & AGI",
+          "subcategory": "frontier_models",
+          "value": null,
+          "unit": null,
+          "source": "ByteDance",
+          "date": "2026-06-30",
+          "url": "http://arxiv.org/abs/2607.00248v1",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 39.9042,
+            "lon": 116.4074
+          }
+        },
+        {
           "id": "ms-cbb211a1be76",
           "title": "New diagnostic framework reveals frontier LLMs struggle with counterfactual physics reasoning",
           "summary": "Researchers introduce a four-stage diagnostic to test LLM physics reasoning in counterfactual worlds, finding frontier models (Claude Opus 4.7, GPT-5.5, Gemini 3.1 Pro) achieve low pass rates (6/15, 6",
@@ -2678,25 +2735,6 @@
           "geolocation": {
             "lat": 0.0,
             "lon": 0.0
-          }
-        },
-        {
-          "id": "ms-cede87aeb630",
-          "title": "Seed2.0: New Frontier Model Series with World-Leading Reasoning and Visual Understanding",
-          "summary": "ByteDance releases Seed2.0 model series claiming world-leading reasoning, visual understanding, and search capabilities for complex real-world tasks.",
-          "category": "Computing & AGI",
-          "subcategory": "frontier_models",
-          "value": null,
-          "unit": null,
-          "source": "ByteDance",
-          "date": "2026-06-30",
-          "url": "http://arxiv.org/abs/2607.00248v1",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 39.9042,
-            "lon": 116.4074
           }
         },
         {
@@ -2968,6 +3006,44 @@
         "supply_chain"
       ],
       "milestones": [
+        {
+          "id": "ms-a779b6830d87",
+          "title": "Ledger Hardware Wallet Signing Flaw Exposes Private Keys in 8 Crypto Apps",
+          "summary": "Ledger discloses a signing flaw in its hardware wallets that could allow attackers to derive private keys after sufficient transactions, affecting Bitcoin Taproot accounts and 7 other apps.",
+          "category": "Cybersecurity",
+          "subcategory": "exploits",
+          "value": null,
+          "unit": null,
+          "source": "Ledger",
+          "date": "2026-12-12",
+          "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-def78e471356",
+          "title": "SharePoint Zero-Day Exploited Two Months Pre-Patch by Plume Castle",
+          "summary": "A China-nexus threat actor exploited a Microsoft SharePoint zero-day for two months before patching and deployed a firmware-resistant bootkit on NetScaler appliances, marking a significant advance in ",
+          "category": "Cybersecurity",
+          "subcategory": "zero_day",
+          "value": 2,
+          "unit": "months",
+          "source": "Google Threat Intelligence Group and Mandiant",
+          "date": "2026-12-11",
+          "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": true,
+          "geolocation": {
+            "lat": 37.4219,
+            "lon": -122.084
+          }
+        },
         {
           "id": "ms-2825637e4e31",
           "title": "OpenAI and Anthropic Discover Cryptography Weaknesses During AI Model Testing",
@@ -3547,6 +3623,25 @@
             "lat": 37.7749,
             "lon": -122.4194
           }
+        },
+        {
+          "id": "ms-98d9f7e4cf86",
+          "title": "GitHub supply chain breach exposes 4,300 internal repositories",
+          "summary": "GitHub confirms a May supply chain attack compromised approximately 4,300 internal repositories, affecting enterprise customer data.",
+          "category": "Cybersecurity",
+          "subcategory": "supply_chain",
+          "value": 4300,
+          "unit": "repositories",
+          "source": "GitHub (Microsoft)",
+          "date": "2024-05-15",
+          "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+          "is_record": false,
+          "is_breakthrough": false,
+          "is_new": false,
+          "geolocation": {
+            "lat": 37.7749,
+            "lon": -122.4194
+          }
         }
       ]
     },
@@ -3725,6 +3820,35 @@
           },
           "category": "Military & Defense",
           "is_new": false
+        }
+      ]
+    },
+    "Mathematics": {
+      "name": "Mathematics",
+      "icon": "📌",
+      "color": "#aaaaaa",
+      "subcategories": [
+        "fair_division"
+      ],
+      "milestones": [
+        {
+          "id": "ms-d2be7ab8ecd1",
+          "title": "Mathematicians Prove Fair Division Benchmark Unachievable with Counterexample",
+          "summary": "Mathematicians have constructed a counterexample proving that a widely studied fairness benchmark in envy-free division cannot always be achieved.",
+          "category": "Mathematics",
+          "subcategory": "fair_division",
+          "value": null,
+          "unit": null,
+          "source": "Multiple universities",
+          "date": "2026-12-02",
+          "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": true,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
         }
       ]
     }
