@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-12T22:07:47.256374Z",
+  "last_update": "2026-12-15T01:38:12.860792Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -48,11 +48,11 @@
         {
           "id": "ms-b8db4f68f43c",
           "title": "First plasmid DNA immunotherapy receives FDA approval",
-          "summary": "The FDA has approved the first plasmid DNA-based immunotherapy, marking a regulatory milestone for this novel therapeutic modality.",
+          "summary": "FDA approves first plasmid DNA immunotherapy, marking a regulatory milestone for DNA-based therapeutic modalities.",
           "category": "Biotechnology",
           "subcategory": "immunotherapy",
-          "value": 1,
-          "unit": "first approval",
+          "value": null,
+          "unit": null,
           "source": "FDA",
           "date": "2026-12-09",
           "url": "https://www.nature.com/articles/s41587-026-03412-w",
@@ -66,8 +66,8 @@
         },
         {
           "id": "ms-13f2f301aee8",
-          "title": "Scalable single-cell quantification of CRISPR–Cas9 edits",
-          "summary": "Nature Biotechnology publishes a methodological advance enabling high-throughput, single-cell resolution quantification of CRISPR–Cas9 editing outcomes.",
+          "title": "High-throughput single-cell CRISPR-Cas9 edit quantification method developed",
+          "summary": "Researchers demonstrate a scalable method to quantify CRISPR-Cas9 edits at single-cell resolution, enabling high-throughput analysis of gene editing outcomes.",
           "category": "Biotechnology",
           "subcategory": "gene_editing",
           "value": null,
@@ -2453,6 +2453,25 @@
           "is_new": false
         },
         {
+          "id": "ms-09edac1db332",
+          "title": "Evaluation-as-Search: Adaptive benchmark for meeting assistant grounding failures",
+          "summary": "New Evaluation-as-Search methodology constructs MeetingProbe benchmark with 3,000+ QA pairs, finding 2.5x more grounding failures than random probing.",
+          "category": "Computing & AGI",
+          "subcategory": "benchmarks",
+          "value": 3000,
+          "unit": "QA pairs",
+          "source": "Authors of the paper (affiliation not specified)",
+          "date": "2026-06-30",
+          "url": "http://arxiv.org/abs/2608.20392v1",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
           "id": "ms-d6824a356960",
           "title": "EgoSafetyBench: 1,200-scenario egocentric video benchmark for embodied VLM safety evaluation",
           "summary": "New benchmark with half-second granularity and contrastive ladders reveals VLMs often miss specific hazardous moments and are vulnerable to misleading in-scene text.",
@@ -2492,18 +2511,18 @@
         },
         {
           "id": "ms-110c8b5371e0",
-          "title": "ASPIRE achieves up to 77% improvement on robotic manipulation tasks via autonomous skill discovery",
-          "summary": "ASPIRE, a continual learning system for robotics, autonomously writes and refines control programs while building a reusable skill library, surpassing prior methods by up to 77% on manipulation tasks ",
+          "title": "ASPIRE achieves up to 77% improvement on robotic manipulation tasks via autonomous skill programming",
+          "summary": "ASPIRE introduces a continual learning system that autonomously writes and refines robot control programs, surpassing prior methods by up to 77% on manipulation tasks under perturbation.",
           "category": "Computing & AGI",
           "subcategory": "agentic_ai",
           "value": 77,
-          "unit": "percent improvement",
+          "unit": "% improvement over prior methods",
           "source": "ASPIRE Research Team",
           "date": "2026-06-30",
           "url": "http://arxiv.org/abs/2607.00272v2",
           "is_record": true,
           "is_breakthrough": true,
-          "is_new": false,
+          "is_new": true,
           "geolocation": {
             "lat": 0.0,
             "lon": 0.0
@@ -2520,25 +2539,6 @@
           "source": "Research paper (authors unspecified)",
           "date": "2026-06-30",
           "url": "http://arxiv.org/abs/2609.00367v1",
-          "is_record": true,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
-          "id": "ms-09edac1db332",
-          "title": "Evaluation-as-Search adaptive probing finds 2.5× more grounding failures in meeting assistants",
-          "summary": "A new adaptive evaluation framework (EaS) and MeetingProbe benchmark reveal LLM meeting assistants fail on 7.1% of targeted queries versus 2.9% for random probing, identifying eight discourse-pragmati",
-          "category": "Computing & AGI",
-          "subcategory": "benchmarks",
-          "value": 2.5,
-          "unit": "x",
-          "source": "Research Team",
-          "date": "2026-06-30",
-          "url": "http://arxiv.org/abs/2608.20392v1",
           "is_record": true,
           "is_breakthrough": true,
           "is_new": false,
@@ -3038,7 +3038,7 @@
           "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
           "is_record": false,
           "is_breakthrough": true,
-          "is_new": true,
+          "is_new": false,
           "geolocation": {
             "lat": 37.4219,
             "lon": -122.084
@@ -3820,35 +3820,6 @@
           },
           "category": "Military & Defense",
           "is_new": false
-        }
-      ]
-    },
-    "Mathematics": {
-      "name": "Mathematics",
-      "icon": "📌",
-      "color": "#aaaaaa",
-      "subcategories": [
-        "fair_division"
-      ],
-      "milestones": [
-        {
-          "id": "ms-d2be7ab8ecd1",
-          "title": "Mathematicians Prove Fair Division Benchmark Unachievable with Counterexample",
-          "summary": "Mathematicians have constructed a counterexample proving that a widely studied fairness benchmark in envy-free division cannot always be achieved.",
-          "category": "Mathematics",
-          "subcategory": "fair_division",
-          "value": null,
-          "unit": null,
-          "source": "Multiple universities",
-          "date": "2026-12-02",
-          "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": true,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
         }
       ]
     }

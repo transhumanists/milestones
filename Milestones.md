@@ -2,7 +2,7 @@
 
 > **Live dashboard:** [transhumanists.github.io](https://transhumanists.github.io) · **API engine:** [transhumanists/apis](https://github.com/transhumanists/apis)
 
-*Auto-generated: 2026-12-12T22:07:47.261258Z · 201 active milestones across 8 categories*
+*Auto-generated: 2026-12-15T01:38:12.866677Z · 200 active milestones across 7 categories*
 
 ---
 
@@ -13,8 +13,8 @@
 | # | Subcategory | Milestone | Value | Source | Date |
 |:---|:------------|:-----------|:------|:-------|:-----|
 | 1 | `gene_therapy` | First plasmid DNA immunotherapy receives FDA appro  | **1** first approval | FDA | 2026-12-09 |
-| 2 | `immunotherapy` | First plasmid DNA immunotherapy receives FDA appro  | **1** first approval | FDA | 2026-12-09 |
-| 3 | `gene_editing` | Scalable single-cell quantification of CRISPR–Cas9  | — | Nature Biotechnology | 2026-12-09 |
+| 2 | `immunotherapy` | First plasmid DNA immunotherapy receives FDA appro  | — | FDA | 2026-12-09 |
+| 3 | `gene_editing` | High-throughput single-cell CRISPR-Cas9 edit quant  | — | Nature Biotechnology | 2026-12-09 |
 | 4 | `medical_implants` | Plant-root-inspired bioadhesive for vascular repai  | — | Nature Biotechnology | 2026-12-09 |
 | 5 | `synthetic_biology` | Selective biocontrol targets flying pests while sp  | — | Nature Biotechnology | 2026-12-09 |
 | 6 | `gene_editing` | Mismatch-programmed ADARs enable precision adenine  | — | Nature Biotechnology | 2026-12-08 |
@@ -148,11 +148,11 @@
 | 64 | `agentic_ai` | CrystalMem: Elastic Memory for Self-Evolving LLM A  | **50** % | CrystalMem Research  | 2026-07-31 |
 | 65 | `gpu_efficiency` | Training TFLOPS/W  | **2.1** TFLOPS/W | NVIDIA GB300 | 2026-07-28 |
 | 66 | `agentic_ai` | Autonomous task completion rate  | **87.3** % | AutoGPT v4 | 2026-07-20 |
-| 67 | `benchmarks` | EgoSafetyBench: 1,200-scenario egocentric video be  | **1200** scenarios | Research consortium | 2026-06-30 |
-| 68 | `benchmarks` | ALEE benchmark evaluates text embeddings across 27  | **275** languages | Andrian0s | 2026-06-30 |
-| 69 | `agentic_ai` | ASPIRE achieves up to 77% improvement on robotic m  | **77** percent improvement | ASPIRE Research Team | 2026-06-30 |
-| 70 | `inference_cost` | Neurosymbolic layer cuts LLM token usage 50% and b  | **50** percent token reduction | Research paper (auth | 2026-06-30 |
-| 71 | `benchmarks` | Evaluation-as-Search adaptive probing finds 2.5× m  | **2.5** x | Research Team | 2026-06-30 |
+| 67 | `benchmarks` | Evaluation-as-Search: Adaptive benchmark for meeti  | **3000** QA pairs | Authors of the paper | 2026-06-30 |
+| 68 | `benchmarks` | EgoSafetyBench: 1,200-scenario egocentric video be  | **1200** scenarios | Research consortium | 2026-06-30 |
+| 69 | `benchmarks` | ALEE benchmark evaluates text embeddings across 27  | **275** languages | Andrian0s | 2026-06-30 |
+| 70 | `agentic_ai` | ASPIRE achieves up to 77% improvement on robotic m 🆕 | **77** % improvement over prior methods | ASPIRE Research Team | 2026-06-30 |
+| 71 | `inference_cost` | Neurosymbolic layer cuts LLM token usage 50% and b  | **50** percent token reduction | Research paper (auth | 2026-06-30 |
 | 72 | `benchmarks` | CNN beats prior best on RADAI radiological detecti  | **1** false alarms per hour | Academic research te | 2026-06-30 |
 | 73 | `agentic_ai` | Persistent memory architecture enables 86.7% coord  | **0.867** coordination_score | Research Team | 2026-06-30 |
 | 74 | `multimodal` | ORACLE-2 Omni achieves 0.73 macro F1 for real-time  | **0.73** macro F1 score | ZTF collaboration /  | 2026-06-30 |
@@ -198,7 +198,7 @@
 | # | Subcategory | Milestone | Value | Source | Date |
 |:---|:------------|:-----------|:------|:-------|:-----|
 | 1 | `exploits` | Ledger Hardware Wallet Signing Flaw Exposes Privat  | — | Ledger | 2026-12-12 |
-| 2 | `zero_day` | SharePoint Zero-Day Exploited Two Months Pre-Patch 🆕 | **2** months | Google Threat Intell | 2026-12-11 |
+| 2 | `zero_day` | SharePoint Zero-Day Exploited Two Months Pre-Patch  | **2** months | Google Threat Intell | 2026-12-11 |
 | 3 | `encryption` | OpenAI and Anthropic Discover Cryptography Weaknes  | — | OpenAI and Anthropic | 2026-12-05 |
 | 4 | `threat_intelligence` | GitHub commit analysis exposes 80,409 espionage co  | **80409** commands | security researchers | 2026-12-04 |
 | 5 | `exploits` | Critical Erlang/OTP TLS Flaw Allows Server Imperso  | **9.1** CVSS | Erlang/OTP Team | 2026-11-30 |
@@ -255,13 +255,5 @@
 | 4 | `naval` | Carrier air wing sorties/day (USS Gerald R. Ford)  | **270** sorties | US Navy | 2026-05-01 |
 | 5 | `air_defense` | Iron Dome intercept success (2026 Q1)  | **96.8** % | Rafael / IDF | 2026-04-01 |
 
-## 8. Mathematics 📌
-
-*Color: #aaaaaa · Subcategories: 1*
-
-| # | Subcategory | Milestone | Value | Source | Date |
-|:---|:------------|:-----------|:------|:-------|:-----|
-| 1 | `fair_division` | Mathematicians Prove Fair Division Benchmark Unach 🆕 | — | Multiple universitie | 2026-12-02 |
-
 ---
-*Last auto-generated: 2026-12-12T22:07:47.261258Z · Pipeline: `transhumanists/apis`*
+*Last auto-generated: 2026-12-15T01:38:12.866677Z · Pipeline: `transhumanists/apis`*

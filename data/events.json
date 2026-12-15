@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-12T22:07:47.256374Z",
+  "last_update": "2026-12-15T01:38:12.860792Z",
   "version": "2.0.0",
   "events": [
     {
@@ -110,7 +110,7 @@
       "id": "ev-ms-b8db4f68f43c",
       "title": "First plasmid DNA immunotherapy receives FDA approval",
       "category": "Biotechnology",
-      "value": "1 first approval",
+      "value": "First plasmid DNA immunotherapy receives FDA approval",
       "source": "FDA",
       "url": "https://www.nature.com/articles/s41587-026-03412-w",
       "date": "2026-12-09",
@@ -186,9 +186,9 @@
     },
     {
       "id": "ev-ms-13f2f301aee8",
-      "title": "Scalable single-cell quantification of CRISPR–Cas9 edits",
+      "title": "High-throughput single-cell CRISPR-Cas9 edit quantification method developed",
       "category": "Biotechnology",
-      "value": "Scalable single-cell quantification of CRISPR–Cas9 edits",
+      "value": "High-throughput single-cell CRISPR-Cas9 edit quantification method developed",
       "source": "Nature Biotechnology",
       "url": "https://www.nature.com/articles/s41587-026-03421-9",
       "date": "2026-12-09",
@@ -341,42 +341,16 @@
       }
     },
     {
-      "id": "ev-ms-d7a87738cf3b",
-      "title": "Engrafting human cortical organoids",
+      "id": "ev-ms-f36023c10871",
+      "title": "Selective biocontrol targets flying pests while sparing bees",
       "category": "Biotechnology",
-      "value": "Engrafting human cortical organoids",
+      "value": "Selective biocontrol targets flying pests while sparing bees",
       "source": "Nature Biotechnology",
-      "url": "https://www.nature.com/articles/s41587-026-03355-2",
-      "date": "2026-10-12",
+      "url": "https://www.nature.com/articles/s41587-026-03414-8",
+      "date": "2026-12-09",
       "geolocation": {
         "lat": 32.0603,
         "lon": 118.7969
-      }
-    },
-    {
-      "id": "ev-ms-1d88f31518db",
-      "title": "Alkermes reports pioneering ADHD data for orexin agonist",
-      "category": "Biotechnology",
-      "value": "Alkermes reports pioneering ADHD data for orexin agonist",
-      "source": "Alkermes",
-      "url": "https://www.fiercebiotech.com/biotech/pioneering-adhd-data-alkermes-eyes-orexin-agonist-potential-company-changer",
-      "date": "2026-09-22",
-      "geolocation": {
-        "lat": 42.3765,
-        "lon": -71.2356
-      }
-    },
-    {
-      "id": "ev-bio-006",
-      "title": "Brain organoid complexity (neurons)",
-      "category": "Biotechnology",
-      "value": "100000000 neurons",
-      "source": "ETH Zürich",
-      "url": "https://biol.ethz.ch",
-      "date": "2026-05-20",
-      "geolocation": {
-        "lat": 47.3769,
-        "lon": 8.5417
       }
     },
     {
@@ -523,16 +497,42 @@
       }
     },
     {
-      "id": "ev-ms-f36023c10871",
-      "title": "Selective biocontrol targets flying pests while sparing bees",
+      "id": "ev-ms-d7a87738cf3b",
+      "title": "Engrafting human cortical organoids",
       "category": "Biotechnology",
-      "value": "Selective biocontrol targets flying pests while sparing bees",
+      "value": "Engrafting human cortical organoids",
       "source": "Nature Biotechnology",
-      "url": "https://www.nature.com/articles/s41587-026-03414-8",
-      "date": "2026-12-09",
+      "url": "https://www.nature.com/articles/s41587-026-03355-2",
+      "date": "2026-10-12",
       "geolocation": {
         "lat": 32.0603,
         "lon": 118.7969
+      }
+    },
+    {
+      "id": "ev-ms-1d88f31518db",
+      "title": "Alkermes reports pioneering ADHD data for orexin agonist",
+      "category": "Biotechnology",
+      "value": "Alkermes reports pioneering ADHD data for orexin agonist",
+      "source": "Alkermes",
+      "url": "https://www.fiercebiotech.com/biotech/pioneering-adhd-data-alkermes-eyes-orexin-agonist-potential-company-changer",
+      "date": "2026-09-22",
+      "geolocation": {
+        "lat": 42.3765,
+        "lon": -71.2356
+      }
+    },
+    {
+      "id": "ev-bio-006",
+      "title": "Brain organoid complexity (neurons)",
+      "category": "Biotechnology",
+      "value": "100000000 neurons",
+      "source": "ETH Zürich",
+      "url": "https://biol.ethz.ch",
+      "date": "2026-05-20",
+      "geolocation": {
+        "lat": 47.3769,
+        "lon": 8.5417
       }
     },
     {
@@ -731,6 +731,19 @@
       }
     },
     {
+      "id": "ev-ms-6cb170939780",
+      "title": "Limite 1B - Violetto achieves 94.01% on mathematical reasoning benchmark",
+      "category": "Computing & AGI",
+      "value": "94.01 %",
+      "source": "Limite Research",
+      "url": "https://arxiv.org/abs/2611.21646",
+      "date": "2026-11-19",
+      "geolocation": {
+        "lat": 42.3601,
+        "lon": -71.0942
+      }
+    },
+    {
       "id": "ev-ms-0733cf9e88aa",
       "title": "Google releases Gemini Omni 1.2 Flash with faster, cheaper multimodal processing",
       "category": "Computing & AGI",
@@ -793,19 +806,6 @@
       "geolocation": {
         "lat": 37.7749,
         "lon": -122.4194
-      }
-    },
-    {
-      "id": "ev-ms-6cb170939780",
-      "title": "Limite 1B - Violetto achieves 94.01% on mathematical reasoning benchmark",
-      "category": "Computing & AGI",
-      "value": "94.01 %",
-      "source": "Limite Research",
-      "url": "https://arxiv.org/abs/2611.21646",
-      "date": "2026-11-19",
-      "geolocation": {
-        "lat": 42.3601,
-        "lon": -71.0942
       }
     },
     {
@@ -952,84 +952,6 @@
       }
     },
     {
-      "id": "ev-ms-2825637e4e31",
-      "title": "OpenAI and Anthropic Discover Cryptography Weaknesses During AI Model Testing",
-      "category": "Cybersecurity",
-      "value": "OpenAI and Anthropic Discover Cryptography Weaknesses During AI Model Testing",
-      "source": "OpenAI and Anthropic",
-      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "date": "2026-12-05",
-      "geolocation": {
-        "lat": 37.7749,
-        "lon": -122.4194
-      }
-    },
-    {
-      "id": "ev-cyber-002",
-      "title": "Post-quantum TLS deployment (Top 100)",
-      "category": "Cybersecurity",
-      "value": "34 %",
-      "source": "Google Transparency",
-      "url": "https://transparencyreport.google.com",
-      "date": "2026-08-15",
-      "geolocation": {
-        "lat": 37.4219,
-        "lon": -122.084
-      }
-    },
-    {
-      "id": "ev-cyber-003",
-      "title": "NIST PQC standard (CRYSTALS-Kyber)",
-      "category": "Cybersecurity",
-      "value": "256 bit security",
-      "source": "NIST",
-      "url": "https://csrc.nist.gov",
-      "date": "2026-06-01",
-      "geolocation": {
-        "lat": 38.8951,
-        "lon": -77.0364
-      }
-    },
-    {
-      "id": "ev-ms-1d287a465cf5",
-      "title": "Google reveals threat actors using autonomous AI agents for exploit development",
-      "category": "Cybersecurity",
-      "value": "Google reveals threat actors using autonomous AI agents for exploit development",
-      "source": "Google",
-      "url": "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html",
-      "date": "2026-11-16",
-      "geolocation": {
-        "lat": 37.4219,
-        "lon": -122.084
-      }
-    },
-    {
-      "id": "ev-ms-0bec3a1692d4",
-      "title": "Claude Code 'Don't Ask Again' Feature Exposes Secrets in 1,122 Public GitHub Repos",
-      "category": "Cybersecurity",
-      "value": "1122 public repositories",
-      "source": "Apiiro",
-      "url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
-      "date": "2026-11-07",
-      "geolocation": {
-        "lat": 32.0853,
-        "lon": 34.7818
-      }
-    },
-    {
-      "id": "ev-ms-5dbfeb047054",
-      "title": "Cloudflare mitigates 18.2M network-layer DDoS attacks in Q3 2026",
-      "category": "Cybersecurity",
-      "value": "18.2 million attacks",
-      "source": "Cloudflare",
-      "url": "https://thehackernews.com/2026/10/cloudflare-reports-182-million-network.html",
-      "date": "2026-10-01",
-      "geolocation": {
-        "lat": 37.7749,
-        "lon": -122.4194
-      }
-    },
-    {
       "id": "ev-ms-eaeb53610aa6",
       "title": "OpenAI Launches GPT-6 Cyber AI Model Discovering 81 Firefox and 948 Linux Vulnerabilities",
       "category": "Cybersecurity",
@@ -1108,6 +1030,97 @@
       }
     },
     {
+      "id": "ev-ms-def78e471356",
+      "title": "SharePoint Zero-Day Exploited Two Months Pre-Patch by Plume Castle",
+      "category": "Cybersecurity",
+      "value": "2 months",
+      "source": "Google Threat Intelligence Group and Mandiant",
+      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "date": "2026-12-11",
+      "geolocation": {
+        "lat": 37.4219,
+        "lon": -122.084
+      }
+    },
+    {
+      "id": "ev-ms-2825637e4e31",
+      "title": "OpenAI and Anthropic Discover Cryptography Weaknesses During AI Model Testing",
+      "category": "Cybersecurity",
+      "value": "OpenAI and Anthropic Discover Cryptography Weaknesses During AI Model Testing",
+      "source": "OpenAI and Anthropic",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "date": "2026-12-05",
+      "geolocation": {
+        "lat": 37.7749,
+        "lon": -122.4194
+      }
+    },
+    {
+      "id": "ev-cyber-002",
+      "title": "Post-quantum TLS deployment (Top 100)",
+      "category": "Cybersecurity",
+      "value": "34 %",
+      "source": "Google Transparency",
+      "url": "https://transparencyreport.google.com",
+      "date": "2026-08-15",
+      "geolocation": {
+        "lat": 37.4219,
+        "lon": -122.084
+      }
+    },
+    {
+      "id": "ev-cyber-003",
+      "title": "NIST PQC standard (CRYSTALS-Kyber)",
+      "category": "Cybersecurity",
+      "value": "256 bit security",
+      "source": "NIST",
+      "url": "https://csrc.nist.gov",
+      "date": "2026-06-01",
+      "geolocation": {
+        "lat": 38.8951,
+        "lon": -77.0364
+      }
+    },
+    {
+      "id": "ev-ms-1d287a465cf5",
+      "title": "Google reveals threat actors using autonomous AI agents for exploit development",
+      "category": "Cybersecurity",
+      "value": "Google reveals threat actors using autonomous AI agents for exploit development",
+      "source": "Google",
+      "url": "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html",
+      "date": "2026-11-16",
+      "geolocation": {
+        "lat": 37.4219,
+        "lon": -122.084
+      }
+    },
+    {
+      "id": "ev-ms-0bec3a1692d4",
+      "title": "Claude Code 'Don't Ask Again' Feature Exposes Secrets in 1,122 Public GitHub Repos",
+      "category": "Cybersecurity",
+      "value": "1122 public repositories",
+      "source": "Apiiro",
+      "url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
+      "date": "2026-11-07",
+      "geolocation": {
+        "lat": 32.0853,
+        "lon": 34.7818
+      }
+    },
+    {
+      "id": "ev-ms-5dbfeb047054",
+      "title": "Cloudflare mitigates 18.2M network-layer DDoS attacks in Q3 2026",
+      "category": "Cybersecurity",
+      "value": "18.2 million attacks",
+      "source": "Cloudflare",
+      "url": "https://thehackernews.com/2026/10/cloudflare-reports-182-million-network.html",
+      "date": "2026-10-01",
+      "geolocation": {
+        "lat": 37.7749,
+        "lon": -122.4194
+      }
+    },
+    {
       "id": "ev-ms-bc5bcc2cfadf",
       "title": "Attacker hijacks 4,837 GitHub accounts for CI secret stealing campaign",
       "category": "Cybersecurity",
@@ -1144,19 +1157,6 @@
       "geolocation": {
         "lat": 37.7749,
         "lon": -122.4194
-      }
-    },
-    {
-      "id": "ev-ms-def78e471356",
-      "title": "SharePoint Zero-Day Exploited Two Months Pre-Patch by Plume Castle",
-      "category": "Cybersecurity",
-      "value": "2 months",
-      "source": "Google Threat Intelligence Group and Mandiant",
-      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-      "date": "2026-12-11",
-      "geolocation": {
-        "lat": 37.4219,
-        "lon": -122.084
       }
     },
     {
