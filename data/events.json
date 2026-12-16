@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-16T02:24:42.631635Z",
+  "last_update": "2026-12-16T17:04:44.230217Z",
   "version": "2.0.0",
   "events": [
     {
@@ -186,9 +186,9 @@
     },
     {
       "id": "ev-ms-13f2f301aee8",
-      "title": "High-throughput single-cell CRISPR-Cas9 edit quantification method developed",
+      "title": "High-throughput single-cell CRISPR–Cas9 edit quantification method",
       "category": "Biotechnology",
-      "value": "High-throughput single-cell CRISPR-Cas9 edit quantification method developed",
+      "value": "High-throughput single-cell CRISPR–Cas9 edit quantification method",
       "source": "Nature Biotechnology",
       "url": "https://www.nature.com/articles/s41587-026-03421-9",
       "date": "2026-12-09",
@@ -342,9 +342,9 @@
     },
     {
       "id": "ev-ms-f36023c10871",
-      "title": "Selective biocontrol targets flying pests while sparing bees",
+      "title": "Selective biopesticide eliminates flying pests while sparing bees",
       "category": "Biotechnology",
-      "value": "Selective biocontrol targets flying pests while sparing bees",
+      "value": "Selective biopesticide eliminates flying pests while sparing bees",
       "source": "Nature Biotechnology",
       "url": "https://www.nature.com/articles/s41587-026-03414-8",
       "date": "2026-12-09",

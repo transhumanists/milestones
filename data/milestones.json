@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-16T02:24:42.631635Z",
+  "last_update": "2026-12-16T17:04:44.230217Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -66,8 +66,8 @@
         },
         {
           "id": "ms-13f2f301aee8",
-          "title": "High-throughput single-cell CRISPR-Cas9 edit quantification method developed",
-          "summary": "Researchers demonstrate a scalable method to quantify CRISPR-Cas9 edits at single-cell resolution, enabling high-throughput analysis of gene editing outcomes.",
+          "title": "High-throughput single-cell CRISPR–Cas9 edit quantification method",
+          "summary": "New method enables high-throughput quantification of CRISPR–Cas9 edits at single-cell resolution.",
           "category": "Biotechnology",
           "subcategory": "gene_editing",
           "value": null,
@@ -104,8 +104,8 @@
         },
         {
           "id": "ms-f36023c10871",
-          "title": "Selective biocontrol targets flying pests while sparing bees",
-          "summary": "Researchers develop a synthetic biology approach that selectively eliminates flying insect pests without harming bees, published in Nature Biotechnology.",
+          "title": "Selective biopesticide eliminates flying pests while sparing bees",
+          "summary": "Researchers develop a novel pest control method that targets flying insects but is safe for bees, representing a major advance in sustainable agriculture.",
           "category": "Biotechnology",
           "subcategory": "synthetic_biology",
           "value": null,
@@ -2522,7 +2522,7 @@
           "url": "http://arxiv.org/abs/2607.00272v2",
           "is_record": true,
           "is_breakthrough": true,
-          "is_new": true,
+          "is_new": false,
           "geolocation": {
             "lat": 0.0,
             "lon": 0.0
@@ -3820,35 +3820,6 @@
           },
           "category": "Military & Defense",
           "is_new": false
-        }
-      ]
-    },
-    "Causal Inference": {
-      "name": "Causal Inference",
-      "icon": "📌",
-      "color": "#aaaaaa",
-      "subcategories": [
-        "causal_abstraction_validation"
-      ],
-      "milestones": [
-        {
-          "id": "ms-b02c357e5629",
-          "title": "CAE Metric Validates Causal Abstractions Across 10 Complex Systems",
-          "summary": "New Causal Abstraction Error (CAE) metric reliably validates high-level causal explanations across 10 complex systems with as few as 30 interventions.",
-          "category": "Causal Inference",
-          "subcategory": "causal_abstraction_validation",
-          "value": 30,
-          "unit": "interventions",
-          "source": "Academic Researchers",
-          "date": "2026-06-30",
-          "url": "http://arxiv.org/abs/2607.00267v2",
-          "is_record": true,
-          "is_breakthrough": true,
-          "is_new": true,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
         }
       ]
     }
