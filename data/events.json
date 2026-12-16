@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-15T01:38:12.860792Z",
+  "last_update": "2026-12-16T02:24:42.631635Z",
   "version": "2.0.0",
   "events": [
     {
@@ -108,9 +108,9 @@
     },
     {
       "id": "ev-ms-b8db4f68f43c",
-      "title": "First plasmid DNA immunotherapy receives FDA approval",
+      "title": "FDA approves first plasmid DNA immunotherapy",
       "category": "Biotechnology",
-      "value": "First plasmid DNA immunotherapy receives FDA approval",
+      "value": "FDA approves first plasmid DNA immunotherapy",
       "source": "FDA",
       "url": "https://www.nature.com/articles/s41587-026-03412-w",
       "date": "2026-12-09",
@@ -719,9 +719,9 @@
     },
     {
       "id": "ev-ms-cede87aeb630",
-      "title": "Seed2.0: New Frontier Model Series with World-Leading Reasoning and Visual Understanding",
+      "title": "Seed2.0 model series achieves world-leading reasoning and multimodal capabilities",
       "category": "Computing & AGI",
-      "value": "Seed2.0: New Frontier Model Series with World-Leading Reasoning and Visual Understanding",
+      "value": "Seed2.0 model series achieves world-leading reasoning and multimodal capabilities",
       "source": "ByteDance",
       "url": "http://arxiv.org/abs/2607.00248v1",
       "date": "2026-06-30",

@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-15T01:38:12.860792Z",
+  "last_update": "2026-12-16T02:24:42.631635Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -47,8 +47,8 @@
         },
         {
           "id": "ms-b8db4f68f43c",
-          "title": "First plasmid DNA immunotherapy receives FDA approval",
-          "summary": "FDA approves first plasmid DNA immunotherapy, marking a regulatory milestone for DNA-based therapeutic modalities.",
+          "title": "FDA approves first plasmid DNA immunotherapy",
+          "summary": "FDA approves first plasmid DNA immunotherapy, marking a milestone in gene-based cancer treatment.",
           "category": "Biotechnology",
           "subcategory": "immunotherapy",
           "value": null,
@@ -2473,16 +2473,16 @@
         },
         {
           "id": "ms-d6824a356960",
-          "title": "EgoSafetyBench: 1,200-scenario egocentric video benchmark for embodied VLM safety evaluation",
-          "summary": "New benchmark with half-second granularity and contrastive ladders reveals VLMs often miss specific hazardous moments and are vulnerable to misleading in-scene text.",
+          "title": "EgoSafetyBench: Egocentric Video Benchmark for Embodied VLM Safety Guards",
+          "summary": "New benchmark with 1,200 egocentric video scenarios evaluates vision-language models as runtime safety guards, revealing gaps in hazard detection and vulnerability to misleading text.",
           "category": "Computing & AGI",
           "subcategory": "benchmarks",
           "value": 1200,
           "unit": "scenarios",
-          "source": "Research consortium",
+          "source": "EgoSafetyBench Research Team",
           "date": "2026-06-30",
           "url": "http://arxiv.org/abs/2607.00218v2",
-          "is_record": true,
+          "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
           "geolocation": {
@@ -2511,13 +2511,13 @@
         },
         {
           "id": "ms-110c8b5371e0",
-          "title": "ASPIRE achieves up to 77% improvement on robotic manipulation tasks via autonomous skill programming",
-          "summary": "ASPIRE introduces a continual learning system that autonomously writes and refines robot control programs, surpassing prior methods by up to 77% on manipulation tasks under perturbation.",
+          "title": "ASPIRE autonomous robot programming system achieves up to 77% improvement on manipulation tasks",
+          "summary": "ASPIRE introduces a continual learning system that autonomously writes and refines robot control programs, surpassing prior methods by up to 77% on manipulation tasks under perturbation, 72% on bimanu",
           "category": "Computing & AGI",
           "subcategory": "agentic_ai",
           "value": 77,
-          "unit": "% improvement over prior methods",
-          "source": "ASPIRE Research Team",
+          "unit": "percent",
+          "source": "ASPIRE research team",
           "date": "2026-06-30",
           "url": "http://arxiv.org/abs/2607.00272v2",
           "is_record": true,
@@ -2682,8 +2682,8 @@
         },
         {
           "id": "ms-cede87aeb630",
-          "title": "Seed2.0: New Frontier Model Series with World-Leading Reasoning and Visual Understanding",
-          "summary": "ByteDance releases Seed2.0 model series claiming world-leading reasoning, visual understanding, and search capabilities for complex real-world tasks.",
+          "title": "Seed2.0 model series achieves world-leading reasoning and multimodal capabilities",
+          "summary": "Seed2.0 demonstrates significant advances in long-tail knowledge, complex instruction following, reasoning, visual understanding, and search, serving hundreds of millions of users.",
           "category": "Computing & AGI",
           "subcategory": "frontier_models",
           "value": null,
@@ -3820,6 +3820,35 @@
           },
           "category": "Military & Defense",
           "is_new": false
+        }
+      ]
+    },
+    "Causal Inference": {
+      "name": "Causal Inference",
+      "icon": "📌",
+      "color": "#aaaaaa",
+      "subcategories": [
+        "causal_abstraction_validation"
+      ],
+      "milestones": [
+        {
+          "id": "ms-b02c357e5629",
+          "title": "CAE Metric Validates Causal Abstractions Across 10 Complex Systems",
+          "summary": "New Causal Abstraction Error (CAE) metric reliably validates high-level causal explanations across 10 complex systems with as few as 30 interventions.",
+          "category": "Causal Inference",
+          "subcategory": "causal_abstraction_validation",
+          "value": 30,
+          "unit": "interventions",
+          "source": "Academic Researchers",
+          "date": "2026-06-30",
+          "url": "http://arxiv.org/abs/2607.00267v2",
+          "is_record": true,
+          "is_breakthrough": true,
+          "is_new": true,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
         }
       ]
     }

@@ -2,7 +2,7 @@
 
 > **Live dashboard:** [transhumanists.github.io](https://transhumanists.github.io) · **API engine:** [transhumanists/apis](https://github.com/transhumanists/apis)
 
-*Auto-generated: 2026-12-15T01:38:12.866677Z · 200 active milestones across 7 categories*
+*Auto-generated: 2026-12-16T02:24:42.637119Z · 201 active milestones across 8 categories*
 
 ---
 
@@ -13,7 +13,7 @@
 | # | Subcategory | Milestone | Value | Source | Date |
 |:---|:------------|:-----------|:------|:-------|:-----|
 | 1 | `gene_therapy` | First plasmid DNA immunotherapy receives FDA appro  | **1** first approval | FDA | 2026-12-09 |
-| 2 | `immunotherapy` | First plasmid DNA immunotherapy receives FDA appro  | — | FDA | 2026-12-09 |
+| 2 | `immunotherapy` | FDA approves first plasmid DNA immunotherapy  | — | FDA | 2026-12-09 |
 | 3 | `gene_editing` | High-throughput single-cell CRISPR-Cas9 edit quant  | — | Nature Biotechnology | 2026-12-09 |
 | 4 | `medical_implants` | Plant-root-inspired bioadhesive for vascular repai  | — | Nature Biotechnology | 2026-12-09 |
 | 5 | `synthetic_biology` | Selective biocontrol targets flying pests while sp  | — | Nature Biotechnology | 2026-12-09 |
@@ -149,9 +149,9 @@
 | 65 | `gpu_efficiency` | Training TFLOPS/W  | **2.1** TFLOPS/W | NVIDIA GB300 | 2026-07-28 |
 | 66 | `agentic_ai` | Autonomous task completion rate  | **87.3** % | AutoGPT v4 | 2026-07-20 |
 | 67 | `benchmarks` | Evaluation-as-Search: Adaptive benchmark for meeti  | **3000** QA pairs | Authors of the paper | 2026-06-30 |
-| 68 | `benchmarks` | EgoSafetyBench: 1,200-scenario egocentric video be  | **1200** scenarios | Research consortium | 2026-06-30 |
+| 68 | `benchmarks` | EgoSafetyBench: Egocentric Video Benchmark for Emb  | **1200** scenarios | EgoSafetyBench Resea | 2026-06-30 |
 | 69 | `benchmarks` | ALEE benchmark evaluates text embeddings across 27  | **275** languages | Andrian0s | 2026-06-30 |
-| 70 | `agentic_ai` | ASPIRE achieves up to 77% improvement on robotic m 🆕 | **77** % improvement over prior methods | ASPIRE Research Team | 2026-06-30 |
+| 70 | `agentic_ai` | ASPIRE autonomous robot programming system achieve 🆕 | **77** percent | ASPIRE research team | 2026-06-30 |
 | 71 | `inference_cost` | Neurosymbolic layer cuts LLM token usage 50% and b  | **50** percent token reduction | Research paper (auth | 2026-06-30 |
 | 72 | `benchmarks` | CNN beats prior best on RADAI radiological detecti  | **1** false alarms per hour | Academic research te | 2026-06-30 |
 | 73 | `agentic_ai` | Persistent memory architecture enables 86.7% coord  | **0.867** coordination_score | Research Team | 2026-06-30 |
@@ -160,7 +160,7 @@
 | 76 | `multimodal` | Adaptive Perturbation Selection Boosts Audio-Langu  | **81.4** % accuracy | Research Institution | 2026-06-30 |
 | 77 | `agentic_ai` | Mnemosyne introduces Agentic Transaction Processin  | **5.9** % throughput overhead | Academic researchers | 2026-06-30 |
 | 78 | `benchmarks` | SEFORA Corpus and UniMatch Framework for LLM Writi  | **0.4** F1 score | Academic researchers | 2026-06-30 |
-| 79 | `frontier_models` | Seed2.0: New Frontier Model Series with World-Lead  | — | ByteDance | 2026-06-30 |
+| 79 | `frontier_models` | Seed2.0 model series achieves world-leading reason  | — | ByteDance | 2026-06-30 |
 | 80 | `benchmarks` | New diagnostic framework reveals frontier LLMs str  | — | Unknown | 2026-06-30 |
 | 81 | `benchmarks` | Theoretical sample complexity bounds for Gumbel-Ma  | — | arXiv preprint | 2026-06-30 |
 | 82 | `test_time_adaptation` | Multi-hypothesis TTA framework mitigates underspec  | — | Unknown | 2026-06-30 |
@@ -255,5 +255,13 @@
 | 4 | `naval` | Carrier air wing sorties/day (USS Gerald R. Ford)  | **270** sorties | US Navy | 2026-05-01 |
 | 5 | `air_defense` | Iron Dome intercept success (2026 Q1)  | **96.8** % | Rafael / IDF | 2026-04-01 |
 
+## 8. Causal Inference 📌
+
+*Color: #aaaaaa · Subcategories: 1*
+
+| # | Subcategory | Milestone | Value | Source | Date |
+|:---|:------------|:-----------|:------|:-------|:-----|
+| 1 | `causal_abstraction_validation` | CAE Metric Validates Causal Abstractions Across 10 🆕 | **30** interventions | Academic Researchers | 2026-06-30 |
+
 ---
-*Last auto-generated: 2026-12-15T01:38:12.866677Z · Pipeline: `transhumanists/apis`*
+*Last auto-generated: 2026-12-16T02:24:42.637119Z · Pipeline: `transhumanists/apis`*
