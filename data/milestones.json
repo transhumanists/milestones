@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-16T17:04:44.230217Z",
+  "last_update": "2026-12-17T13:01:09.210458Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -48,7 +48,7 @@
         {
           "id": "ms-b8db4f68f43c",
           "title": "FDA approves first plasmid DNA immunotherapy",
-          "summary": "FDA approves first plasmid DNA immunotherapy, marking a milestone in gene-based cancer treatment.",
+          "summary": "FDA approves first plasmid DNA immunotherapy, marking a breakthrough in gene-based cancer treatment.",
           "category": "Biotechnology",
           "subcategory": "immunotherapy",
           "value": null,
@@ -66,8 +66,8 @@
         },
         {
           "id": "ms-13f2f301aee8",
-          "title": "High-throughput single-cell CRISPR–Cas9 edit quantification method",
-          "summary": "New method enables high-throughput quantification of CRISPR–Cas9 edits at single-cell resolution.",
+          "title": "Scalable single-cell CRISPR–Cas9 edit quantification method",
+          "summary": "A new method enables large-scale quantification of CRISPR–Cas9 edits at single-cell resolution, advancing precise gene-editing analysis.",
           "category": "Biotechnology",
           "subcategory": "gene_editing",
           "value": null,
@@ -85,8 +85,8 @@
         },
         {
           "id": "ms-b1fcc2a576a3",
-          "title": "Plant-root-inspired bioadhesive for vascular repair",
-          "summary": "Researchers develop plant-root-inspired bioadhesives that effectively seal blood vessels, offering a novel approach for vascular surgery.",
+          "title": "Plant-root-inspired bioadhesives enable vascular repair",
+          "summary": "Researchers develop bioadhesives mimicking plant root chemistry to seal and repair blood vessels, offering a novel approach for vascular surgery.",
           "category": "Biotechnology",
           "subcategory": "medical_implants",
           "value": null,

@@ -2,7 +2,7 @@
 
 > **Live dashboard:** [transhumanists.github.io](https://transhumanists.github.io) · **API engine:** [transhumanists/apis](https://github.com/transhumanists/apis)
 
-*Auto-generated: 2026-12-16T17:04:44.236335Z · 200 active milestones across 7 categories*
+*Auto-generated: 2026-12-17T13:01:09.216367Z · 200 active milestones across 7 categories*
 
 ---
 
@@ -14,8 +14,8 @@
 |:---|:------------|:-----------|:------|:-------|:-----|
 | 1 | `gene_therapy` | First plasmid DNA immunotherapy receives FDA appro  | **1** first approval | FDA | 2026-12-09 |
 | 2 | `immunotherapy` | FDA approves first plasmid DNA immunotherapy  | — | FDA | 2026-12-09 |
-| 3 | `gene_editing` | High-throughput single-cell CRISPR–Cas9 edit quant  | — | Nature Biotechnology | 2026-12-09 |
-| 4 | `medical_implants` | Plant-root-inspired bioadhesive for vascular repai  | — | Nature Biotechnology | 2026-12-09 |
+| 3 | `gene_editing` | Scalable single-cell CRISPR–Cas9 edit quantificati  | — | Nature Biotechnology | 2026-12-09 |
+| 4 | `medical_implants` | Plant-root-inspired bioadhesives enable vascular r  | — | Nature Biotechnology | 2026-12-09 |
 | 5 | `synthetic_biology` | Selective biopesticide eliminates flying pests whi  | — | Nature Biotechnology | 2026-12-09 |
 | 6 | `gene_editing` | Mismatch-programmed ADARs enable precision adenine  | — | Nature Biotechnology | 2026-12-08 |
 | 7 | `immunotherapy` | Ivonescimab beats Keytruda combo in first-line NSC  | **30** % reduction in progression or death risk | Summit Therapeutics | 2026-12-02 |
@@ -256,4 +256,4 @@
 | 5 | `air_defense` | Iron Dome intercept success (2026 Q1)  | **96.8** % | Rafael / IDF | 2026-04-01 |
 
 ---
-*Last auto-generated: 2026-12-16T17:04:44.236335Z · Pipeline: `transhumanists/apis`*
+*Last auto-generated: 2026-12-17T13:01:09.216367Z · Pipeline: `transhumanists/apis`*

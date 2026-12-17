@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-16T17:04:44.230217Z",
+  "last_update": "2026-12-17T13:01:09.210458Z",
   "version": "2.0.0",
   "events": [
     {
@@ -186,9 +186,9 @@
     },
     {
       "id": "ev-ms-13f2f301aee8",
-      "title": "High-throughput single-cell CRISPR–Cas9 edit quantification method",
+      "title": "Scalable single-cell CRISPR–Cas9 edit quantification method",
       "category": "Biotechnology",
-      "value": "High-throughput single-cell CRISPR–Cas9 edit quantification method",
+      "value": "Scalable single-cell CRISPR–Cas9 edit quantification method",
       "source": "Nature Biotechnology",
       "url": "https://www.nature.com/articles/s41587-026-03421-9",
       "date": "2026-12-09",
@@ -316,9 +316,9 @@
     },
     {
       "id": "ev-ms-b1fcc2a576a3",
-      "title": "Plant-root-inspired bioadhesive for vascular repair",
+      "title": "Plant-root-inspired bioadhesives enable vascular repair",
       "category": "Biotechnology",
-      "value": "Plant-root-inspired bioadhesive for vascular repair",
+      "value": "Plant-root-inspired bioadhesives enable vascular repair",
       "source": "Nature Biotechnology",
       "url": "https://www.nature.com/articles/s41587-026-03419-3",
       "date": "2026-12-09",
