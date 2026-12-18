@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-17T13:01:09.210458Z",
+  "last_update": "2026-12-18T12:44:54.376183Z",
   "version": "2.0.0",
   "events": [
     {
@@ -108,9 +108,9 @@
     },
     {
       "id": "ev-ms-b8db4f68f43c",
-      "title": "FDA approves first plasmid DNA immunotherapy",
+      "title": "First plasmid DNA immunotherapy receives FDA approval",
       "category": "Biotechnology",
-      "value": "FDA approves first plasmid DNA immunotherapy",
+      "value": "First plasmid DNA immunotherapy receives FDA approval",
       "source": "FDA",
       "url": "https://www.nature.com/articles/s41587-026-03412-w",
       "date": "2026-12-09",
@@ -186,9 +186,9 @@
     },
     {
       "id": "ev-ms-13f2f301aee8",
-      "title": "Scalable single-cell CRISPR–Cas9 edit quantification method",
+      "title": "Quantifying single-cell CRISPR–Cas9 edits at scale",
       "category": "Biotechnology",
-      "value": "Scalable single-cell CRISPR–Cas9 edit quantification method",
+      "value": "Quantifying single-cell CRISPR–Cas9 edits at scale",
       "source": "Nature Biotechnology",
       "url": "https://www.nature.com/articles/s41587-026-03421-9",
       "date": "2026-12-09",
@@ -719,9 +719,9 @@
     },
     {
       "id": "ev-ms-cede87aeb630",
-      "title": "Seed2.0 model series achieves world-leading reasoning and multimodal capabilities",
+      "title": "Seed2.0 model series achieves world-leading reasoning and complex instruction following",
       "category": "Computing & AGI",
-      "value": "Seed2.0 model series achieves world-leading reasoning and multimodal capabilities",
+      "value": "Seed2.0 model series achieves world-leading reasoning and complex instruction following",
       "source": "ByteDance",
       "url": "http://arxiv.org/abs/2607.00248v1",
       "date": "2026-06-30",
@@ -754,19 +754,6 @@
       "geolocation": {
         "lat": 37.4219,
         "lon": -122.084
-      }
-    },
-    {
-      "id": "ev-ms-fc6083e0cc69",
-      "title": "ORACLE-2 Omni achieves 0.73 macro F1 for real-time ZTF transient classification",
-      "category": "Computing & AGI",
-      "value": "0.73 macro F1 score",
-      "source": "ZTF collaboration / Caltech",
-      "url": "http://arxiv.org/abs/2607.00228v1",
-      "date": "2026-06-30",
-      "geolocation": {
-        "lat": 34.1377,
-        "lon": -118.1253
       }
     },
     {

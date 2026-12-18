@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-17T13:01:09.210458Z",
+  "last_update": "2026-12-18T12:44:54.376183Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -47,8 +47,8 @@
         },
         {
           "id": "ms-b8db4f68f43c",
-          "title": "FDA approves first plasmid DNA immunotherapy",
-          "summary": "FDA approves first plasmid DNA immunotherapy, marking a breakthrough in gene-based cancer treatment.",
+          "title": "First plasmid DNA immunotherapy receives FDA approval",
+          "summary": "FDA approves first plasmid DNA immunotherapy, marking a regulatory milestone for DNA-based therapeutics.",
           "category": "Biotechnology",
           "subcategory": "immunotherapy",
           "value": null,
@@ -66,8 +66,8 @@
         },
         {
           "id": "ms-13f2f301aee8",
-          "title": "Scalable single-cell CRISPR–Cas9 edit quantification method",
-          "summary": "A new method enables large-scale quantification of CRISPR–Cas9 edits at single-cell resolution, advancing precise gene-editing analysis.",
+          "title": "Quantifying single-cell CRISPR–Cas9 edits at scale",
+          "summary": "New method enables high-throughput quantification of CRISPR–Cas9 edits at single-cell resolution, advancing large-scale genetic screening.",
           "category": "Biotechnology",
           "subcategory": "gene_editing",
           "value": null,
@@ -2453,25 +2453,6 @@
           "is_new": false
         },
         {
-          "id": "ms-09edac1db332",
-          "title": "Evaluation-as-Search: Adaptive benchmark for meeting assistant grounding failures",
-          "summary": "New Evaluation-as-Search methodology constructs MeetingProbe benchmark with 3,000+ QA pairs, finding 2.5x more grounding failures than random probing.",
-          "category": "Computing & AGI",
-          "subcategory": "benchmarks",
-          "value": 3000,
-          "unit": "QA pairs",
-          "source": "Authors of the paper (affiliation not specified)",
-          "date": "2026-06-30",
-          "url": "http://arxiv.org/abs/2608.20392v1",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-d6824a356960",
           "title": "EgoSafetyBench: Egocentric Video Benchmark for Embodied VLM Safety Guards",
           "summary": "New benchmark with 1,200 egocentric video scenarios evaluates vision-language models as runtime safety guards, revealing gaps in hazard detection and vulnerability to misleading text.",
@@ -2511,18 +2492,18 @@
         },
         {
           "id": "ms-110c8b5371e0",
-          "title": "ASPIRE autonomous robot programming system achieves up to 77% improvement on manipulation tasks",
-          "summary": "ASPIRE introduces a continual learning system that autonomously writes and refines robot control programs, surpassing prior methods by up to 77% on manipulation tasks under perturbation, 72% on bimanu",
+          "title": "ASPIRE autonomous robot programming system achieves 77% improvement on manipulation tasks",
+          "summary": "ASPIRE introduces a continual learning system that autonomously writes and refines robot control programs, surpassing prior methods by up to 77% on manipulation tasks under perturbation.",
           "category": "Computing & AGI",
           "subcategory": "agentic_ai",
           "value": 77,
-          "unit": "percent",
-          "source": "ASPIRE research team",
+          "unit": "% improvement over prior methods",
+          "source": "Unknown",
           "date": "2026-06-30",
           "url": "http://arxiv.org/abs/2607.00272v2",
           "is_record": true,
           "is_breakthrough": true,
-          "is_new": false,
+          "is_new": true,
           "geolocation": {
             "lat": 0.0,
             "lon": 0.0
@@ -2587,21 +2568,21 @@
         },
         {
           "id": "ms-fc6083e0cc69",
-          "title": "ORACLE-2 Omni achieves 0.73 macro F1 for real-time ZTF transient classification",
-          "summary": "ORACLE-2 Omni combines light curves, metadata, and images to improve real-time classification of Zwicky Transient Facility alerts, achieving a macro F1 of 0.73 — up to 40% better than light-curve-only",
+          "title": "ORACLE-2 Omni achieves 0.73 macro F1 for real-time transient classification using multimodal data",
+          "summary": "ORACLE-2 Omni multimodal model achieves 0.73 macro F1 score on ZTF Bright Transient Survey, improving early classification by up to 11% over light-curve-only models.",
           "category": "Computing & AGI",
           "subcategory": "multimodal",
           "value": 0.73,
-          "unit": "macro F1 score",
-          "source": "ZTF collaboration / Caltech",
+          "unit": "macro F1",
+          "source": "Zwicky Transient Facility (ZTF)",
           "date": "2026-06-30",
           "url": "http://arxiv.org/abs/2607.00228v1",
           "is_record": true,
           "is_breakthrough": true,
           "is_new": false,
           "geolocation": {
-            "lat": 34.1377,
-            "lon": -118.1253
+            "lat": 0.0,
+            "lon": 0.0
           }
         },
         {
@@ -2621,6 +2602,25 @@
           "geolocation": {
             "lat": 0.0,
             "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-cede87aeb630",
+          "title": "Seed2.0 model series achieves world-leading reasoning and complex instruction following",
+          "summary": "ByteDance releases Seed2.0 model series with world-leading reasoning, visual understanding, and complex instruction following capabilities for real-world tasks.",
+          "category": "Computing & AGI",
+          "subcategory": "frontier_models",
+          "value": null,
+          "unit": null,
+          "source": "ByteDance",
+          "date": "2026-06-30",
+          "url": "http://arxiv.org/abs/2607.00248v1",
+          "is_record": true,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 39.9042,
+            "lon": 116.4074
           }
         },
         {
@@ -2662,6 +2662,25 @@
           }
         },
         {
+          "id": "ms-09edac1db332",
+          "title": "Evaluation-as-Search Method Finds 2.5x More Grounding Failures in Meeting Assistants",
+          "summary": "A new adaptive evaluation framework called Evaluation-as-Search discovers grounding failures in LLM meeting assistants at 2.5x the rate of random probing, enabling the MeetingProbe benchmark of 3,000+",
+          "category": "Computing & AGI",
+          "subcategory": "benchmarks",
+          "value": 2.5,
+          "unit": "x improvement",
+          "source": "Academic researchers",
+          "date": "2026-06-30",
+          "url": "http://arxiv.org/abs/2608.20392v1",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
           "id": "ms-3aa3874bd1db",
           "title": "SEFORA Corpus and UniMatch Framework for LLM Writing Feedback Evaluation",
           "summary": "Researchers release SEFORA, a corpus of 564 student drafts with 8,240 instructor annotations, and UniMatch, an evaluation framework showing no LLM configuration exceeds 0.4 F1 in matching instructor f",
@@ -2678,25 +2697,6 @@
           "geolocation": {
             "lat": 0.0,
             "lon": 0.0
-          }
-        },
-        {
-          "id": "ms-cede87aeb630",
-          "title": "Seed2.0 model series achieves world-leading reasoning and multimodal capabilities",
-          "summary": "Seed2.0 demonstrates significant advances in long-tail knowledge, complex instruction following, reasoning, visual understanding, and search, serving hundreds of millions of users.",
-          "category": "Computing & AGI",
-          "subcategory": "frontier_models",
-          "value": null,
-          "unit": null,
-          "source": "ByteDance",
-          "date": "2026-06-30",
-          "url": "http://arxiv.org/abs/2607.00248v1",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 39.9042,
-            "lon": 116.4074
           }
         },
         {
@@ -3820,6 +3820,64 @@
           },
           "category": "Military & Defense",
           "is_new": false
+        }
+      ]
+    },
+    "Theoretical Computer Science": {
+      "name": "Theoretical Computer Science",
+      "icon": "📌",
+      "color": "#aaaaaa",
+      "subcategories": [
+        "robust_optimization"
+      ],
+      "milestones": [
+        {
+          "id": "ms-1326f2ce1c49",
+          "title": "New Algorithm for Distributionally Robust Linear Regression Using Block Lewis Weights",
+          "summary": "Researchers developed an algorithm achieving Õ(min{rank(A),m}^{1/3}ε^{-2/3}) linear-system solves for group distributionally robust least squares, improving on interior-point methods and matching ℓ∞ r",
+          "category": "Theoretical Computer Science",
+          "subcategory": "robust_optimization",
+          "value": null,
+          "unit": null,
+          "source": "ArXiv Preprint",
+          "date": "2026-06-30",
+          "url": "http://arxiv.org/abs/2607.00252v1",
+          "is_record": true,
+          "is_breakthrough": true,
+          "is_new": true,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        }
+      ]
+    },
+    "Legal AI": {
+      "name": "Legal AI",
+      "icon": "📌",
+      "color": "#aaaaaa",
+      "subcategories": [
+        "structured_legal_datasets"
+      ],
+      "milestones": [
+        {
+          "id": "ms-f3dd9ec6b2b4",
+          "title": "ImmigrationReason: 12,375 structured USCIS AAO decisions for legal reasoning research",
+          "summary": "New large-scale structured dataset of U.S. immigration appeals enables legal reasoning research with per-criterion evidence labels, adjudicator criticisms, and citations.",
+          "category": "Legal AI",
+          "subcategory": "structured_legal_datasets",
+          "value": 12375,
+          "unit": "decisions",
+          "source": "Academic research team",
+          "date": "2026-06-30",
+          "url": "http://arxiv.org/abs/2608.20391v1",
+          "is_record": true,
+          "is_breakthrough": true,
+          "is_new": true,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
         }
       ]
     }
