@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-18T12:44:54.376183Z",
+  "last_update": "2026-12-19T11:58:55.498006Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -47,8 +47,8 @@
         },
         {
           "id": "ms-b8db4f68f43c",
-          "title": "First plasmid DNA immunotherapy receives FDA approval",
-          "summary": "FDA approves first plasmid DNA immunotherapy, marking a regulatory milestone for DNA-based therapeutics.",
+          "title": "FDA approves first plasmid DNA immunotherapy",
+          "summary": "The FDA has granted approval for the first plasmid DNA-based immunotherapy, marking a regulatory milestone for DNA vaccine technology.",
           "category": "Biotechnology",
           "subcategory": "immunotherapy",
           "value": null,
@@ -1253,8 +1253,8 @@
         },
         {
           "id": "ms-dda9ec2c140d",
-          "title": "AI models resolve major open problems across multiple mathematical fields",
-          "summary": "AI systems have achieved a qualitative leap by solving significant open questions in analysis, topology, algebraic geometry, and number theory since December.",
+          "title": "AI models resolve major open math problems across multiple fields",
+          "summary": "AI models have solved major open problems in analysis, topology, algebraic geometry, and number theory, marking a breakthrough in mathematical reasoning.",
           "category": "Computing & AGI",
           "subcategory": "math_reasoning",
           "value": null,
@@ -2503,7 +2503,7 @@
           "url": "http://arxiv.org/abs/2607.00272v2",
           "is_record": true,
           "is_breakthrough": true,
-          "is_new": true,
+          "is_new": false,
           "geolocation": {
             "lat": 0.0,
             "lon": 0.0
@@ -3006,6 +3006,25 @@
         "supply_chain"
       ],
       "milestones": [
+        {
+          "id": "ms-d7c553c630fa",
+          "title": "New Rust-based SUOMIRAT backdoor with worming capabilities discovered",
+          "summary": "Elastic Security Labs discovered SUOMIRAT, a new Rust-based backdoor with worming capabilities deployed via ClickFix social engineering attacks on compromised WordPress sites.",
+          "category": "Cybersecurity",
+          "subcategory": "threat_intelligence",
+          "value": null,
+          "unit": null,
+          "source": "Elastic Security Labs",
+          "date": "2026-12-18",
+          "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 37.4219,
+            "lon": -122.084
+          }
+        },
         {
           "id": "ms-a779b6830d87",
           "title": "Ledger Hardware Wallet Signing Flaw Exposes Private Keys in 8 Crypto Apps",
@@ -3823,55 +3842,26 @@
         }
       ]
     },
-    "Theoretical Computer Science": {
-      "name": "Theoretical Computer Science",
+    "Planetary Science": {
+      "name": "Planetary Science",
       "icon": "📌",
       "color": "#aaaaaa",
       "subcategories": [
-        "robust_optimization"
+        "asteroid_physics"
       ],
       "milestones": [
         {
-          "id": "ms-1326f2ce1c49",
-          "title": "New Algorithm for Distributionally Robust Linear Regression Using Block Lewis Weights",
-          "summary": "Researchers developed an algorithm achieving Õ(min{rank(A),m}^{1/3}ε^{-2/3}) linear-system solves for group distributionally robust least squares, improving on interior-point methods and matching ℓ∞ r",
-          "category": "Theoretical Computer Science",
-          "subcategory": "robust_optimization",
+          "id": "ms-32ee27d75324",
+          "title": "Discovery of Superfast Rotator Asteroids Defying Structural Expectations",
+          "summary": "Newly observed asteroids spinning at rates that should cause them to fly apart are challenging models of asteroid internal structure and cohesion.",
+          "category": "Planetary Science",
+          "subcategory": "asteroid_physics",
           "value": null,
           "unit": null,
-          "source": "ArXiv Preprint",
-          "date": "2026-06-30",
-          "url": "http://arxiv.org/abs/2607.00252v1",
-          "is_record": true,
-          "is_breakthrough": true,
-          "is_new": true,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        }
-      ]
-    },
-    "Legal AI": {
-      "name": "Legal AI",
-      "icon": "📌",
-      "color": "#aaaaaa",
-      "subcategories": [
-        "structured_legal_datasets"
-      ],
-      "milestones": [
-        {
-          "id": "ms-f3dd9ec6b2b4",
-          "title": "ImmigrationReason: 12,375 structured USCIS AAO decisions for legal reasoning research",
-          "summary": "New large-scale structured dataset of U.S. immigration appeals enables legal reasoning research with per-criterion evidence labels, adjudicator criticisms, and citations.",
-          "category": "Legal AI",
-          "subcategory": "structured_legal_datasets",
-          "value": 12375,
-          "unit": "decisions",
-          "source": "Academic research team",
-          "date": "2026-06-30",
-          "url": "http://arxiv.org/abs/2608.20391v1",
-          "is_record": true,
+          "source": "Quanta Magazine",
+          "date": "2026-12-16",
+          "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+          "is_record": false,
           "is_breakthrough": true,
           "is_new": true,
           "geolocation": {

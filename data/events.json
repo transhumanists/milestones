@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-18T12:44:54.376183Z",
+  "last_update": "2026-12-19T11:58:55.498006Z",
   "version": "2.0.0",
   "events": [
     {
@@ -108,9 +108,9 @@
     },
     {
       "id": "ev-ms-b8db4f68f43c",
-      "title": "First plasmid DNA immunotherapy receives FDA approval",
+      "title": "FDA approves first plasmid DNA immunotherapy",
       "category": "Biotechnology",
-      "value": "First plasmid DNA immunotherapy receives FDA approval",
+      "value": "FDA approves first plasmid DNA immunotherapy",
       "source": "FDA",
       "url": "https://www.nature.com/articles/s41587-026-03412-w",
       "date": "2026-12-09",
@@ -1105,6 +1105,19 @@
       "geolocation": {
         "lat": 37.7749,
         "lon": -122.4194
+      }
+    },
+    {
+      "id": "ev-ms-d7c553c630fa",
+      "title": "New Rust-based SUOMIRAT backdoor with worming capabilities discovered",
+      "category": "Cybersecurity",
+      "value": "New Rust-based SUOMIRAT backdoor with worming capabilities discovered",
+      "source": "Elastic Security Labs",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "date": "2026-12-18",
+      "geolocation": {
+        "lat": 37.4219,
+        "lon": -122.084
       }
     },
     {
