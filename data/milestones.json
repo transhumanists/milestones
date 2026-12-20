@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-19T11:58:55.498006Z",
+  "last_update": "2026-12-20T11:58:16.360945Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -3839,35 +3839,6 @@
           },
           "category": "Military & Defense",
           "is_new": false
-        }
-      ]
-    },
-    "Planetary Science": {
-      "name": "Planetary Science",
-      "icon": "📌",
-      "color": "#aaaaaa",
-      "subcategories": [
-        "asteroid_physics"
-      ],
-      "milestones": [
-        {
-          "id": "ms-32ee27d75324",
-          "title": "Discovery of Superfast Rotator Asteroids Defying Structural Expectations",
-          "summary": "Newly observed asteroids spinning at rates that should cause them to fly apart are challenging models of asteroid internal structure and cohesion.",
-          "category": "Planetary Science",
-          "subcategory": "asteroid_physics",
-          "value": null,
-          "unit": null,
-          "source": "Quanta Magazine",
-          "date": "2026-12-16",
-          "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": true,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
         }
       ]
     }

@@ -2,7 +2,7 @@
 
 > **Live dashboard:** [transhumanists.github.io](https://transhumanists.github.io) · **API engine:** [transhumanists/apis](https://github.com/transhumanists/apis)
 
-*Auto-generated: 2026-12-19T11:58:55.504538Z · 202 active milestones across 8 categories*
+*Auto-generated: 2026-12-20T11:58:16.367078Z · 201 active milestones across 7 categories*
 
 ---
 
@@ -256,13 +256,5 @@
 | 4 | `naval` | Carrier air wing sorties/day (USS Gerald R. Ford)  | **270** sorties | US Navy | 2026-05-01 |
 | 5 | `air_defense` | Iron Dome intercept success (2026 Q1)  | **96.8** % | Rafael / IDF | 2026-04-01 |
 
-## 8. Planetary Science 📌
-
-*Color: #aaaaaa · Subcategories: 1*
-
-| # | Subcategory | Milestone | Value | Source | Date |
-|:---|:------------|:-----------|:------|:-------|:-----|
-| 1 | `asteroid_physics` | Discovery of Superfast Rotator Asteroids Defying S 🆕 | — | Quanta Magazine | 2026-12-16 |
-
 ---
-*Last auto-generated: 2026-12-19T11:58:55.504538Z · Pipeline: `transhumanists/apis`*
+*Last auto-generated: 2026-12-20T11:58:16.367078Z · Pipeline: `transhumanists/apis`*

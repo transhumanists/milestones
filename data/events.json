@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-19T11:58:55.498006Z",
+  "last_update": "2026-12-20T11:58:16.360945Z",
   "version": "2.0.0",
   "events": [
     {
@@ -939,6 +939,58 @@
       }
     },
     {
+      "id": "ev-ms-d7c553c630fa",
+      "title": "New Rust-based SUOMIRAT backdoor with worming capabilities discovered",
+      "category": "Cybersecurity",
+      "value": "New Rust-based SUOMIRAT backdoor with worming capabilities discovered",
+      "source": "Elastic Security Labs",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "date": "2026-12-18",
+      "geolocation": {
+        "lat": 37.4219,
+        "lon": -122.084
+      }
+    },
+    {
+      "id": "ev-ms-1d287a465cf5",
+      "title": "Google reveals threat actors using autonomous AI agents for exploit development",
+      "category": "Cybersecurity",
+      "value": "Google reveals threat actors using autonomous AI agents for exploit development",
+      "source": "Google",
+      "url": "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html",
+      "date": "2026-11-16",
+      "geolocation": {
+        "lat": 37.4219,
+        "lon": -122.084
+      }
+    },
+    {
+      "id": "ev-ms-0bec3a1692d4",
+      "title": "Claude Code 'Don't Ask Again' Feature Exposes Secrets in 1,122 Public GitHub Repos",
+      "category": "Cybersecurity",
+      "value": "1122 public repositories",
+      "source": "Apiiro",
+      "url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
+      "date": "2026-11-07",
+      "geolocation": {
+        "lat": 32.0853,
+        "lon": 34.7818
+      }
+    },
+    {
+      "id": "ev-ms-5dbfeb047054",
+      "title": "Cloudflare mitigates 18.2M network-layer DDoS attacks in Q3 2026",
+      "category": "Cybersecurity",
+      "value": "18.2 million attacks",
+      "source": "Cloudflare",
+      "url": "https://thehackernews.com/2026/10/cloudflare-reports-182-million-network.html",
+      "date": "2026-10-01",
+      "geolocation": {
+        "lat": 37.7749,
+        "lon": -122.4194
+      }
+    },
+    {
       "id": "ev-ms-eaeb53610aa6",
       "title": "OpenAI Launches GPT-6 Cyber AI Model Discovering 81 Firefox and 948 Linux Vulnerabilities",
       "category": "Cybersecurity",
@@ -1066,58 +1118,6 @@
       "geolocation": {
         "lat": 38.8951,
         "lon": -77.0364
-      }
-    },
-    {
-      "id": "ev-ms-1d287a465cf5",
-      "title": "Google reveals threat actors using autonomous AI agents for exploit development",
-      "category": "Cybersecurity",
-      "value": "Google reveals threat actors using autonomous AI agents for exploit development",
-      "source": "Google",
-      "url": "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html",
-      "date": "2026-11-16",
-      "geolocation": {
-        "lat": 37.4219,
-        "lon": -122.084
-      }
-    },
-    {
-      "id": "ev-ms-0bec3a1692d4",
-      "title": "Claude Code 'Don't Ask Again' Feature Exposes Secrets in 1,122 Public GitHub Repos",
-      "category": "Cybersecurity",
-      "value": "1122 public repositories",
-      "source": "Apiiro",
-      "url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
-      "date": "2026-11-07",
-      "geolocation": {
-        "lat": 32.0853,
-        "lon": 34.7818
-      }
-    },
-    {
-      "id": "ev-ms-5dbfeb047054",
-      "title": "Cloudflare mitigates 18.2M network-layer DDoS attacks in Q3 2026",
-      "category": "Cybersecurity",
-      "value": "18.2 million attacks",
-      "source": "Cloudflare",
-      "url": "https://thehackernews.com/2026/10/cloudflare-reports-182-million-network.html",
-      "date": "2026-10-01",
-      "geolocation": {
-        "lat": 37.7749,
-        "lon": -122.4194
-      }
-    },
-    {
-      "id": "ev-ms-d7c553c630fa",
-      "title": "New Rust-based SUOMIRAT backdoor with worming capabilities discovered",
-      "category": "Cybersecurity",
-      "value": "New Rust-based SUOMIRAT backdoor with worming capabilities discovered",
-      "source": "Elastic Security Labs",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "date": "2026-12-18",
-      "geolocation": {
-        "lat": 37.4219,
-        "lon": -122.084
       }
     },
     {
