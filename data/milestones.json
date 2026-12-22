@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-21T14:51:16.636921Z",
+  "last_update": "2026-12-22T13:57:42.820954Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -1233,6 +1233,25 @@
           }
         },
         {
+          "id": "ms-ca1eb3f2b79a",
+          "title": "RIPPLE: Recursive Self-Improvement for Language Agents without Supervision",
+          "summary": "RIPPLE introduces a recursive self-improvement framework where a language agent autonomously proposes, solves, and judges tasks to improve its own weights without supervision.",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-12-22",
+          "url": "https://arxiv.org/abs/2612.31742",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
           "id": "ms-de43ba5080a5",
           "title": "LingSante-3.1-flash: 560B-parameter open-weight medical mixture-of-experts model",
           "summary": "LingSante-3.1-flash is an open-weight mixture-of-experts model with 560B total parameters designed for medical reasoning and clinical decision-making.",
@@ -1575,6 +1594,25 @@
           }
         },
         {
+          "id": "ms-d2caac37af2b",
+          "title": "LongCat Recall Sparse Attention: Co-Designed Retrieval for Efficient Long-Context Inference",
+          "summary": "LRSA introduces a fine-grained representative and paged retrieval index to overcome the retrieval bottleneck in sparse attention for long sequences.",
+          "category": "Computing & AGI",
+          "subcategory": "inference_cost",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-11-23",
+          "url": "https://arxiv.org/abs/2611.27233",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
           "id": "ms-ec2d59005522",
           "title": "LLM native axes show cross-model and brain alignment",
           "summary": "Research across 12 LLMs reveals native representation axes align consistently across models, human brain responses, and linguistic features, challenging the assumption that axes are arbitrary.",
@@ -1623,25 +1661,6 @@
           "source": "arXiv",
           "date": "2026-11-23",
           "url": "https://arxiv.org/abs/2611.27216",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
-          "id": "ms-d2caac37af2b",
-          "title": "LongCat Recall Sparse Attention: Co-Designed Retrieval for Efficient Long-Context Inference",
-          "summary": "LRSA introduces a fine-grained representative and paged retrieval index to overcome the retrieval bottleneck in sparse attention for long sequences.",
-          "category": "Computing & AGI",
-          "subcategory": "inference_cost",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-11-23",
-          "url": "https://arxiv.org/abs/2611.27233",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1860,25 +1879,6 @@
           }
         },
         {
-          "id": "ms-4930d4a77b4b",
-          "title": "Generate-then-Rank: Symbolic Goal Interpretation for Embodied Agents",
-          "summary": "New two-stage generate-then-rank method improves symbolic goal interpretation for embodied agents using LLMs.",
-          "category": "Computing & AGI",
-          "subcategory": "agentic_ai",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-11-06",
-          "url": "https://arxiv.org/abs/2611.07825",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-51bcfbaae246",
           "title": "FlashOffloading: Low-Latency KV Cache Offloading for Long-Context LLM Serving",
           "summary": "FlashOffloading introduces a host-DRAM KV cache offloading technique that reduces latency and improves concurrency for long-context LLM inference.",
@@ -1889,6 +1889,25 @@
           "source": "arXiv preprint",
           "date": "2026-11-06",
           "url": "https://arxiv.org/abs/2611.07542",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-4930d4a77b4b",
+          "title": "Generate-then-Rank: Symbolic Goal Interpretation for Embodied Agents",
+          "summary": "New two-stage generate-then-rank method improves symbolic goal interpretation for embodied agents using LLMs.",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-11-06",
+          "url": "https://arxiv.org/abs/2611.07825",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
