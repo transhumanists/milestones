@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-22T13:57:42.820954Z",
+  "last_update": "2026-12-24T13:41:16.154955Z",
   "version": "2.0.0",
   "events": [
     {
@@ -692,6 +692,45 @@
       }
     },
     {
+      "id": "ev-ms-b0d6355c794d",
+      "title": "Gemini API adds mid-conversation instruction and tool change preview",
+      "category": "Computing & AGI",
+      "value": "Gemini API adds mid-conversation instruction and tool change preview",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "date": "2026-12-03",
+      "geolocation": {
+        "lat": 37.4219,
+        "lon": -122.084
+      }
+    },
+    {
+      "id": "ev-ai-002",
+      "title": "HumanEval pass@1",
+      "category": "Computing & AGI",
+      "value": "98.4 %",
+      "source": "Anthropic Claude-4",
+      "url": "https://anthropic.com",
+      "date": "2026-08-15",
+      "geolocation": {
+        "lat": 37.7749,
+        "lon": -122.4194
+      }
+    },
+    {
+      "id": "ev-ai-005",
+      "title": "Autonomous task completion rate",
+      "category": "Computing & AGI",
+      "value": "87.3 %",
+      "source": "AutoGPT v4",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "date": "2026-07-20",
+      "geolocation": {
+        "lat": 37.7749,
+        "lon": -122.4194
+      }
+    },
+    {
       "id": "ev-ai-001",
       "title": "MMLU benchmark",
       "category": "Computing & AGI",
@@ -754,45 +793,6 @@
       "geolocation": {
         "lat": 37.4219,
         "lon": -122.084
-      }
-    },
-    {
-      "id": "ev-ms-b0d6355c794d",
-      "title": "Gemini API adds mid-conversation instruction and tool change preview",
-      "category": "Computing & AGI",
-      "value": "Gemini API adds mid-conversation instruction and tool change preview",
-      "source": "Google",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "date": "2026-12-03",
-      "geolocation": {
-        "lat": 37.4219,
-        "lon": -122.084
-      }
-    },
-    {
-      "id": "ev-ai-002",
-      "title": "HumanEval pass@1",
-      "category": "Computing & AGI",
-      "value": "98.4 %",
-      "source": "Anthropic Claude-4",
-      "url": "https://anthropic.com",
-      "date": "2026-08-15",
-      "geolocation": {
-        "lat": 37.7749,
-        "lon": -122.4194
-      }
-    },
-    {
-      "id": "ev-ai-005",
-      "title": "Autonomous task completion rate",
-      "category": "Computing & AGI",
-      "value": "87.3 %",
-      "source": "AutoGPT v4",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "date": "2026-07-20",
-      "geolocation": {
-        "lat": 37.7749,
-        "lon": -122.4194
       }
     },
     {

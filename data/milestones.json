@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-22T13:57:42.820954Z",
+  "last_update": "2026-12-24T13:41:16.154955Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -1480,25 +1480,6 @@
           }
         },
         {
-          "id": "ms-d273d31b7e10",
-          "title": "TraceWitness: Evidence-Grounded Evaluation of Chain-of-Thought Reconstructions",
-          "summary": "TraceWitness introduces a benchmark framework for evaluating chain-of-thought reconstructions in tool-using agents, exposing gaps between semantic resemblance and execution fidelity.",
-          "category": "Computing & AGI",
-          "subcategory": "benchmarks",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-12-04",
-          "url": "https://arxiv.org/abs/2612.05074",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-ec9bff34bf48",
           "title": "EDGAR framework enables adaptive error recovery for LLM agents using experience and graph guidance",
           "summary": "Researchers introduce EDGAR, a novel framework that uses verifiers trained on successful and failed episodes plus execution dependency graphs to diagnose and recover from errors in LLM agent trajector",
@@ -1509,6 +1490,25 @@
           "source": "arXiv",
           "date": "2026-12-04",
           "url": "https://arxiv.org/abs/2612.05065",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-d273d31b7e10",
+          "title": "TraceWitness: Evidence-Grounded Evaluation of Chain-of-Thought Reconstructions",
+          "summary": "TraceWitness introduces a benchmark framework for evaluating chain-of-thought reconstructions in tool-using agents, exposing gaps between semantic resemblance and execution fidelity.",
+          "category": "Computing & AGI",
+          "subcategory": "benchmarks",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-12-04",
+          "url": "https://arxiv.org/abs/2612.05074",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1613,25 +1613,6 @@
           }
         },
         {
-          "id": "ms-ec2d59005522",
-          "title": "LLM native axes show cross-model and brain alignment",
-          "summary": "Research across 12 LLMs reveals native representation axes align consistently across models, human brain responses, and linguistic features, challenging the assumption that axes are arbitrary.",
-          "category": "Computing & AGI",
-          "subcategory": "benchmarks",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-11-23",
-          "url": "https://arxiv.org/abs/2611.26920",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-5053303ad547",
           "title": "MedicalRSI: Recursive Self-Improving Medical Agents via Model-Harness Co-Evolution",
           "summary": "New recursive self-improvement framework enables medical AI agents to continuously improve from clinical experience without fixed strategies.",
@@ -1661,6 +1642,25 @@
           "source": "arXiv",
           "date": "2026-11-23",
           "url": "https://arxiv.org/abs/2611.27216",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-ec2d59005522",
+          "title": "LLM native axes show cross-model and brain alignment",
+          "summary": "Research across 12 LLMs reveals native representation axes align consistently across models, human brain responses, and linguistic features, challenging the assumption that axes are arbitrary.",
+          "category": "Computing & AGI",
+          "subcategory": "benchmarks",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-11-23",
+          "url": "https://arxiv.org/abs/2611.26920",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1822,25 +1822,6 @@
           }
         },
         {
-          "id": "ms-dd36a3fd7923",
-          "title": "First judge-free benchmark for open-ended Khmer generation",
-          "summary": "Researchers introduce Khmer PFGen-Bench, the first judge-free benchmark for multi-sentence open-ended generation in Khmer, adapting a keyword-rule scorer from Japanese to a low-resource language.",
-          "category": "Computing & AGI",
-          "subcategory": "benchmarks",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-11-09",
-          "url": "https://arxiv.org/abs/2611.09222",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-96de7417cda1",
           "title": "MARS: Retriever-Free Multilingual Search Agents",
           "summary": "MARS introduces retriever-free multilingual search agents that directly interact with raw corpora via executable commands, eliminating reliance on learned retrievers.",
@@ -1851,6 +1832,25 @@
           "source": "arXiv",
           "date": "2026-11-09",
           "url": "https://arxiv.org/abs/2611.09090",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-dd36a3fd7923",
+          "title": "First judge-free benchmark for open-ended Khmer generation",
+          "summary": "Researchers introduce Khmer PFGen-Bench, the first judge-free benchmark for multi-sentence open-ended generation in Khmer, adapting a keyword-rule scorer from Japanese to a low-resource language.",
+          "category": "Computing & AGI",
+          "subcategory": "benchmarks",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-11-09",
+          "url": "https://arxiv.org/abs/2611.09222",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -2126,25 +2126,6 @@
           }
         },
         {
-          "id": "ms-8e8ae326b12d",
-          "title": "RealCLI: Unified Benchmark for Human-Agent CLI Collaboration",
-          "summary": "Introduces REALCLI, a paired benchmark unifying task execution and human-agent collaboration quality evaluation for CLI agents via a five-dimensional framework.",
-          "category": "Computing & AGI",
-          "subcategory": "benchmarks",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-10-19",
-          "url": "https://arxiv.org/abs/2610.22507",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-8e04e5377614",
           "title": "Self-Evolving Coding Agents via Harness-Policy Optimization",
           "summary": "New recursive self-improvement framework (Self-HPO) co-evolves LLM policy models and their execution harnesses to advance autonomous coding agents.",
@@ -2155,6 +2136,25 @@
           "source": "arXiv",
           "date": "2026-10-19",
           "url": "https://arxiv.org/abs/2610.22791",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-8e8ae326b12d",
+          "title": "RealCLI: Unified Benchmark for Human-Agent CLI Collaboration",
+          "summary": "Introduces REALCLI, a paired benchmark unifying task execution and human-agent collaboration quality evaluation for CLI agents via a five-dimensional framework.",
+          "category": "Computing & AGI",
+          "subcategory": "benchmarks",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-10-19",
+          "url": "https://arxiv.org/abs/2610.22507",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -2183,25 +2183,6 @@
           }
         },
         {
-          "id": "ms-cccd1dd1feae",
-          "title": "Few-shot multimodal representation alignment via distilled optimal transport",
-          "summary": "New method aligns independently pretrained unimodal encoders using only 100-500 paired examples via optimal transport, drastically reducing paired data requirements.",
-          "category": "Computing & AGI",
-          "subcategory": "multimodal",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-10-13",
-          "url": "https://arxiv.org/abs/2610.12781",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-54e3ea140a46",
           "title": "CLEAT: Value-Guided Clarification for Interactive LLM Agents",
           "summary": "New training method CLEAT teaches LLM agents to ask high-value clarifying questions that improve decision-making under ambiguous user intent.",
@@ -2212,6 +2193,25 @@
           "source": "arXiv",
           "date": "2026-10-13",
           "url": "https://arxiv.org/abs/2610.12655",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-cccd1dd1feae",
+          "title": "Few-shot multimodal representation alignment via distilled optimal transport",
+          "summary": "New method aligns independently pretrained unimodal encoders using only 100-500 paired examples via optimal transport, drastically reducing paired data requirements.",
+          "category": "Computing & AGI",
+          "subcategory": "multimodal",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-10-13",
+          "url": "https://arxiv.org/abs/2610.12781",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
