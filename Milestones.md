@@ -2,7 +2,7 @@
 
 > **Live dashboard:** [transhumanists.github.io](https://transhumanists.github.io) · **API engine:** [transhumanists/apis](https://github.com/transhumanists/apis)
 
-*Auto-generated: 2026-12-24T13:41:16.161359Z · 203 active milestones across 7 categories*
+*Auto-generated: 2026-12-25T13:31:46.248467Z · 203 active milestones across 7 categories*
 
 ---
 
@@ -259,4 +259,4 @@
 | 5 | `air_defense` | Iron Dome intercept success (2026 Q1)  | **96.8** % | Rafael / IDF | 2026-04-01 |
 
 ---
-*Last auto-generated: 2026-12-24T13:41:16.161359Z · Pipeline: `transhumanists/apis`*
+*Last auto-generated: 2026-12-25T13:31:46.248467Z · Pipeline: `transhumanists/apis`*
