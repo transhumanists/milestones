@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-27T13:01:11.096477Z",
+  "last_update": "2026-12-28T16:08:12.231738Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -2907,6 +2907,25 @@
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-df59d45eed8b",
+          "title": "Resolution of the Redfield Equation Stationary-State Problem",
+          "summary": "Researchers identified a virtual coherence pathway that resolves a longstanding problem with the Redfield equation and explains asymptotic redundancy in TCL4 generators.",
+          "category": "Quantum Physics",
+          "subcategory": "coherence",
+          "value": null,
+          "unit": null,
+          "source": "Not specified",
+          "date": "2026-06-30",
+          "url": "http://arxiv.org/abs/2607.00193v1",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": true,
           "geolocation": {
             "lat": 0.0,
             "lon": 0.0
