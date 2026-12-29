@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-28T16:08:12.231738Z",
+  "last_update": "2026-12-29T14:54:05.178997Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -2894,6 +2894,25 @@
           "is_new": false
         },
         {
+          "id": "ms-3021569d8bff",
+          "title": "First Optically Active Single Hole Spin Realized in ZnSe",
+          "summary": "Researchers achieved a single-hole spin in ZnSe via optical activation of acceptors, enabling fast radiative recombination and a new platform for spin qubits.",
+          "category": "Quantum Physics",
+          "subcategory": "coherence",
+          "value": 244,
+          "unit": "ps",
+          "source": "Not specified",
+          "date": "2026-06-30",
+          "url": "http://arxiv.org/abs/2607.00110v2",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": true,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
           "id": "ms-f41cd2fc2342",
           "title": "Analytical theory of quantum-advantage resource extraction from two-mode Gaussian states",
           "summary": "Researchers present the first complete certificate-checked solution for extracting quantum complexity resources from mixed Gaussian states, proving no closed-form solution exists for the two-mode case",
@@ -2925,7 +2944,7 @@
           "url": "http://arxiv.org/abs/2607.00193v1",
           "is_record": false,
           "is_breakthrough": true,
-          "is_new": true,
+          "is_new": false,
           "geolocation": {
             "lat": 0.0,
             "lon": 0.0

@@ -2,7 +2,7 @@
 
 > **Live dashboard:** [transhumanists.github.io](https://transhumanists.github.io) · **API engine:** [transhumanists/apis](https://github.com/transhumanists/apis)
 
-*Auto-generated: 2026-12-28T16:08:12.237684Z · 204 active milestones across 7 categories*
+*Auto-generated: 2026-12-29T14:54:05.184360Z · 205 active milestones across 7 categories*
 
 ---
 
@@ -178,9 +178,10 @@
 | 3 | `time_crystals` | Quantum time crystal coherence  | **10.0** ms | Google/Stanford | 2026-08-10 |
 | 4 | `quantum_supremacy` | Quantum volume  | **8192** QV | Quantinuum H3 | 2026-07-30 |
 | 5 | `quantum_networking` | Entangled link distance  | **248** km | QuTech Delft | 2026-07-15 |
-| 6 | `quantum_resource_theory` | Analytical theory of quantum-advantage resource ex  | — | Research authors (af | 2026-06-30 |
-| 7 | `coherence` | Resolution of the Redfield Equation Stationary-Sta 🆕 | — | Not specified | 2026-06-30 |
-| 8 | `quantum_machine_learning` | Physics-informed quantum convolutional neural netw  | **0.846** R^2 coefficient of determination | arXiv preprint (auth | 2026-06-30 |
+| 6 | `coherence` | First Optically Active Single Hole Spin Realized i 🆕 | **244** ps | Not specified | 2026-06-30 |
+| 7 | `quantum_resource_theory` | Analytical theory of quantum-advantage resource ex  | — | Research authors (af | 2026-06-30 |
+| 8 | `coherence` | Resolution of the Redfield Equation Stationary-Sta  | — | Not specified | 2026-06-30 |
+| 9 | `quantum_machine_learning` | Physics-informed quantum convolutional neural netw  | **0.846** R^2 coefficient of determination | arXiv preprint (auth | 2026-06-30 |
 
 ## 4. Renewable Energy ⚡
 
@@ -260,4 +261,4 @@
 | 5 | `air_defense` | Iron Dome intercept success (2026 Q1)  | **96.8** % | Rafael / IDF | 2026-04-01 |
 
 ---
-*Last auto-generated: 2026-12-28T16:08:12.237684Z · Pipeline: `transhumanists/apis`*
+*Last auto-generated: 2026-12-29T14:54:05.184360Z · Pipeline: `transhumanists/apis`*
