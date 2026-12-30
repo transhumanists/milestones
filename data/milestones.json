@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-29T14:54:05.178997Z",
+  "last_update": "2026-12-30T14:04:12.980526Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -1213,6 +1213,44 @@
         "test_time_adaptation"
       ],
       "milestones": [
+        {
+          "id": "ms-ac1ccf094ef0",
+          "title": "Consolidation boosts LLM accuracy on new wordings by up to 88.5 pp",
+          "summary": "Consolidation (studying selected conclusions) improves LLM accuracy on new phrasings by up to 88.5 percentage points over rehearsal, demonstrating a promising path for recursive self-improvement.",
+          "category": "Computing & AGI",
+          "subcategory": "benchmarks",
+          "value": 88.52,
+          "unit": "percentage points",
+          "source": "arXiv",
+          "date": "2026-12-30",
+          "url": "https://arxiv.org/abs/2612.42271",
+          "is_record": true,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-29c9406dd315",
+          "title": "Small language models frequently act on non-existent decisions",
+          "summary": "Study of three small language models reveals they incorrectly act on ambiguous user requests in 58% of cases, changing items without confirmation when no decision was made.",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": 58.3,
+          "unit": "percent",
+          "source": "arXiv",
+          "date": "2026-12-30",
+          "url": "https://arxiv.org/abs/2612.42274",
+          "is_record": false,
+          "is_breakthrough": false,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
         {
           "id": "ms-8b780b5f1511",
           "title": "Implicit Training for Shorter Reasoning Traces in LLMs",
@@ -2906,25 +2944,6 @@
           "url": "http://arxiv.org/abs/2607.00110v2",
           "is_record": false,
           "is_breakthrough": true,
-          "is_new": true,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
-          "id": "ms-f41cd2fc2342",
-          "title": "Analytical theory of quantum-advantage resource extraction from two-mode Gaussian states",
-          "summary": "Researchers present the first complete certificate-checked solution for extracting quantum complexity resources from mixed Gaussian states, proving no closed-form solution exists for the two-mode case",
-          "category": "Quantum Physics",
-          "subcategory": "quantum_resource_theory",
-          "value": null,
-          "unit": null,
-          "source": "Research authors (affiliation not specified)",
-          "date": "2026-06-30",
-          "url": "http://arxiv.org/abs/2607.00266v1",
-          "is_record": false,
-          "is_breakthrough": true,
           "is_new": false,
           "geolocation": {
             "lat": 0.0,
@@ -2942,6 +2961,25 @@
           "source": "Not specified",
           "date": "2026-06-30",
           "url": "http://arxiv.org/abs/2607.00193v1",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-f41cd2fc2342",
+          "title": "Analytical theory of quantum-advantage resource extraction from two-mode Gaussian states",
+          "summary": "Researchers present the first complete certificate-checked solution for extracting quantum complexity resources from mixed Gaussian states, proving no closed-form solution exists for the two-mode case",
+          "category": "Quantum Physics",
+          "subcategory": "quantum_resource_theory",
+          "value": null,
+          "unit": null,
+          "source": "Research authors (affiliation not specified)",
+          "date": "2026-06-30",
+          "url": "http://arxiv.org/abs/2607.00266v1",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
