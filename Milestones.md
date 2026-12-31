@@ -2,7 +2,7 @@
 
 > **Live dashboard:** [transhumanists.github.io](https://transhumanists.github.io) · **API engine:** [transhumanists/apis](https://github.com/transhumanists/apis)
 
-*Auto-generated: 2026-12-30T14:04:12.984890Z · 207 active milestones across 7 categories*
+*Auto-generated: 2026-12-31T14:19:53.217024Z · 212 active milestones across 8 categories*
 
 ---
 
@@ -78,7 +78,7 @@
 
 ## 2. Computing & AGI 🧠
 
-*Color: #448aff · Subcategories: 11*
+*Color: #448aff · Subcategories: 12*
 
 | # | Subcategory | Milestone | Value | Source | Date |
 |:---|:------------|:-----------|:------|:-------|:-----|
@@ -86,88 +86,90 @@
 | 2 | `agentic_ai` | Small language models frequently act on non-existe  | **58.3** percent | arXiv | 2026-12-30 |
 | 3 | `inference_cost` | Implicit Training for Shorter Reasoning Traces in   | — | arXiv | 2026-12-29 |
 | 4 | `agentic_ai` | RIPPLE: Recursive Self-Improvement for Language Ag  | — | arXiv | 2026-12-22 |
-| 5 | `frontier_models` | LingSante-3.1-flash: 560B-parameter open-weight me  | **560** B parameters | arXiv (authors unspe | 2026-12-11 |
-| 6 | `benchmarks` | DecisionScore: New Decision Model for Summarizatio  | — | arXiv | 2026-12-11 |
-| 7 | `math_reasoning` | AI models resolve major open math problems across   | — | Quanta Magazine | 2026-12-11 |
-| 8 | `multimodal` | Cross-lingual emotion steering demonstrated in LLM  | **5** models_tested | arXiv | 2026-12-10 |
-| 9 | `agentic_ai` | Multi-Granular Tree Memory for Long-Term Conversat  | — | arXiv | 2026-12-10 |
-| 10 | `benchmarks` | IRIS Framework Introduced for Figurative Meaning E  | — | arXiv preprint | 2026-12-10 |
-| 11 | `agentic_ai` | Gym-Anything framework automates creation of agent  | — | arXiv | 2026-12-09 |
-| 12 | `inference_cost` | prompt2adapter: Automated LoRA Generation from Tas  | — | arXiv | 2026-12-08 |
-| 13 | `benchmarks` | LSTM achieves 86.2% top-1 accuracy in one-step veh  | **86.2** percent | arXiv | 2026-12-07 |
-| 14 | `inference_cost` | ExpertScaler: Runtime Policy for MoE Load Balancin  | — | arXiv | 2026-12-07 |
-| 15 | `multimodal` | Unified Continuous Diffusion for Multimodal Modeli  | — | arXiv | 2026-12-06 |
-| 16 | `multimodal` | Qure-VL achieves automated radiology reporting acr  | **100** finding concepts | Qure.ai | 2026-12-04 |
-| 17 | `agentic_ai` | EDGAR framework enables adaptive error recovery fo  | — | arXiv | 2026-12-04 |
+| 5 | `complexity_theory` | Flagship hypothesis in computational complexity di 🆕 | — | Researchers (via Qua | 2026-12-21 |
+| 6 | `frontier_models` | LingSante-3.1-flash: 560B-parameter open-weight me  | **560** B parameters | arXiv (authors unspe | 2026-12-11 |
+| 7 | `benchmarks` | DecisionScore: New Decision Model for Summarizatio  | — | arXiv | 2026-12-11 |
+| 8 | `math_reasoning` | AI models resolve major open math problems across   | — | Quanta Magazine | 2026-12-11 |
+| 9 | `multimodal` | Cross-lingual emotion steering demonstrated in LLM  | **5** models_tested | arXiv | 2026-12-10 |
+| 10 | `agentic_ai` | Multi-Granular Tree Memory for Long-Term Conversat  | — | arXiv | 2026-12-10 |
+| 11 | `benchmarks` | IRIS Framework Introduced for Figurative Meaning E  | — | arXiv preprint | 2026-12-10 |
+| 12 | `agentic_ai` | Gym-Anything framework automates creation of agent  | — | arXiv | 2026-12-09 |
+| 13 | `inference_cost` | prompt2adapter: Automated LoRA Generation from Tas  | — | arXiv | 2026-12-08 |
+| 14 | `benchmarks` | LSTM achieves 86.2% top-1 accuracy in one-step veh  | **86.2** percent | arXiv | 2026-12-07 |
+| 15 | `inference_cost` | ExpertScaler: Runtime Policy for MoE Load Balancin  | — | arXiv | 2026-12-07 |
+| 16 | `multimodal` | Unified Continuous Diffusion for Multimodal Modeli  | — | arXiv | 2026-12-06 |
+| 17 | `multimodal` | Qure-VL achieves automated radiology reporting acr  | **100** finding concepts | Qure.ai | 2026-12-04 |
 | 18 | `benchmarks` | TraceWitness: Evidence-Grounded Evaluation of Chai  | — | arXiv | 2026-12-04 |
-| 19 | `agentic_ai` | Jacobian Steering Induces Sustained Reasoning in Q  | — | arXiv | 2026-12-03 |
-| 20 | `agentic_ai` | Gemini API adds mid-conversation instruction and t  | — | Google | 2026-12-03 |
-| 21 | `benchmarks` | CreativeTrace benchmark launched for idea provenan  | — | Unknown | 2026-12-01 |
-| 22 | `frontier_models` | Search-Native Pretraining teaches language models   | — | arXiv | 2026-11-26 |
-| 23 | `inference_cost` | LongCat Recall Sparse Attention: Co-Designed Retri  | — | arXiv | 2026-11-23 |
-| 24 | `agentic_ai` | MedicalRSI: Recursive Self-Improving Medical Agent  | — | arXiv | 2026-11-23 |
-| 25 | `agentic_ai` | Correct Precedents Induce Policy Violations in On-  | — | arXiv | 2026-11-23 |
-| 26 | `benchmarks` | LLM native axes show cross-model and brain alignme  | — | arXiv | 2026-11-23 |
-| 27 | `benchmarks` | MInfoVisQA multilingual benchmark for InfoVis QA w  | **8960** QA configurations | arXiv | 2026-11-19 |
-| 28 | `math_reasoning` | Limite 1B - Violetto achieves 94.01% on mathematic  | **94.01** % | Limite Research | 2026-11-19 |
-| 29 | `frontier_models` | Token Commitment as Control Surface for Steering M  | — | arXiv | 2026-11-19 |
-| 30 | `benchmarks` | RSI-PDEbench: 1,001-case benchmark for self-improv  | **1001** cases | arXiv | 2026-11-14 |
-| 31 | `math_reasoning` | Proof-step verification boosts math reasoning prec  | **46** percentage points | arXiv preprint | 2026-11-14 |
-| 32 | `multimodal` | Neuro-VL: Frontier Vision-Language Model for Human  | — | arXiv (preprint) | 2026-11-14 |
-| 33 | `inference_cost` | Training-free entropy-gated decoding cuts LLM toke  | **34.9** % token reduction | arXiv | 2026-11-10 |
-| 34 | `benchmarks` | Khmer PFGen-Bench: First judge-free benchmark for   | — | arXiv | 2026-11-10 |
-| 35 | `agentic_ai` | MARS: Retriever-Free Multilingual Search Agents  | — | arXiv | 2026-11-09 |
+| 19 | `agentic_ai` | EDGAR framework enables adaptive error recovery fo  | — | arXiv | 2026-12-04 |
+| 20 | `agentic_ai` | Jacobian Steering Induces Sustained Reasoning in Q  | — | arXiv | 2026-12-03 |
+| 21 | `agentic_ai` | Gemini API adds mid-conversation instruction and t  | — | Google | 2026-12-03 |
+| 22 | `benchmarks` | CreativeTrace benchmark launched for idea provenan  | — | Unknown | 2026-12-01 |
+| 23 | `frontier_models` | Search-Native Pretraining teaches language models   | — | arXiv | 2026-11-26 |
+| 24 | `benchmarks` | LLM native axes show cross-model and brain alignme  | — | arXiv | 2026-11-23 |
+| 25 | `agentic_ai` | MedicalRSI: Recursive Self-Improving Medical Agent  | — | arXiv | 2026-11-23 |
+| 26 | `agentic_ai` | Correct Precedents Induce Policy Violations in On-  | — | arXiv | 2026-11-23 |
+| 27 | `inference_cost` | LongCat Recall Sparse Attention: Co-Designed Retri  | — | arXiv | 2026-11-23 |
+| 28 | `benchmarks` | MInfoVisQA multilingual benchmark for InfoVis QA w  | **8960** QA configurations | arXiv | 2026-11-19 |
+| 29 | `math_reasoning` | Limite 1B - Violetto achieves 94.01% on mathematic  | **94.01** % | Limite Research | 2026-11-19 |
+| 30 | `frontier_models` | Token Commitment as Control Surface for Steering M  | — | arXiv | 2026-11-19 |
+| 31 | `benchmarks` | RSI-PDEbench: 1,001-case benchmark for self-improv  | **1001** cases | arXiv | 2026-11-14 |
+| 32 | `math_reasoning` | Proof-step verification boosts math reasoning prec  | **46** percentage points | arXiv preprint | 2026-11-14 |
+| 33 | `multimodal` | Neuro-VL: Frontier Vision-Language Model for Human  | — | arXiv (preprint) | 2026-11-14 |
+| 34 | `inference_cost` | Training-free entropy-gated decoding cuts LLM toke  | **34.9** % token reduction | arXiv | 2026-11-10 |
+| 35 | `benchmarks` | Khmer PFGen-Bench: First judge-free benchmark for   | — | arXiv | 2026-11-10 |
 | 36 | `benchmarks` | First judge-free benchmark for open-ended Khmer ge  | — | arXiv | 2026-11-09 |
-| 37 | `code_generation` | Behavior-Conditioned Symbolic Synthesis (BCSS) sca  | — | arXiv | 2026-11-07 |
-| 38 | `inference_cost` | FlashOffloading: Low-Latency KV Cache Offloading f  | — | arXiv preprint | 2026-11-06 |
+| 37 | `agentic_ai` | MARS: Retriever-Free Multilingual Search Agents  | — | arXiv | 2026-11-09 |
+| 38 | `code_generation` | Behavior-Conditioned Symbolic Synthesis (BCSS) sca  | — | arXiv | 2026-11-07 |
 | 39 | `agentic_ai` | Generate-then-Rank: Symbolic Goal Interpretation f  | — | arXiv | 2026-11-06 |
-| 40 | `benchmarks` | PAYWORTHY benchmark evaluates LLM predictions of A  | **1494** jobs | arXiv | 2026-11-05 |
-| 41 | `multimodal` | Google releases Gemini Omni 1.2 Flash with faster,  | — | Google | 2026-11-05 |
-| 42 | `agentic_ai` | Novel Method Tests AI Introspection by Injecting T  | — | Quanta Magazine | 2026-11-04 |
-| 43 | `benchmarks` | CST-Bench: New benchmark for counterfactual spatia  | **7082** examples | arXiv | 2026-11-01 |
-| 44 | `benchmarks` | PreRun benchmark launched for pre-execution deep l  | **2685** records | arXiv | 2026-11-01 |
-| 45 | `benchmarks` | HireWatch benchmark evaluates LLM compliance with   | **200** questions | arXiv | 2026-11-01 |
-| 46 | `benchmarks` | Grammar-lens benchmark reveals incremental reasoni  | **52** percent | arXiv authors | 2026-11-01 |
-| 47 | `benchmarks` | First 1B-parameter monolingual Icelandic encoder t  | **1000000000** parameters | University of Icelan | 2026-10-28 |
-| 48 | `multimodal` | Omni-Woodpecker: Training-Free Hallucination Corre  | — | arXiv | 2026-10-21 |
-| 49 | `benchmarks` | ReuF2F: New Benchmark for Coding Agents on Formali  | — | arXiv | 2026-10-21 |
-| 50 | `math_reasoning` | AI proves Quasi-Riemann Hypothesis  | — | Quanta Magazine | 2026-10-19 |
-| 51 | `agentic_ai` | Self-Evolving Coding Agents via Harness-Policy Opt  | — | arXiv | 2026-10-19 |
+| 40 | `inference_cost` | FlashOffloading: Low-Latency KV Cache Offloading f  | — | arXiv preprint | 2026-11-06 |
+| 41 | `benchmarks` | PAYWORTHY benchmark evaluates LLM predictions of A  | **1494** jobs | arXiv | 2026-11-05 |
+| 42 | `multimodal` | Google releases Gemini Omni 1.2 Flash with faster,  | — | Google | 2026-11-05 |
+| 43 | `agentic_ai` | Novel Method Tests AI Introspection by Injecting T  | — | Quanta Magazine | 2026-11-04 |
+| 44 | `benchmarks` | CST-Bench: New benchmark for counterfactual spatia  | **7082** examples | arXiv | 2026-11-01 |
+| 45 | `benchmarks` | PreRun benchmark launched for pre-execution deep l  | **2685** records | arXiv | 2026-11-01 |
+| 46 | `benchmarks` | HireWatch benchmark evaluates LLM compliance with   | **200** questions | arXiv | 2026-11-01 |
+| 47 | `benchmarks` | Grammar-lens benchmark reveals incremental reasoni  | **52** percent | arXiv authors | 2026-11-01 |
+| 48 | `benchmarks` | First 1B-parameter monolingual Icelandic encoder t  | **1000000000** parameters | University of Icelan | 2026-10-28 |
+| 49 | `multimodal` | Omni-Woodpecker: Training-Free Hallucination Corre  | — | arXiv | 2026-10-21 |
+| 50 | `benchmarks` | ReuF2F: New Benchmark for Coding Agents on Formali  | — | arXiv | 2026-10-21 |
+| 51 | `math_reasoning` | AI proves Quasi-Riemann Hypothesis  | — | Quanta Magazine | 2026-10-19 |
 | 52 | `benchmarks` | RealCLI: Unified Benchmark for Human-Agent CLI Col  | — | arXiv | 2026-10-19 |
-| 53 | `benchmarks` | EmbodiedCLBench: First benchmark for continual lea  | — | arXiv | 2026-10-13 |
-| 54 | `agentic_ai` | CLEAT: Value-Guided Clarification for Interactive   | — | arXiv | 2026-10-13 |
-| 55 | `multimodal` | Few-shot multimodal representation alignment via d  | — | arXiv | 2026-10-13 |
-| 56 | `inference_cost` | Persistent KV cache enables 50M-token context wind  | **50000000** tokens | arXiv (galahad-kv au | 2026-10-09 |
-| 57 | `inference_cost` | Prefill-Only Decision Models Reduce Inference Cost  | **100** x | arXiv | 2026-10-07 |
-| 58 | `gpu_efficiency` | Format-aware fusion enables fast FP4 pretraining a  | **160** billion tokens | arXiv | 2026-10-03 |
-| 59 | `low_resource_speech` | TutlAit v1: first crowdsourced Moroccan Tamazight   | — | arXiv | 2026-10-02 |
-| 60 | `benchmarks` | BACKDROP benchmark evaluates agent robustness unde  | — | arXiv | 2026-10-02 |
-| 61 | `benchmarks` | Tampered ML benchmark introduced for evaluating LL  | **1858** item-pairs | arXiv | 2026-10-01 |
-| 62 | `benchmarks` | Forecast-Dojo: Replayable Benchmark for LLM Foreca  | **1568** events | arXiv preprint | 2026-09-25 |
-| 63 | `benchmarks` | New evaluation protocol detects sequential reappea  | — | arXiv (Cornell Unive | 2026-09-23 |
-| 64 | `agentic_ai` | STAM: State-Transition-Aware Memory for Clinical L  | — | arXiv | 2026-09-01 |
-| 65 | `frontier_models` | MMLU benchmark  | **94.7** % | OpenAI GPT-6 | 2026-08-19 |
-| 66 | `agentic_ai` | HumanEval pass@1  | **98.4** % | Anthropic Claude-4 | 2026-08-15 |
-| 67 | `frontier_models` | Training compute (FLOP)  | **2.4e+25** FLOP | Google Gemini-Ultra | 2026-08-01 |
-| 68 | `agentic_ai` | CrystalMem: Elastic Memory for Self-Evolving LLM A  | **50** % | CrystalMem Research  | 2026-07-31 |
-| 69 | `gpu_efficiency` | Training TFLOPS/W  | **2.1** TFLOPS/W | NVIDIA GB300 | 2026-07-28 |
-| 70 | `agentic_ai` | Autonomous task completion rate  | **87.3** % | AutoGPT v4 | 2026-07-20 |
-| 71 | `benchmarks` | EgoSafetyBench: Egocentric Video Benchmark for Emb  | **1200** scenarios | EgoSafetyBench Resea | 2026-06-30 |
-| 72 | `benchmarks` | ALEE benchmark evaluates text embeddings across 27  | **275** languages | Andrian0s | 2026-06-30 |
-| 73 | `agentic_ai` | ASPIRE autonomous robot programming system achieve  | **77** % improvement over prior methods | Unknown | 2026-06-30 |
-| 74 | `inference_cost` | Neurosymbolic layer cuts LLM token usage 50% and b  | **50** percent token reduction | Research paper (auth | 2026-06-30 |
-| 75 | `benchmarks` | CNN beats prior best on RADAI radiological detecti  | **1** false alarms per hour | Academic research te | 2026-06-30 |
-| 76 | `agentic_ai` | Persistent memory architecture enables 86.7% coord  | **0.867** coordination_score | Research Team | 2026-06-30 |
-| 77 | `multimodal` | ORACLE-2 Omni achieves 0.73 macro F1 for real-time  | **0.73** macro F1 | Zwicky Transient Fac | 2026-06-30 |
-| 78 | `benchmarks` | SLIM-RL matches TraceRL MATH500 accuracy with 0.46  | **0.46** x | SLIM-RL authors | 2026-06-30 |
-| 79 | `frontier_models` | Seed2.0 model series achieves world-leading reason  | — | ByteDance | 2026-06-30 |
-| 80 | `multimodal` | Adaptive Perturbation Selection Boosts Audio-Langu  | **81.4** % accuracy | Research Institution | 2026-06-30 |
-| 81 | `agentic_ai` | Mnemosyne introduces Agentic Transaction Processin  | **5.9** % throughput overhead | Academic researchers | 2026-06-30 |
-| 82 | `benchmarks` | Evaluation-as-Search Method Finds 2.5x More Ground  | **2.5** x improvement | Academic researchers | 2026-06-30 |
-| 83 | `benchmarks` | SEFORA Corpus and UniMatch Framework for LLM Writi  | **0.4** F1 score | Academic researchers | 2026-06-30 |
-| 84 | `benchmarks` | New diagnostic framework reveals frontier LLMs str  | — | Unknown | 2026-06-30 |
-| 85 | `benchmarks` | Theoretical sample complexity bounds for Gumbel-Ma  | — | arXiv preprint | 2026-06-30 |
-| 86 | `test_time_adaptation` | Multi-hypothesis TTA framework mitigates underspec  | — | Unknown | 2026-06-30 |
+| 53 | `agentic_ai` | Self-Evolving Coding Agents via Harness-Policy Opt  | — | arXiv | 2026-10-19 |
+| 54 | `benchmarks` | EmbodiedCLBench: First benchmark for continual lea  | — | arXiv | 2026-10-13 |
+| 55 | `agentic_ai` | CLEAT: Value-Guided Clarification for Interactive   | — | arXiv | 2026-10-13 |
+| 56 | `multimodal` | Few-shot multimodal representation alignment via d  | — | arXiv | 2026-10-13 |
+| 57 | `inference_cost` | Persistent KV cache enables 50M-token context wind  | **50000000** tokens | arXiv (galahad-kv au | 2026-10-09 |
+| 58 | `inference_cost` | Prefill-Only Decision Models Reduce Inference Cost  | **100** x | arXiv | 2026-10-07 |
+| 59 | `gpu_efficiency` | Format-aware fusion enables fast FP4 pretraining a  | **160** billion tokens | arXiv | 2026-10-03 |
+| 60 | `low_resource_speech` | TutlAit v1: first crowdsourced Moroccan Tamazight   | — | arXiv | 2026-10-02 |
+| 61 | `benchmarks` | BACKDROP benchmark evaluates agent robustness unde  | — | arXiv | 2026-10-02 |
+| 62 | `benchmarks` | Tampered ML benchmark introduced for evaluating LL  | **1858** item-pairs | arXiv | 2026-10-01 |
+| 63 | `benchmarks` | Forecast-Dojo: Replayable Benchmark for LLM Foreca  | **1568** events | arXiv preprint | 2026-09-25 |
+| 64 | `benchmarks` | New evaluation protocol detects sequential reappea  | — | arXiv (Cornell Unive | 2026-09-23 |
+| 65 | `agentic_ai` | STAM: State-Transition-Aware Memory for Clinical L  | — | arXiv | 2026-09-01 |
+| 66 | `frontier_models` | MMLU benchmark  | **94.7** % | OpenAI GPT-6 | 2026-08-19 |
+| 67 | `agentic_ai` | HumanEval pass@1  | **98.4** % | Anthropic Claude-4 | 2026-08-15 |
+| 68 | `frontier_models` | Training compute (FLOP)  | **2.4e+25** FLOP | Google Gemini-Ultra | 2026-08-01 |
+| 69 | `agentic_ai` | CrystalMem: Elastic Memory for Self-Evolving LLM A  | **50** % | CrystalMem Research  | 2026-07-31 |
+| 70 | `gpu_efficiency` | Training TFLOPS/W  | **2.1** TFLOPS/W | NVIDIA GB300 | 2026-07-28 |
+| 71 | `agentic_ai` | Autonomous task completion rate  | **87.3** % | AutoGPT v4 | 2026-07-20 |
+| 72 | `benchmarks` | EgoSafetyBench: Egocentric Video Benchmark for Emb  | **1200** scenarios | EgoSafetyBench Resea | 2026-06-30 |
+| 73 | `benchmarks` | ALEE benchmark evaluates text embeddings across 27  | **275** languages | Andrian0s | 2026-06-30 |
+| 74 | `agentic_ai` | ASPIRE autonomous robot programming system achieve  | **77** % improvement over prior methods | Unknown | 2026-06-30 |
+| 75 | `inference_cost` | Neurosymbolic layer cuts LLM token usage 50% and b  | **50** percent token reduction | Research paper (auth | 2026-06-30 |
+| 76 | `benchmarks` | CNN beats prior best on RADAI radiological detecti  | **1** false alarms per hour | Academic research te | 2026-06-30 |
+| 77 | `agentic_ai` | Persistent memory architecture enables 86.7% coord  | **0.867** coordination_score | Research Team | 2026-06-30 |
+| 78 | `multimodal` | ORACLE-2 Omni achieves 0.73 macro F1 for real-time  | **0.73** macro F1 | Zwicky Transient Fac | 2026-06-30 |
+| 79 | `benchmarks` | SLIM-RL matches TraceRL MATH500 accuracy with 0.46  | **0.46** x | SLIM-RL authors | 2026-06-30 |
+| 80 | `frontier_models` | Seed2.0 model series achieves world-leading reason  | — | ByteDance | 2026-06-30 |
+| 81 | `multimodal` | Adaptive Perturbation Selection Boosts Audio-Langu  | **81.4** % accuracy | Research Institution | 2026-06-30 |
+| 82 | `agentic_ai` | Mnemosyne introduces Agentic Transaction Processin  | **5.9** % throughput overhead | Academic researchers | 2026-06-30 |
+| 83 | `benchmarks` | Evaluation-as-Search Method Finds 2.5x More Ground  | **2.5** x improvement | Academic researchers | 2026-06-30 |
+| 84 | `benchmarks` | SEFORA Corpus and UniMatch Framework for LLM Writi  | **0.4** F1 score | Academic researchers | 2026-06-30 |
+| 85 | `benchmarks` | New diagnostic framework reveals frontier LLMs str  | — | Unknown | 2026-06-30 |
+| 86 | `benchmarks` | Theoretical sample complexity bounds for Gumbel-Ma  | — | arXiv preprint | 2026-06-30 |
+| 87 | `test_time_adaptation` | Multi-hypothesis TTA framework mitigates underspec  | — | Unknown | 2026-06-30 |
+| 88 | `benchmarks` | Google analyzes 60M AI interactions in AI & Econom  | **60000000** interactions | Google DeepMind | 2026-01-01 |
 
 ## 3. Quantum Physics ⚛️
 
@@ -203,41 +205,43 @@
 
 | # | Subcategory | Milestone | Value | Source | Date |
 |:---|:------------|:-----------|:------|:-------|:-----|
-| 1 | `threat_intelligence` | New Rust-based SUOMIRAT backdoor with worming capa  | — | Elastic Security Lab | 2026-12-18 |
-| 2 | `exploits` | Ledger Hardware Wallet Signing Flaw Exposes Privat  | — | Ledger | 2026-12-12 |
-| 3 | `zero_day` | SharePoint Zero-Day Exploited Two Months Pre-Patch  | **2** months | Google Threat Intell | 2026-12-11 |
-| 4 | `encryption` | OpenAI and Anthropic Discover Cryptography Weaknes  | — | OpenAI and Anthropic | 2026-12-05 |
-| 5 | `threat_intelligence` | GitHub commit analysis exposes 80,409 espionage co  | **80409** commands | security researchers | 2026-12-04 |
-| 6 | `exploits` | Critical Erlang/OTP TLS Flaw Allows Server Imperso  | **9.1** CVSS | Erlang/OTP Team | 2026-11-30 |
-| 7 | `supply_chain` | Critical RubyGems.org Vulnerability Allows Remote   | — | RubyGems.org maintai | 2026-11-30 |
-| 8 | `exploits` | Switzerland Confirms First AI-Assisted Cyberattack  | — | Swiss National Cyber | 2026-11-27 |
-| 9 | `zero_day` | Cacti Zero-Day Allows Unauthenticated RCE in Four   | — | Independent security | 2026-11-27 |
-| 10 | `threat_intelligence` | Google reveals threat actors using autonomous AI a  | — | Google | 2026-11-16 |
-| 11 | `mitigations` | Operation Endgame seizes 6.4M stolen logins in tak  | **6.4** million logins | Germany's Federal Cr | 2026-11-13 |
-| 12 | `supply_chain` | Trezor Confirms Hardware Supply Chain Implants Ste  | **3** wallets | Trezor | 2026-11-13 |
-| 13 | `exploits` | Mior and Skyfall attacks break AMD SEV-SNP VM conf  | — | Security researchers | 2026-11-13 |
-| 14 | `supply_chain` | Attacker hijacks 4,837 GitHub accounts for CI secr  | **4837** accounts | Aikido Security | 2026-11-12 |
-| 15 | `exploits` | Critical Zoom Workplace Vulnerability Allows Unaut  | **9.6** CVSS | Zoom | 2026-11-11 |
-| 16 | `threat_intelligence` | Claude Code 'Don't Ask Again' Feature Exposes Secr  | **1122** public repositories | Apiiro | 2026-11-07 |
-| 17 | `exploits` | OpenAI Launches GPT-6 Cyber AI Model Discovering 8  | **948** Linux exploits | OpenAI | 2026-11-06 |
-| 18 | `exploits` | Malicious Browser Extensions Exploit Claude Dispat  | — | Forever Security | 2026-11-06 |
-| 19 | `mitigations` | OpenSSH 10.6p2 fixes critical Alpine Linux auth by  | — | OpenSSH | 2026-11-05 |
-| 20 | `exploits` | FBI attributes record $6.43B crypto heist to North  | **6.43** billion USD | FBI | 2026-11-01 |
-| 21 | `defense_scores` | Google Gemini 4 Carbon achieves 88.2% on SEC-bench  | **88.2** % | Google | 2026-10-29 |
-| 22 | `supply_chain` | GitHub launches npm Firewall to block malicious pa  | — | GitHub | 2026-10-29 |
-| 23 | `exploits` | Widespread PHP Vulnerability Affects 70% of Websit  | **70** percent | Security Researchers | 2026-10-21 |
-| 24 | `threat_intelligence` | ROMULUS ClickFix Platform Discovered Delivering Le  | — | Forescout Research - | 2026-10-20 |
-| 25 | `exploits` | Hirudo Android Trojan Uses Patched Banking Apps to  | — | ThreatFabric | 2026-10-14 |
-| 26 | `mitigations` | Microsoft Patches Over 1,400 Security Flaws in Rec  | **1400** vulnerabilities | Microsoft | 2026-10-13 |
-| 27 | `exploits` | P7 DarkSword iOS Exploit Kit Adds Crypto Wallet Th  | — | iVerify | 2026-10-09 |
-| 28 | `mitigations` | Anthropic launches free AI-powered vulnerability s  | — | Anthropic | 2026-10-09 |
-| 29 | `threat_intelligence` | Cloudflare mitigates 18.2M network-layer DDoS atta  | **18.2** million attacks | Cloudflare | 2026-10-01 |
-| 30 | `exploits` | Elementor WordPress Plugin CSRF Vulnerability Allo  | **8.8** CVSS | Security researchers | 2026-09-26 |
-| 31 | `exploits` | Highest active CVSS score (0day)  | **10.0** CRITICAL | NVD / CISA | 2026-08-24 |
-| 32 | `encryption` | Post-quantum TLS deployment (Top 100)  | **34** % | Google Transparency | 2026-08-15 |
-| 33 | `encryption` | NIST PQC standard (CRYSTALS-Kyber)  | **256** bit security | NIST | 2026-06-01 |
-| 34 | `exploits` | Linux Kernel TCP Vulnerability CVE-2026-98432 Scor  | **9.8** CVSS | Linux Kernel CVE Tea | 2024-10-27 |
-| 35 | `supply_chain` | GitHub supply chain breach exposes 4,300 internal   | **4300** repositories | GitHub (Microsoft) | 2024-05-15 |
+| 1 | `encryption` | Google deploys post-quantum TLS at scale on Androi  | — | Google | 2026-12-31 |
+| 2 | `mitigations` | GitHub Fixes CI/CD Workflow Vulnerability  | — | GitHub | 2026-12-31 |
+| 3 | `threat_intelligence` | New Rust-based SUOMIRAT backdoor with worming capa  | — | Elastic Security Lab | 2026-12-18 |
+| 4 | `exploits` | Ledger Hardware Wallet Signing Flaw Exposes Privat  | — | Ledger | 2026-12-12 |
+| 5 | `zero_day` | SharePoint Zero-Day Exploited Two Months Pre-Patch  | **2** months | Google Threat Intell | 2026-12-11 |
+| 6 | `encryption` | OpenAI and Anthropic Discover Cryptography Weaknes  | — | OpenAI and Anthropic | 2026-12-05 |
+| 7 | `threat_intelligence` | GitHub commit analysis exposes 80,409 espionage co  | **80409** commands | security researchers | 2026-12-04 |
+| 8 | `exploits` | Critical Erlang/OTP TLS Flaw Allows Server Imperso  | **9.1** CVSS | Erlang/OTP Team | 2026-11-30 |
+| 9 | `supply_chain` | Critical RubyGems.org Vulnerability Allows Remote   | — | RubyGems.org maintai | 2026-11-30 |
+| 10 | `exploits` | Switzerland Confirms First AI-Assisted Cyberattack  | — | Swiss National Cyber | 2026-11-27 |
+| 11 | `zero_day` | Cacti Zero-Day Allows Unauthenticated RCE in Four   | — | Independent security | 2026-11-27 |
+| 12 | `threat_intelligence` | Google reveals threat actors using autonomous AI a  | — | Google | 2026-11-16 |
+| 13 | `mitigations` | Operation Endgame seizes 6.4M stolen logins in tak  | **6.4** million logins | Germany's Federal Cr | 2026-11-13 |
+| 14 | `supply_chain` | Trezor Confirms Hardware Supply Chain Implants Ste  | **3** wallets | Trezor | 2026-11-13 |
+| 15 | `exploits` | Mior and Skyfall attacks break AMD SEV-SNP VM conf  | — | Security researchers | 2026-11-13 |
+| 16 | `supply_chain` | Attacker hijacks 4,837 GitHub accounts for CI secr  | **4837** accounts | Aikido Security | 2026-11-12 |
+| 17 | `exploits` | Critical Zoom Workplace Vulnerability Allows Unaut  | **9.6** CVSS | Zoom | 2026-11-11 |
+| 18 | `threat_intelligence` | Claude Code 'Don't Ask Again' Feature Exposes Secr  | **1122** public repositories | Apiiro | 2026-11-07 |
+| 19 | `exploits` | OpenAI Launches GPT-6 Cyber AI Model Discovering 8  | **948** Linux exploits | OpenAI | 2026-11-06 |
+| 20 | `exploits` | Malicious Browser Extensions Exploit Claude Dispat  | — | Forever Security | 2026-11-06 |
+| 21 | `mitigations` | OpenSSH 10.6p2 fixes critical Alpine Linux auth by  | — | OpenSSH | 2026-11-05 |
+| 22 | `exploits` | FBI attributes record $6.43B crypto heist to North  | **6.43** billion USD | FBI | 2026-11-01 |
+| 23 | `defense_scores` | Google Gemini 4 Carbon achieves 88.2% on SEC-bench  | **88.2** % | Google | 2026-10-29 |
+| 24 | `supply_chain` | GitHub launches npm Firewall to block malicious pa  | — | GitHub | 2026-10-29 |
+| 25 | `exploits` | Widespread PHP Vulnerability Affects 70% of Websit  | **70** percent | Security Researchers | 2026-10-21 |
+| 26 | `threat_intelligence` | ROMULUS ClickFix Platform Discovered Delivering Le  | — | Forescout Research - | 2026-10-20 |
+| 27 | `exploits` | Hirudo Android Trojan Uses Patched Banking Apps to  | — | ThreatFabric | 2026-10-14 |
+| 28 | `mitigations` | Microsoft Patches Over 1,400 Security Flaws in Rec  | **1400** vulnerabilities | Microsoft | 2026-10-13 |
+| 29 | `exploits` | P7 DarkSword iOS Exploit Kit Adds Crypto Wallet Th  | — | iVerify | 2026-10-09 |
+| 30 | `mitigations` | Anthropic launches free AI-powered vulnerability s  | — | Anthropic | 2026-10-09 |
+| 31 | `threat_intelligence` | Cloudflare mitigates 18.2M network-layer DDoS atta  | **18.2** million attacks | Cloudflare | 2026-10-01 |
+| 32 | `exploits` | Elementor WordPress Plugin CSRF Vulnerability Allo  | **8.8** CVSS | Security researchers | 2026-09-26 |
+| 33 | `exploits` | Highest active CVSS score (0day)  | **10.0** CRITICAL | NVD / CISA | 2026-08-24 |
+| 34 | `encryption` | Post-quantum TLS deployment (Top 100)  | **34** % | Google Transparency | 2026-08-15 |
+| 35 | `encryption` | NIST PQC standard (CRYSTALS-Kyber)  | **256** bit security | NIST | 2026-06-01 |
+| 36 | `exploits` | Linux Kernel TCP Vulnerability CVE-2026-98432 Scor  | **9.8** CVSS | Linux Kernel CVE Tea | 2024-10-27 |
+| 37 | `supply_chain` | GitHub supply chain breach exposes 4,300 internal   | **4300** repositories | GitHub (Microsoft) | 2024-05-15 |
 
 ## 6. Spaceflight & Aeronautics 🚀
 
@@ -262,5 +266,13 @@
 | 4 | `naval` | Carrier air wing sorties/day (USS Gerald R. Ford)  | **270** sorties | US Navy | 2026-05-01 |
 | 5 | `air_defense` | Iron Dome intercept success (2026 Q1)  | **96.8** % | Rafael / IDF | 2026-04-01 |
 
+## 8. Planetary Science 📌
+
+*Color: #aaaaaa · Subcategories: 1*
+
+| # | Subcategory | Milestone | Value | Source | Date |
+|:---|:------------|:-----------|:------|:-------|:-----|
+| 1 | `asteroid_rotation` | Superfast rotating asteroids defy structural expec 🆕 | — | Quanta Magazine | 2026-12-16 |
+
 ---
-*Last auto-generated: 2026-12-30T14:04:12.984890Z · Pipeline: `transhumanists/apis`*
+*Last auto-generated: 2026-12-31T14:19:53.217024Z · Pipeline: `transhumanists/apis`*

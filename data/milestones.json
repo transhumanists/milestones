@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-30T14:04:12.980526Z",
+  "last_update": "2026-12-31T14:19:53.212092Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -1209,6 +1209,7 @@
         "code_generation",
         "math_reasoning",
         "multimodal",
+        "complexity_theory",
         "low_resource_speech",
         "test_time_adaptation"
       ],
@@ -1284,6 +1285,25 @@
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-129f5492959c",
+          "title": "Flagship hypothesis in computational complexity disproven, upending P vs NP assumptions",
+          "summary": "A major hypothesis closely related to P versus NP has been disproven, fundamentally altering understanding of computational problem hardness.",
+          "category": "Computing & AGI",
+          "subcategory": "complexity_theory",
+          "value": null,
+          "unit": null,
+          "source": "Researchers (via Quanta Magazine)",
+          "date": "2026-12-21",
+          "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": true,
           "geolocation": {
             "lat": 0.0,
             "lon": 0.0
@@ -1518,25 +1538,6 @@
           }
         },
         {
-          "id": "ms-ec9bff34bf48",
-          "title": "EDGAR framework enables adaptive error recovery for LLM agents using experience and graph guidance",
-          "summary": "Researchers introduce EDGAR, a novel framework that uses verifiers trained on successful and failed episodes plus execution dependency graphs to diagnose and recover from errors in LLM agent trajector",
-          "category": "Computing & AGI",
-          "subcategory": "agentic_ai",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-12-04",
-          "url": "https://arxiv.org/abs/2612.05065",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-d273d31b7e10",
           "title": "TraceWitness: Evidence-Grounded Evaluation of Chain-of-Thought Reconstructions",
           "summary": "TraceWitness introduces a benchmark framework for evaluating chain-of-thought reconstructions in tool-using agents, exposing gaps between semantic resemblance and execution fidelity.",
@@ -1547,6 +1548,25 @@
           "source": "arXiv",
           "date": "2026-12-04",
           "url": "https://arxiv.org/abs/2612.05074",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-ec9bff34bf48",
+          "title": "EDGAR framework enables adaptive error recovery for LLM agents using experience and graph guidance",
+          "summary": "Researchers introduce EDGAR, a novel framework that uses verifiers trained on successful and failed episodes plus execution dependency graphs to diagnose and recover from errors in LLM agent trajector",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-12-04",
+          "url": "https://arxiv.org/abs/2612.05065",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1632,16 +1652,16 @@
           }
         },
         {
-          "id": "ms-d2caac37af2b",
-          "title": "LongCat Recall Sparse Attention: Co-Designed Retrieval for Efficient Long-Context Inference",
-          "summary": "LRSA introduces a fine-grained representative and paged retrieval index to overcome the retrieval bottleneck in sparse attention for long sequences.",
+          "id": "ms-ec2d59005522",
+          "title": "LLM native axes show cross-model and brain alignment",
+          "summary": "Research across 12 LLMs reveals native representation axes align consistently across models, human brain responses, and linguistic features, challenging the assumption that axes are arbitrary.",
           "category": "Computing & AGI",
-          "subcategory": "inference_cost",
+          "subcategory": "benchmarks",
           "value": null,
           "unit": null,
           "source": "arXiv",
           "date": "2026-11-23",
-          "url": "https://arxiv.org/abs/2611.27233",
+          "url": "https://arxiv.org/abs/2611.26920",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1689,16 +1709,16 @@
           }
         },
         {
-          "id": "ms-ec2d59005522",
-          "title": "LLM native axes show cross-model and brain alignment",
-          "summary": "Research across 12 LLMs reveals native representation axes align consistently across models, human brain responses, and linguistic features, challenging the assumption that axes are arbitrary.",
+          "id": "ms-d2caac37af2b",
+          "title": "LongCat Recall Sparse Attention: Co-Designed Retrieval for Efficient Long-Context Inference",
+          "summary": "LRSA introduces a fine-grained representative and paged retrieval index to overcome the retrieval bottleneck in sparse attention for long sequences.",
           "category": "Computing & AGI",
-          "subcategory": "benchmarks",
+          "subcategory": "inference_cost",
           "value": null,
           "unit": null,
           "source": "arXiv",
           "date": "2026-11-23",
-          "url": "https://arxiv.org/abs/2611.26920",
+          "url": "https://arxiv.org/abs/2611.27233",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1860,25 +1880,6 @@
           }
         },
         {
-          "id": "ms-96de7417cda1",
-          "title": "MARS: Retriever-Free Multilingual Search Agents",
-          "summary": "MARS introduces retriever-free multilingual search agents that directly interact with raw corpora via executable commands, eliminating reliance on learned retrievers.",
-          "category": "Computing & AGI",
-          "subcategory": "agentic_ai",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-11-09",
-          "url": "https://arxiv.org/abs/2611.09090",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-dd36a3fd7923",
           "title": "First judge-free benchmark for open-ended Khmer generation",
           "summary": "Researchers introduce Khmer PFGen-Bench, the first judge-free benchmark for multi-sentence open-ended generation in Khmer, adapting a keyword-rule scorer from Japanese to a low-resource language.",
@@ -1889,6 +1890,25 @@
           "source": "arXiv",
           "date": "2026-11-09",
           "url": "https://arxiv.org/abs/2611.09222",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-96de7417cda1",
+          "title": "MARS: Retriever-Free Multilingual Search Agents",
+          "summary": "MARS introduces retriever-free multilingual search agents that directly interact with raw corpora via executable commands, eliminating reliance on learned retrievers.",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-11-09",
+          "url": "https://arxiv.org/abs/2611.09090",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -1917,25 +1937,6 @@
           }
         },
         {
-          "id": "ms-51bcfbaae246",
-          "title": "FlashOffloading: Low-Latency KV Cache Offloading for Long-Context LLM Serving",
-          "summary": "FlashOffloading introduces a host-DRAM KV cache offloading technique that reduces latency and improves concurrency for long-context LLM inference.",
-          "category": "Computing & AGI",
-          "subcategory": "inference_cost",
-          "value": null,
-          "unit": null,
-          "source": "arXiv preprint",
-          "date": "2026-11-06",
-          "url": "https://arxiv.org/abs/2611.07542",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-4930d4a77b4b",
           "title": "Generate-then-Rank: Symbolic Goal Interpretation for Embodied Agents",
           "summary": "New two-stage generate-then-rank method improves symbolic goal interpretation for embodied agents using LLMs.",
@@ -1946,6 +1947,25 @@
           "source": "arXiv",
           "date": "2026-11-06",
           "url": "https://arxiv.org/abs/2611.07825",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-51bcfbaae246",
+          "title": "FlashOffloading: Low-Latency KV Cache Offloading for Long-Context LLM Serving",
+          "summary": "FlashOffloading introduces a host-DRAM KV cache offloading technique that reduces latency and improves concurrency for long-context LLM inference.",
+          "category": "Computing & AGI",
+          "subcategory": "inference_cost",
+          "value": null,
+          "unit": null,
+          "source": "arXiv preprint",
+          "date": "2026-11-06",
+          "url": "https://arxiv.org/abs/2611.07542",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -2164,25 +2184,6 @@
           }
         },
         {
-          "id": "ms-8e04e5377614",
-          "title": "Self-Evolving Coding Agents via Harness-Policy Optimization",
-          "summary": "New recursive self-improvement framework (Self-HPO) co-evolves LLM policy models and their execution harnesses to advance autonomous coding agents.",
-          "category": "Computing & AGI",
-          "subcategory": "agentic_ai",
-          "value": null,
-          "unit": null,
-          "source": "arXiv",
-          "date": "2026-10-19",
-          "url": "https://arxiv.org/abs/2610.22791",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-8e8ae326b12d",
           "title": "RealCLI: Unified Benchmark for Human-Agent CLI Collaboration",
           "summary": "Introduces REALCLI, a paired benchmark unifying task execution and human-agent collaboration quality evaluation for CLI agents via a five-dimensional framework.",
@@ -2193,6 +2194,25 @@
           "source": "arXiv",
           "date": "2026-10-19",
           "url": "https://arxiv.org/abs/2610.22507",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
+        },
+        {
+          "id": "ms-8e04e5377614",
+          "title": "Self-Evolving Coding Agents via Harness-Policy Optimization",
+          "summary": "New recursive self-improvement framework (Self-HPO) co-evolves LLM policy models and their execution harnesses to advance autonomous coding agents.",
+          "category": "Computing & AGI",
+          "subcategory": "agentic_ai",
+          "value": null,
+          "unit": null,
+          "source": "arXiv",
+          "date": "2026-10-19",
+          "url": "https://arxiv.org/abs/2610.22791",
           "is_record": false,
           "is_breakthrough": true,
           "is_new": false,
@@ -2831,6 +2851,25 @@
             "lat": 0.0,
             "lon": 0.0
           }
+        },
+        {
+          "id": "ms-39da07e9f3b2",
+          "title": "Google analyzes 60M AI interactions in AI & Economy ATLAS v2.0",
+          "summary": "Google DeepMind publishes largest-ever analysis of 60 million real-world AI interactions revealing economic impact patterns.",
+          "category": "Computing & AGI",
+          "subcategory": "benchmarks",
+          "value": 60000000,
+          "unit": "interactions",
+          "source": "Google DeepMind",
+          "date": "2026-01-01",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+          "is_record": true,
+          "is_breakthrough": false,
+          "is_new": false,
+          "geolocation": {
+            "lat": 51.5074,
+            "lon": -0.1278
+          }
         }
       ]
     },
@@ -3120,6 +3159,44 @@
         "supply_chain"
       ],
       "milestones": [
+        {
+          "id": "ms-721c451d82a7",
+          "title": "Google deploys post-quantum TLS at scale on Android 12+",
+          "summary": "Google rolls out hybrid post-quantum key exchange X25519MLKEM768 as default TLS 1.3 mechanism on Android 12+, securing billions of devices against future quantum attacks.",
+          "category": "Cybersecurity",
+          "subcategory": "encryption",
+          "value": null,
+          "unit": null,
+          "source": "Google",
+          "date": "2026-12-31",
+          "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+          "is_record": true,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 37.4219,
+            "lon": -122.084
+          }
+        },
+        {
+          "id": "ms-858f2847b49f",
+          "title": "GitHub Fixes CI/CD Workflow Vulnerability",
+          "summary": "GitHub disclosed and fixed a security flaw in Actions workflows that could have allowed threat actors to compromise CI/CD pipelines.",
+          "category": "Cybersecurity",
+          "subcategory": "mitigations",
+          "value": null,
+          "unit": null,
+          "source": "GitHub",
+          "date": "2026-12-31",
+          "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+          "is_record": false,
+          "is_breakthrough": false,
+          "is_new": false,
+          "geolocation": {
+            "lat": 37.7749,
+            "lon": -122.4194
+          }
+        },
         {
           "id": "ms-d7c553c630fa",
           "title": "New Rust-based SUOMIRAT backdoor with worming capabilities discovered",
@@ -3953,6 +4030,35 @@
           },
           "category": "Military & Defense",
           "is_new": false
+        }
+      ]
+    },
+    "Planetary Science": {
+      "name": "Planetary Science",
+      "icon": "📌",
+      "color": "#aaaaaa",
+      "subcategories": [
+        "asteroid_rotation"
+      ],
+      "milestones": [
+        {
+          "id": "ms-12afb9a58bc7",
+          "title": "Superfast rotating asteroids defy structural expectations",
+          "summary": "Newly discovered superfast rotators challenge assumptions about asteroid internal strength and composition.",
+          "category": "Planetary Science",
+          "subcategory": "asteroid_rotation",
+          "value": null,
+          "unit": null,
+          "source": "Quanta Magazine",
+          "date": "2026-12-16",
+          "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": true,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
+          }
         }
       ]
     }

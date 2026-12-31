@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-30T14:04:12.980526Z",
+  "last_update": "2026-12-31T14:19:53.212092Z",
   "version": "2.0.0",
   "events": [
     {
@@ -692,6 +692,19 @@
       }
     },
     {
+      "id": "ev-ms-39da07e9f3b2",
+      "title": "Google analyzes 60M AI interactions in AI & Economy ATLAS v2.0",
+      "category": "Computing & AGI",
+      "value": "60000000 interactions",
+      "source": "Google DeepMind",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "date": "2026-01-01",
+      "geolocation": {
+        "lat": 51.5074,
+        "lon": -0.1278
+      }
+    },
+    {
       "id": "ev-ms-b0d6355c794d",
       "title": "Gemini API adds mid-conversation instruction and tool change preview",
       "category": "Computing & AGI",
@@ -1121,6 +1134,19 @@
       }
     },
     {
+      "id": "ev-ms-721c451d82a7",
+      "title": "Google deploys post-quantum TLS at scale on Android 12+",
+      "category": "Cybersecurity",
+      "value": "Google deploys post-quantum TLS at scale on Android 12+",
+      "source": "Google",
+      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "date": "2026-12-31",
+      "geolocation": {
+        "lat": 37.4219,
+        "lon": -122.084
+      }
+    },
+    {
       "id": "ev-ms-bc5bcc2cfadf",
       "title": "Attacker hijacks 4,837 GitHub accounts for CI secret stealing campaign",
       "category": "Cybersecurity",
@@ -1167,6 +1193,19 @@
       "source": "Anthropic",
       "url": "https://thehackernews.com/2026/10/anthropic-launches-free-ai.html",
       "date": "2026-10-09",
+      "geolocation": {
+        "lat": 37.7749,
+        "lon": -122.4194
+      }
+    },
+    {
+      "id": "ev-ms-858f2847b49f",
+      "title": "GitHub Fixes CI/CD Workflow Vulnerability",
+      "category": "Cybersecurity",
+      "value": "GitHub Fixes CI/CD Workflow Vulnerability",
+      "source": "GitHub",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "date": "2026-12-31",
       "geolocation": {
         "lat": 37.7749,
         "lon": -122.4194
