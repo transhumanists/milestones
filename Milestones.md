@@ -2,7 +2,7 @@
 
 > **Live dashboard:** [transhumanists.github.io](https://transhumanists.github.io) · **API engine:** [transhumanists/apis](https://github.com/transhumanists/apis)
 
-*Auto-generated: 2026-12-31T14:19:53.217024Z · 212 active milestones across 8 categories*
+*Auto-generated: 2027-01-01T14:55:24.879663Z · 212 active milestones across 8 categories*
 
 ---
 
@@ -86,7 +86,7 @@
 | 2 | `agentic_ai` | Small language models frequently act on non-existe  | **58.3** percent | arXiv | 2026-12-30 |
 | 3 | `inference_cost` | Implicit Training for Shorter Reasoning Traces in   | — | arXiv | 2026-12-29 |
 | 4 | `agentic_ai` | RIPPLE: Recursive Self-Improvement for Language Ag  | — | arXiv | 2026-12-22 |
-| 5 | `complexity_theory` | Flagship hypothesis in computational complexity di 🆕 | — | Researchers (via Qua | 2026-12-21 |
+| 5 | `complexity_theory` | Flagship hypothesis in computational complexity di 🆕 | — | Academic researchers | 2026-12-21 |
 | 6 | `frontier_models` | LingSante-3.1-flash: 560B-parameter open-weight me  | **560** B parameters | arXiv (authors unspe | 2026-12-11 |
 | 7 | `benchmarks` | DecisionScore: New Decision Model for Summarizatio  | — | arXiv | 2026-12-11 |
 | 8 | `math_reasoning` | AI models resolve major open math problems across   | — | Quanta Magazine | 2026-12-11 |
@@ -205,7 +205,7 @@
 
 | # | Subcategory | Milestone | Value | Source | Date |
 |:---|:------------|:-----------|:------|:-------|:-----|
-| 1 | `encryption` | Google deploys post-quantum TLS at scale on Androi  | — | Google | 2026-12-31 |
+| 1 | `encryption` | Google deploys post-quantum TLS to Android 12+ dev  | — | Google | 2026-12-31 |
 | 2 | `mitigations` | GitHub Fixes CI/CD Workflow Vulnerability  | — | GitHub | 2026-12-31 |
 | 3 | `threat_intelligence` | New Rust-based SUOMIRAT backdoor with worming capa  | — | Elastic Security Lab | 2026-12-18 |
 | 4 | `exploits` | Ledger Hardware Wallet Signing Flaw Exposes Privat  | — | Ledger | 2026-12-12 |
@@ -233,8 +233,8 @@
 | 26 | `threat_intelligence` | ROMULUS ClickFix Platform Discovered Delivering Le  | — | Forescout Research - | 2026-10-20 |
 | 27 | `exploits` | Hirudo Android Trojan Uses Patched Banking Apps to  | — | ThreatFabric | 2026-10-14 |
 | 28 | `mitigations` | Microsoft Patches Over 1,400 Security Flaws in Rec  | **1400** vulnerabilities | Microsoft | 2026-10-13 |
-| 29 | `exploits` | P7 DarkSword iOS Exploit Kit Adds Crypto Wallet Th  | — | iVerify | 2026-10-09 |
-| 30 | `mitigations` | Anthropic launches free AI-powered vulnerability s  | — | Anthropic | 2026-10-09 |
+| 29 | `mitigations` | Anthropic launches free AI-powered vulnerability s  | — | Anthropic | 2026-10-09 |
+| 30 | `exploits` | P7 DarkSword iOS Exploit Kit Adds Crypto Wallet Th  | — | iVerify | 2026-10-09 |
 | 31 | `threat_intelligence` | Cloudflare mitigates 18.2M network-layer DDoS atta  | **18.2** million attacks | Cloudflare | 2026-10-01 |
 | 32 | `exploits` | Elementor WordPress Plugin CSRF Vulnerability Allo  | **8.8** CVSS | Security researchers | 2026-09-26 |
 | 33 | `exploits` | Highest active CVSS score (0day)  | **10.0** CRITICAL | NVD / CISA | 2026-08-24 |
@@ -266,13 +266,13 @@
 | 4 | `naval` | Carrier air wing sorties/day (USS Gerald R. Ford)  | **270** sorties | US Navy | 2026-05-01 |
 | 5 | `air_defense` | Iron Dome intercept success (2026 Q1)  | **96.8** % | Rafael / IDF | 2026-04-01 |
 
-## 8. Planetary Science 📌
+## 8. planetary_science 📌
 
 *Color: #aaaaaa · Subcategories: 1*
 
 | # | Subcategory | Milestone | Value | Source | Date |
 |:---|:------------|:-----------|:------|:-------|:-----|
-| 1 | `asteroid_rotation` | Superfast rotating asteroids defy structural expec 🆕 | — | Quanta Magazine | 2026-12-16 |
+| 1 | `asteroid_cohesion` | Superfast rotating asteroids defy structural expec 🆕 | — | Quanta Magazine (rep | 2026-12-16 |
 
 ---
-*Last auto-generated: 2026-12-31T14:19:53.217024Z · Pipeline: `transhumanists/apis`*
+*Last auto-generated: 2027-01-01T14:55:24.879663Z · Pipeline: `transhumanists/apis`*

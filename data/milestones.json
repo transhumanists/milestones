@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-31T14:19:53.212092Z",
+  "last_update": "2027-01-01T14:55:24.874621Z",
   "version": "2.0.0",
   "categories": {
     "Biotechnology": {
@@ -1293,12 +1293,12 @@
         {
           "id": "ms-129f5492959c",
           "title": "Flagship hypothesis in computational complexity disproven, upending P vs NP assumptions",
-          "summary": "A major hypothesis closely related to P versus NP has been disproven, fundamentally altering understanding of computational problem hardness.",
+          "summary": "A long-standing hypothesis closely tied to the P vs NP problem has been disproven, fundamentally altering assumptions about computational hardness.",
           "category": "Computing & AGI",
           "subcategory": "complexity_theory",
           "value": null,
           "unit": null,
-          "source": "Researchers (via Quanta Magazine)",
+          "source": "Academic researchers",
           "date": "2026-12-21",
           "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
           "is_record": false,
@@ -3161,8 +3161,8 @@
       "milestones": [
         {
           "id": "ms-721c451d82a7",
-          "title": "Google deploys post-quantum TLS at scale on Android 12+",
-          "summary": "Google rolls out hybrid post-quantum key exchange X25519MLKEM768 as default TLS 1.3 mechanism on Android 12+, securing billions of devices against future quantum attacks.",
+          "title": "Google deploys post-quantum TLS to Android 12+ devices",
+          "summary": "Google rolls out hybrid X25519MLKEM768 post-quantum key exchange as default TLS 1.3 mechanism for Android 12+ devices, the largest deployment of quantum-resistant encryption to date.",
           "category": "Cybersecurity",
           "subcategory": "encryption",
           "value": null,
@@ -3692,25 +3692,6 @@
           }
         },
         {
-          "id": "ms-ba0f78571314",
-          "title": "P7 DarkSword iOS Exploit Kit Adds Crypto Wallet Theft and Two-Way C2",
-          "summary": "Researchers disclose P7 DarkSword, a new iOS exploit kit variant with reduced footprint, crypto wallet theft, and two-way command-and-control communication.",
-          "category": "Cybersecurity",
-          "subcategory": "exploits",
-          "value": null,
-          "unit": null,
-          "source": "iVerify",
-          "date": "2026-10-09",
-          "url": "https://thehackernews.com/2026/10/p7-darksword-ios-exploit-kit-adds.html",
-          "is_record": false,
-          "is_breakthrough": true,
-          "is_new": false,
-          "geolocation": {
-            "lat": 0.0,
-            "lon": 0.0
-          }
-        },
-        {
           "id": "ms-20a3326da088",
           "title": "Anthropic launches free AI-powered vulnerability scanner for open-source projects",
           "summary": "Anthropic unveils OSS Scanner, a free opt-in service using its strongest AI models to periodically scan open-source projects for vulnerabilities.",
@@ -3727,6 +3708,25 @@
           "geolocation": {
             "lat": 37.7749,
             "lon": -122.4194
+          }
+        },
+        {
+          "id": "ms-ba0f78571314",
+          "title": "P7 DarkSword iOS Exploit Kit Adds Crypto Wallet Theft and Two-Way C2",
+          "summary": "Researchers disclose P7 DarkSword, a new iOS exploit kit variant with reduced footprint, crypto wallet theft, and two-way command-and-control communication.",
+          "category": "Cybersecurity",
+          "subcategory": "exploits",
+          "value": null,
+          "unit": null,
+          "source": "iVerify",
+          "date": "2026-10-09",
+          "url": "https://thehackernews.com/2026/10/p7-darksword-ios-exploit-kit-adds.html",
+          "is_record": false,
+          "is_breakthrough": true,
+          "is_new": false,
+          "geolocation": {
+            "lat": 0.0,
+            "lon": 0.0
           }
         },
         {
@@ -4033,23 +4033,23 @@
         }
       ]
     },
-    "Planetary Science": {
-      "name": "Planetary Science",
+    "planetary_science": {
+      "name": "planetary_science",
       "icon": "📌",
       "color": "#aaaaaa",
       "subcategories": [
-        "asteroid_rotation"
+        "asteroid_cohesion"
       ],
       "milestones": [
         {
-          "id": "ms-12afb9a58bc7",
+          "id": "ms-e15ae596d705",
           "title": "Superfast rotating asteroids defy structural expectations",
-          "summary": "Newly discovered superfast rotators challenge assumptions about asteroid internal strength and composition.",
-          "category": "Planetary Science",
-          "subcategory": "asteroid_rotation",
+          "summary": "Newly discovered 'superfast rotator' asteroids spin beyond the predicted cohesion limit, challenging models of asteroid internal structure and material strength.",
+          "category": "planetary_science",
+          "subcategory": "asteroid_cohesion",
           "value": null,
           "unit": null,
-          "source": "Quanta Magazine",
+          "source": "Quanta Magazine (reporting on peer-reviewed research)",
           "date": "2026-12-16",
           "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
           "is_record": false,
